@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GL_Embrasure.label>Амбразура</GL_Embrasure.label>
+	<GL_Embrasure.description>Проём в стене позволяет колонистам стрелять и бросать гранаты, оставаясь под укрытием.</GL_Embrasure.description>
+	<Blueprint_GL_Embrasure.label>Амбразура (план)</Blueprint_GL_Embrasure.label>
+	<Frame_GL_Embrasure.label>Амбразура (строительство)</Frame_GL_Embrasure.label>
+	<Frame_GL_Embrasure.description>Проём в стене позволяет колонистам стрелять и бросать гранаты, оставаясь под укрытием.</Frame_GL_Embrasure.description>
+</LanguageData>

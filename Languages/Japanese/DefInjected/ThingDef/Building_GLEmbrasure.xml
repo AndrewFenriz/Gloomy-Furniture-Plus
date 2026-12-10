@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GL_Embrasure.label>銃眼</GL_Embrasure.label>
+	<GL_Embrasure.description>壁の開口部から射撃や手榴弾の投擲を行い、身を守ることができます。</GL_Embrasure.description>
+	<Blueprint_GL_Embrasure.label>銃眼 (設計図)</Blueprint_GL_Embrasure.label>
+	<Frame_GL_Embrasure.label>銃眼 (建設中)</Frame_GL_Embrasure.label>
+	<Frame_GL_Embrasure.description>壁の開口部から射撃や手榴弾の投擲を行い、身を守ることができます。</Frame_GL_Embrasure.description>
+</LanguageData>
