@@ -75,19 +75,27 @@ internal static class JukeBoxSongCatalog
     public static JukeBoxTrack GetRandomTrack(JukeBoxTrack currentTrack)
     {
         EnsureInitialized();
-        var availableTracks = new List<JukeBoxTrack>();
+        var availableTrackCount = 0;
+        foreach (var track in tracks)
+        {
+            if (track != currentTrack)
+                availableTrackCount++;
+        }
+
+        if (availableTrackCount == 0)
+            return currentTrack?.Clip != null ? currentTrack : null;
+
+        var selectedIndex = Rand.Range(0, availableTrackCount);
         foreach (var track in tracks)
         {
             if (track == currentTrack)
                 continue;
 
-            availableTracks.Add(track);
+            if (selectedIndex-- == 0)
+                return track;
         }
 
-        if (availableTracks.Count == 0 && currentTrack?.Clip != null)
-            availableTracks.Add(currentTrack);
-
-        return availableTracks.TryRandomElement(out var selectedTrack) ? selectedTrack : null;
+        return null;
     }
 
     public static JukeBoxTrack FindByPath(string clipPath)

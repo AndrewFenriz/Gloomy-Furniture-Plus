@@ -27,9 +27,7 @@ public static class TantrumPatch
     }
     public static bool CheckForDisturbedSleepPrefix(Pawn __instance)
     {
-        return __instance?.CurrentBed() == null
-               || __instance.CurrentBed().def == null
-               || __instance.CurrentBed().def.defName != "GL_ClassyDoubleBed";
+        return __instance?.CurrentBed()?.def?.defName != "GL_ClassyDoubleBed";
     }
 }
 

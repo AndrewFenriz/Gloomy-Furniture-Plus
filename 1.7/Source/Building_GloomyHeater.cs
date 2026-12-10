@@ -21,7 +21,8 @@ public class Building_GloomyHeater : Building_Heater
             return false;
         }
 
-        foreach (var c in this.OccupiedRect())
+        var occupied = this.OccupiedRect();
+        foreach (var c in occupied)
         {
             if (TryCell(c, map, ref room, ref tempControlCell))
             {
@@ -29,7 +30,6 @@ public class Building_GloomyHeater : Building_Heater
             }
         }
 
-        var occupied = this.OccupiedRect();
         foreach (var c in GenAdj.CellsAdjacent8Way(Position, Rotation, def.size))
         {
             if (!c.InBounds(map) || occupied.Contains(c))

@@ -81,19 +81,16 @@ public class Building_GloomyWardrobe : Building, IThingHolderEvents<Apparel>, IH
 
     public bool Accepts(Thing t)
     {
-        if (!(t is Apparel))
+        if (t is not Apparel apparel)
         {
             return false;
         }
 
-        if (HeldApparel.Count < MaximumApparel)
-            return GetStoreSettings().AllowedToAccept(t) && innerContainer.CanAcceptAnyOf(t);
-
-        var ap = t as Apparel;
-        if (!innerContainer.InnerListForReading.Contains(ap))
+        if (HeldApparel.Count >= MaximumApparel && !innerContainer.InnerListForReading.Contains(apparel))
         {
             return false;
         }
+
         return GetStoreSettings().AllowedToAccept(t) && innerContainer.CanAcceptAnyOf(t);
     }
 
