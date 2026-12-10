@@ -1,0 +1,31 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+*.pdb
+
+# IDE and user-specific files
+.idea/
+.vs/
+*.suo
+*.user
+*.sln.docstates
+*.iml
+
+# Local and temporary files
+*.cache
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local RimWorld references
+RimworldData/
+RimworldSource/
+GloomyFix/

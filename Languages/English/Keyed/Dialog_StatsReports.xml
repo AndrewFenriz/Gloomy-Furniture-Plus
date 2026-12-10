@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <playSong>Play</playSong>
+  <playSongDesc>Playing custom song</playSongDesc>
+  <stopSong>Stop</stopSong>
+  <stopSongDesc>Stop custom Song and Recover Orignal Song List</stopSongDesc>
+  <nextSong>Next</nextSong>
+  <nextSongDesc>Select next random song</nextSongDesc>
+  <Pause>Pause</Pause>
+  <synchronize>Sync</synchronize>
+  <synchronizeDesc>Synchronize from Custom Song Folder</synchronizeDesc>
+
+  <WallAttachment_WarningNeedWall>Must be placed over a wall.</WallAttachment_WarningNeedWall>
+  <WallAttachment_WarningBlocked>Must be facing a passable tile.</WallAttachment_WarningBlocked>
+  <WallAttachment_Both>Must be placed over a wall, facing a passable tile.</WallAttachment_Both>
+
+  <DoorAttachment_WarningNeedWall>Must be placed over a wall.</DoorAttachment_WarningNeedWall>
+  <DoorAttachment_WarningBlocked>Must be facing a passable tile.</DoorAttachment_WarningBlocked>
+  <DoorAttachment_Both>Must be placed over a wall, facing a passable tile.</DoorAttachment_Both>
+
+  <PassableObject_CantPass>Must be placed on Passable object</PassableObject_CantPass>
+
+  <StandableObject_CantPass>Must be placed on Standable</StandableObject_CantPass>
+
+  <GL_WardrobeStoredInspect>Stored apparel: {0} / {1}</GL_WardrobeStoredInspect>
+
+  <GL_Wardrobe_AutoWearLabel>Policy auto-wear</GL_Wardrobe_AutoWearLabel>
+  <GL_Wardrobe_AutoWearDesc>When on, colonists may take and wear suitable apparel from this wardrobe according to their outfit policy (same idea as the outfit stand). Turn off for storage-only if you see job issues.</GL_Wardrobe_AutoWearDesc>
+  <GL_Wardrobe_AutoWearOnInspect>Outfit policy may use stored apparel.</GL_Wardrobe_AutoWearOnInspect>
+  <GL_Wardrobe_AutoWearOffInspect>Outfit policy ignores apparel here (storage only).</GL_Wardrobe_AutoWearOffInspect>
+
+  <EjectApparelTooltip>Remove this item from the wardrobe.</EjectApparelTooltip>
+
+</LanguageData>
