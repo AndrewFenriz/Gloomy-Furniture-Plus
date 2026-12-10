@@ -23,15 +23,15 @@ public class PlaceWorker_WallAttachmentNearby : PlaceWorker
         {
             var addonTarget = c - rot.FacingCell;
 
+            if (!c.InBounds(map) || !addonTarget.InBounds(map))
+            {
+                return "OutOfBounds".Translate();
+            }
+
             if (!c.Impassable(map))
             {
                 result = "WallAttachment_WarningNeedWall".Translate();
                 needWallFlag = true;
-            }
-            if (!c.InBounds(map) || !addonTarget.InBounds(map))
-            {
-                result = "OutOfBounds".Translate();
-                isInBound = false;
             }
 
             if ((!c.InNoBuildEdgeArea(map) && !addonTarget.InNoBuildEdgeArea(map)) || DebugSettings.godMode)

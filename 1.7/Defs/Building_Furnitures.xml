@@ -1477,11 +1477,11 @@
 		</comps>
 	</ThingDef>
 
-	<!-- 책장 (바닐라 Bookcase와 동일하게 Book 보관 + 시설 연구 보너스) -->
-	<ThingDef ParentName="BuildingBase">
+	<!-- 책장: BookcaseBase의 바닐라 책 보관·독서 보너스 사용 -->
+	<ThingDef ParentName="BookcaseBase">
 		<defName>GL_Bookshelf</defName>
 		<label>bookshelf</label>
-		<description>Increases research speed when placed near research table. Each research bench can  use two bookshelf.</description>
+		<description>Books stored here passively enhance academic work done nearby and increase the bookcase's beauty. Stored books never deteriorate.</description>
 		<graphicData>
 			<texPath>Things/Building/Furniture/GL_BookBox</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -1490,19 +1490,10 @@
 		</graphicData>
 		<thingClass>Gloomylynx.Building_GloomyBookshelf</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
-		<preventDroppingThingsOn>true</preventDroppingThingsOn>
-		<deselectedSelectionBracketFactor>0.3</deselectedSelectionBracketFactor>
 		<uiIconScale>0.65</uiIconScale>
 		<uiIconOffset>(0, 0.15)</uiIconOffset>
 		<size>(1,1)</size>
-		<altitudeLayer>Building</altitudeLayer>
-		<defaultPlacingRot>South</defaultPlacingRot>
-		<passability>PassThroughOnly</passability>
-		<castEdgeShadows>true</castEdgeShadows>
-		<fillPercent>0.4</fillPercent>
 		<designationCategory>OldStyleFurniture</designationCategory>
-		<minifiedDef>MinifiedThing</minifiedDef>
-		<canOverlapZones>false</canOverlapZones>
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 		<thingCategories>
 			<li>BuildingsMisc</li>
@@ -1523,26 +1514,7 @@
 		</stuffCategories>
 		<costStuffCount>150</costStuffCount>
 		<building>
-			<storageGroupTag>Bookcase</storageGroupTag>
 			<maxItemsInCell>10</maxItemsInCell>
-			<blueprintClass>Blueprint_StorageWithRoomHighlight</blueprintClass>
-			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
-			<ignoreStoredThingsBeauty>false</ignoreStoredThingsBeauty>
-			<fixedStorageSettings>
-				<filter>
-					<categories Inherit="False">
-						<li>Books</li>
-					</categories>
-				</filter>
-			</fixedStorageSettings>
-			<defaultStorageSettings>
-				<priority>Important</priority>
-				<filter>
-					<categories>
-						<li>Books</li>
-					</categories>
-				</filter>
-			</defaultStorageSettings>
 		</building>
 		<comps>
 			<li Class="Gloomylynx.CompProperties_GloomyBookshelfVisual">
@@ -1561,23 +1533,7 @@
 				<!-- 책이 없을 때 VerticalGraphic drawSize가 없으면 이 값 사용 -->
 				<bookSpineBaseDrawSize>(0.8, 0.8)</bookSpineBaseDrawSize>
 			</li>
-			<li Class="CompProperties_Facility">
-				<statOffsets>
-					<ResearchSpeedFactor>0.075</ResearchSpeedFactor>
-				</statOffsets>
-				<maxDistance>5</maxDistance>
-				<maxSimultaneous>2</maxSimultaneous>
-			</li>
 		</comps>
-		<placeWorkers>
-			<li>PlaceWorker_ShowFacilitiesConnections</li>
-			<li>PlaceWorker_DrawLinesToResearchTablesInRoom</li>
-		</placeWorkers>
-		<inspectorTabs>
-			<li>ITab_ContentsBooks</li>
-		</inspectorTabs>
-		<staticSunShadowHeight>0.5</staticSunShadowHeight>
-		<surfaceType>None</surfaceType>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 	</ThingDef>
 	
@@ -1759,20 +1715,15 @@
 		<designationCategory>OldStyleFurniture</designationCategory>
 	</ThingDef>	
 	<!-- 선반 -->
-	<ThingDef ParentName="FurnitureWithQualityBase">
+	<ThingDef ParentName="StorageShelfBase">
 		<defName>GL_Shelf</defName>
 		<label>shelf</label>
 		<description>A shelf for storing miscellaneous items. Items stored in this will not deteriorate, even if outside.</description>
-		<thingClass>Building_Storage</thingClass>
 		<graphicData>
 			<texPath>Things/Building/Furniture/GL_Shelf</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,2)</drawSize>
 		</graphicData>
-		<altitudeLayer>Building</altitudeLayer>
-		<passability>PassThroughOnly</passability>
-		<fillPercent>0.4</fillPercent>
-		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
 		</stuffCategories>
@@ -1784,31 +1735,23 @@
 			<Flammability>0.2</Flammability>
 		</statBases>
 		<size>(2,1)</size>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<building>
-			<maxItemsInCell>3</maxItemsInCell>
-			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
-			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
 			<defaultStorageSettings>
 				<priority>Important</priority>
 				<filter>
-					<categories>
+					<categories Inherit="False">
 						<li>Weapons</li>
 					</categories>
 				</filter>
 			</defaultStorageSettings>
 		</building>
-		<inspectorTabs>
-			<li>ITab_Storage</li>
-		</inspectorTabs>
-		<designationHotKey>Misc12</designationHotKey>
-		<staticSunShadowHeight>0.5</staticSunShadowHeight>
-		<surfaceType>Item</surfaceType>
-		<canOverlapZones>false</canOverlapZones>
-		<researchPrerequisites>
-			<li>ComplexFurniture</li>
-		</researchPrerequisites>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<comps>
+			<li>
+				<compClass>CompQuality</compClass>
+			</li>
+		</comps>
 	</ThingDef>
 	<!-- 개밥그릇 -->
 	<ThingDef ParentName="FurnitureWithQualityBase">

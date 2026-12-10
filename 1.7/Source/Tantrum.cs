@@ -14,7 +14,6 @@ public static class TantrumPatch
     {
         var harmonyInstance = new Harmony("com.Gloomylynx.rimworld.mod");
         harmonyInstance.Patch(AccessTools.Method(typeof(TantrumMentalStateUtility), "CanSmash"), null, new HarmonyMethod(patchType, "CanSmashPostfix"));
-        harmonyInstance.Patch(AccessTools.Method(typeof(Pawn), "CheckForDisturbedSleep"), new HarmonyMethod(patchType, "CheckForDisturbedSleepPrefix"));
     }
 
     public static void CanSmashPostfix(ref bool __result, Thing thing)
@@ -24,10 +23,6 @@ public static class TantrumPatch
             __result = false;
         }
 
-    }
-    public static bool CheckForDisturbedSleepPrefix(Pawn __instance)
-    {
-        return __instance?.CurrentBed()?.def?.defName != "GL_ClassyDoubleBed";
     }
 }
 
