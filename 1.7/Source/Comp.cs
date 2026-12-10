@@ -1,5 +1,4 @@
 ﻿using System.Collections.Generic;
-using System.Linq;
 using RimWorld;
 using Verse;
 using Verse.AI;
@@ -260,19 +259,6 @@ internal class CompSecondLayerOnOffable : ThingComp
     }
 }
 
-public class CompProperties_JukeBox:CompProperties
-{
-    public SongDef stopSong;
-    public override void ResolveReferences(ThingDef parentDef)
-    {
-        foreach(var s in from song in DefDatabase<SongDef>.AllDefs where song.defName =="Stop" select song)
-        {
-            stopSong = s;
-            break;
-        }
-    }
-}
-
 public class JoyGiver_ListenSong : JoyGiver_InteractBuilding
 {
     protected override bool CanInteractWith(Pawn pawn, Thing t, bool inBed)
@@ -281,6 +267,9 @@ public class JoyGiver_ListenSong : JoyGiver_InteractBuilding
         {
             return false;
         }
+
+        if (t.TryGetComp<CompJukeBox>() is not { IsPlaying: true })
+            return false;
 
         if (!inBed)
             return true;
@@ -299,8 +288,7 @@ public class JobDriver_ListenSong : JobDriver_WatchBuilding
 {
     protected override void WatchTickAction(int ticks)
     {
-        var thing = (Building)TargetA.Thing;
-        if (!thing.TryGetComp<CompPowerTrader>().PowerOn)
+        if (TargetA.Thing.TryGetComp<CompJukeBox>() is not { IsPlaying: true })
         {
             EndJobWith(JobCondition.Incompletable);
             return;

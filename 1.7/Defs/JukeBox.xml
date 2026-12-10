@@ -59,7 +59,7 @@
 			</watchBuildingStandDistanceRange>
 			<watchBuildingStandRectWidth>16</watchBuildingStandRectWidth>
 		</building>
-		<!--<designationCategory>Joy</designationCategory>-->
+		<designationCategory>Joy</designationCategory>
 		<placeWorkers>
 			<li>PlaceWorker_WatchArea</li>
 		</placeWorkers>
@@ -73,7 +73,7 @@
 			<!-- <li Class="CompProperties_RoomIdentifier"> -->
 				<!-- <roomStat>Impressiveness</roomStat> -->
 			<!-- </li> -->
-			<li Class="Gloomylynx.CompProperties_JukeBox">
+			<li Class="CompProperties">
 				<compClass>Gloomylynx.CompJukeBox</compClass>
 			</li>
 		</comps>
