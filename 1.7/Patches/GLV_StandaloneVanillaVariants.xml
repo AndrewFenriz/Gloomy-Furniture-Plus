@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Bed"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Bed</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="DoubleBed"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_DoubleBed</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="RoyalBed"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_RoyalBed</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="EndTable"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_EndTable</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Dresser"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Dresser</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Stool"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Stool</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="DiningChair"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_DiningChair</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="ToolCabinet"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_ToolCabinet</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Telescope"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Telescope</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="HoopstoneRing"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_HoopstoneRing</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="GameOfUrBoard"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_GameOfUrBoard</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="HorseshoesPin"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_HorseshoesPin</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="TubeTelevision"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_TubeTelevision</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="ChessTable"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_ChessTable</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="PokerTable"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_PokerTable</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="BilliardsTable"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_BilliardsTable</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Table1x2c"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Table1x2c</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Table2x2c"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Table2x2c</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Table2x4c"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Table2x4c</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Table3x3c"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Table3x3c</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="HandTailoringBench"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_HandTailoringBench</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="ElectricTailoringBench"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_ElectricTailoringBench</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="FueledSmithy"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_FueledSmithy</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="FueledStove"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_FueledStove</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Shelf"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_Shelf</value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
+		<attribute>Name</attribute>
+		<value>GLV_Vanilla_SimpleResearchBench</value>
+	</Operation>
+</Patch>

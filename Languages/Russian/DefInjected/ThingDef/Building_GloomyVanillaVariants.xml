@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GLV_Curtains.label>Занавеска для дверного проёма</GLV_Curtains.label>
+	<GLV_Curtains.description>Лёгкая занавеска, которая украшает дверной проём и не мешает проходу.</GLV_Curtains.description>
+	<Blueprint_GLV_Curtains.label>Занавеска для дверного проёма (план)</Blueprint_GLV_Curtains.label>
+	<Frame_GLV_Curtains.label>Занавеска для дверного проёма (каркас)</Frame_GLV_Curtains.label>
+	<Frame_GLV_Curtains.description>Лёгкая занавеска, которая украшает дверной проём и не мешает проходу.</Frame_GLV_Curtains.description>
+	<GLV_DiceTable.label>Стол для игры в кости</GLV_DiceTable.label>
+	<GLV_DiceTable.description>За этим столом колонисты могут играть в кости и отдыхать.</GLV_DiceTable.description>
+	<Blueprint_GLV_DiceTable.label>Стол для игры в кости (план)</Blueprint_GLV_DiceTable.label>
+	<Frame_GLV_DiceTable.label>Стол для игры в кости (каркас)</Frame_GLV_DiceTable.label>
+	<Frame_GLV_DiceTable.description>За этим столом колонисты могут играть в кости и отдыхать.</Frame_GLV_DiceTable.description>
+
+	<GLV_Bed.label>Кровать с резным изголовьем</GLV_Bed.label>
+	<GLV_Bed.description>Односпальная кровать с высоким деревянным изголовьем.</GLV_Bed.description>
+	<Blueprint_GLV_Bed.label>Кровать с резным изголовьем (план)</Blueprint_GLV_Bed.label>
+	<Frame_GLV_Bed.label>Кровать с резным изголовьем (каркас)</Frame_GLV_Bed.label>
+	<Frame_GLV_Bed.description>Односпальная кровать с высоким деревянным изголовьем.</Frame_GLV_Bed.description>
+	<GLV_DoubleBed.label>Двуспальная кровать с резным изголовьем</GLV_DoubleBed.label>
+	<GLV_DoubleBed.description>Просторная кровать для двоих с высоким деревянным изголовьем.</GLV_DoubleBed.description>
+	<Blueprint_GLV_DoubleBed.label>Двуспальная кровать с резным изголовьем (план)</Blueprint_GLV_DoubleBed.label>
+	<Frame_GLV_DoubleBed.label>Двуспальная кровать с резным изголовьем (каркас)</Frame_GLV_DoubleBed.label>
+	<Frame_GLV_DoubleBed.description>Просторная кровать для двоих с высоким деревянным изголовьем.</Frame_GLV_DoubleBed.description>
+	<GLV_RoyalBed.label>Королевская кровать с кружевным балдахином</GLV_RoyalBed.label>
+	<GLV_RoyalBed.description>Королевская кровать с декоративной рамой и кружевным балдахином.</GLV_RoyalBed.description>
+	<Blueprint_GLV_RoyalBed.label>Королевская кровать с кружевным балдахином (план)</Blueprint_GLV_RoyalBed.label>
+	<Frame_GLV_RoyalBed.label>Королевская кровать с кружевным балдахином (каркас)</Frame_GLV_RoyalBed.label>
+	<Frame_GLV_RoyalBed.description>Королевская кровать с декоративной рамой и кружевным балдахином.</Frame_GLV_RoyalBed.description>
+	<GLV_EndTable.label>Прикроватная тумба</GLV_EndTable.label>
+	<GLV_EndTable.description>Небольшая тумба, которую ставят рядом с кроватью.</GLV_EndTable.description>
+	<Blueprint_GLV_EndTable.label>Прикроватная тумба (план)</Blueprint_GLV_EndTable.label>
+	<Frame_GLV_EndTable.label>Прикроватная тумба (каркас)</Frame_GLV_EndTable.label>
+	<Frame_GLV_EndTable.description>Небольшая тумба, которую ставят рядом с кроватью.</Frame_GLV_EndTable.description>
+	<GLV_Dresser.label>Комод с резными фасадами</GLV_Dresser.label>
+	<GLV_Dresser.description>Комод с несколькими выдвижными ящиками.</GLV_Dresser.description>
+	<Blueprint_GLV_Dresser.label>Комод с резными фасадами (план)</Blueprint_GLV_Dresser.label>
+	<Frame_GLV_Dresser.label>Комод с резными фасадами (каркас)</Frame_GLV_Dresser.label>
+	<Frame_GLV_Dresser.description>Комод с несколькими выдвижными ящиками.</Frame_GLV_Dresser.description>
+	<GLV_Stool.label>Табурет с мягким сиденьем</GLV_Stool.label>
+	<GLV_Stool.description>Компактный табурет для кухни или мастерской.</GLV_Stool.description>
+	<Blueprint_GLV_Stool.label>Табурет с мягким сиденьем (план)</Blueprint_GLV_Stool.label>
+	<Frame_GLV_Stool.label>Табурет с мягким сиденьем (каркас)</Frame_GLV_Stool.label>
+	<Frame_GLV_Stool.description>Компактный табурет для кухни или мастерской.</Frame_GLV_Stool.description>
+	<GLV_DiningChair.label>Обеденный стул с высокой спинкой</GLV_DiningChair.label>
+	<GLV_DiningChair.description>Удобный стул для обеденного стола.</GLV_DiningChair.description>
+	<Blueprint_GLV_DiningChair.label>Обеденный стул с высокой спинкой (план)</Blueprint_GLV_DiningChair.label>
+	<Frame_GLV_DiningChair.label>Обеденный стул с высокой спинкой (каркас)</Frame_GLV_DiningChair.label>
+	<Frame_GLV_DiningChair.description>Удобный стул для обеденного стола.</Frame_GLV_DiningChair.description>
+
+	<GLV_ToolCabinet.label>Инструментальный шкаф</GLV_ToolCabinet.label>
+	<GLV_ToolCabinet.description>Ускоряет работу на производственных столах поблизости.</GLV_ToolCabinet.description>
+	<Blueprint_GLV_ToolCabinet.label>Инструментальный шкаф (план)</Blueprint_GLV_ToolCabinet.label>
+	<Frame_GLV_ToolCabinet.label>Инструментальный шкаф (каркас)</Frame_GLV_ToolCabinet.label>
+	<Frame_GLV_ToolCabinet.description>Ускоряет работу на производственных столах поблизости.</Frame_GLV_ToolCabinet.description>
+	<GLV_Telescope.label>Телескоп</GLV_Telescope.label>
+	<GLV_Telescope.description>Позволяет наблюдать за звёздным небом.</GLV_Telescope.description>
+	<Blueprint_GLV_Telescope.label>Телескоп (план)</Blueprint_GLV_Telescope.label>
+	<Frame_GLV_Telescope.label>Телескоп (каркас)</Frame_GLV_Telescope.label>
+	<Frame_GLV_Telescope.description>Позволяет наблюдать за звёздным небом.</Frame_GLV_Telescope.description>
+	<GLV_HoopstoneRing.label>Мишень для метания колец</GLV_HoopstoneRing.label>
+	<GLV_HoopstoneRing.description>Каменная мишень для игры в кольцеброс на свежем воздухе.</GLV_HoopstoneRing.description>
+	<Blueprint_GLV_HoopstoneRing.label>Мишень для метания колец (план)</Blueprint_GLV_HoopstoneRing.label>
+	<Frame_GLV_HoopstoneRing.label>Мишень для метания колец (каркас)</Frame_GLV_HoopstoneRing.label>
+	<Frame_GLV_HoopstoneRing.description>Каменная мишень для игры в кольцеброс на свежем воздухе.</Frame_GLV_HoopstoneRing.description>
+	<GLV_GameOfUrBoard.label>Игровая доска «Ур»</GLV_GameOfUrBoard.label>
+	<GLV_GameOfUrBoard.description>Доска для партии в древнюю настольную игру «Ур».</GLV_GameOfUrBoard.description>
+	<Blueprint_GLV_GameOfUrBoard.label>Игровая доска «Ур» (план)</Blueprint_GLV_GameOfUrBoard.label>
+	<Frame_GLV_GameOfUrBoard.label>Игровая доска «Ур» (каркас)</Frame_GLV_GameOfUrBoard.label>
+	<Frame_GLV_GameOfUrBoard.description>Доска для партии в древнюю настольную игру «Ур».</Frame_GLV_GameOfUrBoard.description>
+	<GLV_HorseshoesPin.label>Площадка для игры в подковы</GLV_HorseshoesPin.label>
+	<GLV_HorseshoesPin.description>Здесь можно отдыхать, бросая подковы в цель.</GLV_HorseshoesPin.description>
+	<Blueprint_GLV_HorseshoesPin.label>Площадка для игры в подковы (план)</Blueprint_GLV_HorseshoesPin.label>
+	<Frame_GLV_HorseshoesPin.label>Площадка для игры в подковы (каркас)</Frame_GLV_HorseshoesPin.label>
+	<Frame_GLV_HorseshoesPin.description>Здесь можно отдыхать, бросая подковы в цель.</Frame_GLV_HorseshoesPin.description>
+	<GLV_TubeTelevision.label>Ламповый телевизор</GLV_TubeTelevision.label>
+	<GLV_TubeTelevision.description>Показывает передачи, которыми колонисты могут развлечься.</GLV_TubeTelevision.description>
+	<Blueprint_GLV_TubeTelevision.label>Ламповый телевизор (план)</Blueprint_GLV_TubeTelevision.label>
+	<Frame_GLV_TubeTelevision.label>Ламповый телевизор (каркас)</Frame_GLV_TubeTelevision.label>
+	<Frame_GLV_TubeTelevision.description>Показывает передачи, которыми колонисты могут развлечься.</Frame_GLV_TubeTelevision.description>
+	<GLV_ChessTable.label>Шахматный стол</GLV_ChessTable.label>
+	<GLV_ChessTable.description>Для шахматных партий и спокойного отдыха.</GLV_ChessTable.description>
+	<Blueprint_GLV_ChessTable.label>Шахматный стол (план)</Blueprint_GLV_ChessTable.label>
+	<Frame_GLV_ChessTable.label>Шахматный стол (каркас)</Frame_GLV_ChessTable.label>
+	<Frame_GLV_ChessTable.description>Для шахматных партий и спокойного отдыха.</Frame_GLV_ChessTable.description>
+	<GLV_PokerTable.label>Покерный стол</GLV_PokerTable.label>
+	<GLV_PokerTable.description>За ним можно сыграть в покер в компании.</GLV_PokerTable.description>
+	<Blueprint_GLV_PokerTable.label>Покерный стол (план)</Blueprint_GLV_PokerTable.label>
+	<Frame_GLV_PokerTable.label>Покерный стол (каркас)</Frame_GLV_PokerTable.label>
+	<Frame_GLV_PokerTable.description>За ним можно сыграть в покер в компании.</Frame_GLV_PokerTable.description>
+	<GLV_BilliardsTable.label>Бильярдный стол</GLV_BilliardsTable.label>
+	<GLV_BilliardsTable.description>Для игры в бильярд.</GLV_BilliardsTable.description>
+	<Blueprint_GLV_BilliardsTable.label>Бильярдный стол (план)</Blueprint_GLV_BilliardsTable.label>
+	<Frame_GLV_BilliardsTable.label>Бильярдный стол (каркас)</Frame_GLV_BilliardsTable.label>
+	<Frame_GLV_BilliardsTable.description>Для игры в бильярд.</Frame_GLV_BilliardsTable.description>
+
+	<GLV_Table1x2c.label>Небольшой обеденный стол</GLV_Table1x2c.label>
+	<GLV_Table1x2c.description>Компактный стол для повседневных трапез.</GLV_Table1x2c.description>
+	<Blueprint_GLV_Table1x2c.label>Небольшой обеденный стол (план)</Blueprint_GLV_Table1x2c.label>
+	<Frame_GLV_Table1x2c.label>Небольшой обеденный стол (каркас)</Frame_GLV_Table1x2c.label>
+	<Frame_GLV_Table1x2c.description>Компактный стол для повседневных трапез.</Frame_GLV_Table1x2c.description>
+	<GLV_Table2x2c.label>Квадратный обеденный стол</GLV_Table2x2c.label>
+	<GLV_Table2x2c.description>Обеденный стол квадратной формы.</GLV_Table2x2c.description>
+	<Blueprint_GLV_Table2x2c.label>Квадратный обеденный стол (план)</Blueprint_GLV_Table2x2c.label>
+	<Frame_GLV_Table2x2c.label>Квадратный обеденный стол (каркас)</Frame_GLV_Table2x2c.label>
+	<Frame_GLV_Table2x2c.description>Обеденный стол квадратной формы.</Frame_GLV_Table2x2c.description>
+	<GLV_Table2x4c.label>Длинный обеденный стол</GLV_Table2x4c.label>
+	<GLV_Table2x4c.description>За длинным столом удобно собираться всей колонией.</GLV_Table2x4c.description>
+	<Blueprint_GLV_Table2x4c.label>Длинный обеденный стол (план)</Blueprint_GLV_Table2x4c.label>
+	<Frame_GLV_Table2x4c.label>Длинный обеденный стол (каркас)</Frame_GLV_Table2x4c.label>
+	<Frame_GLV_Table2x4c.description>За длинным столом удобно собираться всей колонией.</Frame_GLV_Table2x4c.description>
+	<GLV_Table3x3c.label>Большой квадратный обеденный стол</GLV_Table3x3c.label>
+	<GLV_Table3x3c.description>Просторный стол для общих трапез.</GLV_Table3x3c.description>
+	<Blueprint_GLV_Table3x3c.label>Большой квадратный обеденный стол (план)</Blueprint_GLV_Table3x3c.label>
+	<Frame_GLV_Table3x3c.label>Большой квадратный обеденный стол (каркас)</Frame_GLV_Table3x3c.label>
+	<Frame_GLV_Table3x3c.description>Просторный стол для общих трапез.</Frame_GLV_Table3x3c.description>
+
+	<GLV_HandTailoringBench.label>Ручной швейный стол</GLV_HandTailoringBench.label>
+	<GLV_HandTailoringBench.description>Позволяет шить одежду и другие вещи. Электричество не требуется.</GLV_HandTailoringBench.description>
+	<Blueprint_GLV_HandTailoringBench.label>Ручной швейный стол (план)</Blueprint_GLV_HandTailoringBench.label>
+	<Frame_GLV_HandTailoringBench.label>Ручной швейный стол (каркас)</Frame_GLV_HandTailoringBench.label>
+	<Frame_GLV_HandTailoringBench.description>Позволяет шить одежду и другие вещи. Электричество не требуется.</Frame_GLV_HandTailoringBench.description>
+	<GLV_ElectricTailoringBench.label>Электрический швейный стол</GLV_ElectricTailoringBench.label>
+	<GLV_ElectricTailoringBench.description>Для пошива одежды и других швейных работ. Требует электричества.</GLV_ElectricTailoringBench.description>
+	<Blueprint_GLV_ElectricTailoringBench.label>Электрический швейный стол (план)</Blueprint_GLV_ElectricTailoringBench.label>
+	<Frame_GLV_ElectricTailoringBench.label>Электрический швейный стол (каркас)</Frame_GLV_ElectricTailoringBench.label>
+	<Frame_GLV_ElectricTailoringBench.description>Для пошива одежды и других швейных работ. Требует электричества.</Frame_GLV_ElectricTailoringBench.description>
+	<GLV_FueledSmithy.label>Топливная кузница</GLV_FueledSmithy.label>
+	<GLV_FueledSmithy.description>Позволяет ковать металлические изделия, используя топливо.</GLV_FueledSmithy.description>
+	<Blueprint_GLV_FueledSmithy.label>Топливная кузница (план)</Blueprint_GLV_FueledSmithy.label>
+	<Frame_GLV_FueledSmithy.label>Топливная кузница (каркас)</Frame_GLV_FueledSmithy.label>
+	<Frame_GLV_FueledSmithy.description>Позволяет ковать металлические изделия, используя топливо.</Frame_GLV_FueledSmithy.description>
+	<GLV_FueledStove.label>Топливная плита</GLV_FueledStove.label>
+	<GLV_FueledStove.description>Готовит пищу, используя топливо.</GLV_FueledStove.description>
+	<Blueprint_GLV_FueledStove.label>Топливная плита (план)</Blueprint_GLV_FueledStove.label>
+	<Frame_GLV_FueledStove.label>Топливная плита (каркас)</Frame_GLV_FueledStove.label>
+	<Frame_GLV_FueledStove.description>Готовит пищу, используя топливо.</Frame_GLV_FueledStove.description>
+	<GLV_Shelf.label>Стеллаж</GLV_Shelf.label>
+	<GLV_Shelf.description>Удобное место для хранения вещей.</GLV_Shelf.description>
+	<Blueprint_GLV_Shelf.label>Стеллаж (план)</Blueprint_GLV_Shelf.label>
+	<Frame_GLV_Shelf.label>Стеллаж (каркас)</Frame_GLV_Shelf.label>
+	<Frame_GLV_Shelf.description>Удобное место для хранения вещей.</Frame_GLV_Shelf.description>
+	<GLV_SimpleResearchBench.label>Простой исследовательский стол</GLV_SimpleResearchBench.label>
+	<GLV_SimpleResearchBench.description>Стол для проведения исследований.</GLV_SimpleResearchBench.description>
+	<Blueprint_GLV_SimpleResearchBench.label>Простой исследовательский стол (план)</Blueprint_GLV_SimpleResearchBench.label>
+	<Frame_GLV_SimpleResearchBench.label>Простой исследовательский стол (каркас)</Frame_GLV_SimpleResearchBench.label>
+	<Frame_GLV_SimpleResearchBench.description>Стол для проведения исследований.</Frame_GLV_SimpleResearchBench.description>
+</LanguageData>
