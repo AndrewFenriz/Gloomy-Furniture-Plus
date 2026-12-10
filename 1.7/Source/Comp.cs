@@ -305,10 +305,4 @@ public class CompProperties_FlickableVent : CompProperties_Flickable
     }
 }
 
-public class CompFlickableVent : CompFlickable
-{
-    public override IEnumerable<Gizmo> CompGetGizmosExtra()
-    {
-        yield break;
-    }
-}
+public class CompFlickableVent : CompFlickable;
