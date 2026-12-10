@@ -1,125 +1,176 @@
 ﻿using System;
 using System.Collections.Generic;
 using RimWorld;
-using System.IO;
 using Verse;
+using Verse.Sound;
 using UnityEngine;
 
 namespace Gloomylynx;
 
 public class CompJukeBox : ThingComp
 {
-    public static bool currentState;
-    public CompPowerTrader compPowerTrader;
+    private CompPowerTrader compPowerTrader;
+    private CompFlickable compFlickable;
+    private Sustainer playingSustainer;
+    private JukeBoxTrack currentTrack;
+    private string currentTrackPath;
+    private bool isPlaying;
+
+    private bool IsOperational => compPowerTrader is { PowerOn: true } && (compFlickable == null || compFlickable.SwitchIsOn);
+
+    public bool IsPlaying => isPlaying && IsOperational;
 
     public override void PostSpawnSetup(bool respawningAfterLoad)
     {
         base.PostSpawnSetup(respawningAfterLoad);
-        JukeBoxCore.AddJukeBox(this);
         compPowerTrader = parent.GetComp<CompPowerTrader>();
+        compFlickable = parent.GetComp<CompFlickable>();
     }
-    public override void PostDeSpawn(Map map, DestroyMode destroying)
-    {
-        base.PostDeSpawn(map, destroying);
-        JukeBoxCore.RemoveJukeBox(this);
-        //마지막 한대면 복구
-    }
+
     public override void PostExposeData()
     {
-        //이미 존재하는 개체
         base.PostExposeData();
-        if (Scribe.mode == LoadSaveMode.ResolvingCrossRefs)
-        {
-            if(JukeBoxCore.orignalSongList.Count>0)
-            {
-                DefDatabase<SongDef>.Clear();
-                DefDatabase<SongDef>.Add(JukeBoxCore.orignalSongList);
-            }
-            JukeBoxCore.jukeBoxList.Clear();
-        }
-
-        if (Scribe.mode != LoadSaveMode.PostLoadInit)
-            return;
-
-        compPowerTrader = parent.GetComp<CompPowerTrader>();
-        if (compPowerTrader.PowerOn)
-        {
-            JukeBoxCore.AddJukeBox(this);
-        }
-
-        currentState = false;
+        Scribe_Values.Look(ref isPlaying, "isPlaying");
+        Scribe_Values.Look(ref currentTrackPath, "currentTrackPath");
     }
+
+    public override void PostDeSpawn(Map map, DestroyMode destroying)
+    {
+        StopSong();
+        base.PostDeSpawn(map, destroying);
+    }
+
     public override void ReceiveCompSignal(string signal)
     {
         base.ReceiveCompSignal(signal);
-        if (signal == "PowerTurnedOff")
+        if (signal is "PowerTurnedOff" or "FlickedOff")
         {
-            if(JukeBoxCore.orignalSongList.Count<=0)
-            {
-                JukeBoxCore.orignalSongList.AddRange(DefDatabase<SongDef>.AllDefs);
-            }
-            JukeBoxCore.RemoveJukeBox(this);
-        }
-        if (signal == "PowerTurnedOn")
-        {
-            JukeBoxCore.AddJukeBox(this);
+            StopSong();
         }
     }
-    public void PlaySong()
+
+    public override void CompTick()
     {
-        currentState = true;
-        if(JukeBoxCore.orignalSongList.Count<=0)
+        base.CompTick();
+        if (!isPlaying)
+            return;
+
+        if (!IsOperational)
         {
-            JukeBoxCore.orignalSongList.AddRange(DefDatabase<SongDef>.AllDefs);
+            StopSong();
+            return;
         }
-        if(JukeBoxCore.customSongList.Count<=0)
+
+        if (playingSustainer is null || playingSustainer.Ended)
         {
-            JukeBoxCore.Scanning();
-            if (JukeBoxCore.customSongList.Count <= 0)
+            var track = currentTrack ?? JukeBoxSongCatalog.FindByPath(currentTrackPath) ?? JukeBoxSongCatalog.GetRandomTrack(null);
+            if (track == null)
             {
-                Log.Error("Songs Folder is Empty");
+                StopSong();
                 return;
             }
+
+            StartSong(track);
+            return;
         }
-        DefDatabase<SongDef>.Clear();
-        DefDatabase<SongDef>.Add(JukeBoxCore.customSongList);
-        Find.MusicManagerPlay.ForcePlaySong(DefDatabase<SongDef>.GetRandom(),false);
+
+        playingSustainer?.Maintain();
     }
+
+    public void PlaySong()
+    {
+        if (!IsOperational)
+            return;
+
+        var track = JukeBoxSongCatalog.GetRandomTrack(currentTrack);
+        if (track == null)
+        {
+            Log.ErrorOnce("[GloomyFurniture] No playable songs found in Sounds/Songs.", 41071531);
+            StopSong();
+            return;
+        }
+
+        StartSong(track);
+    }
+
     public void NextSong()
     {
-        if(currentState)
+        if (!IsPlaying)
+            return;
+
+        var track = JukeBoxSongCatalog.GetRandomTrack(currentTrack);
+        if (track != null)
         {
-            Find.MusicManagerPlay.ForcePlaySong(DefDatabase<SongDef>.GetRandom(), false);
+            StartSong(track);
         }
     }
+
     public void StopSong()
     {
+        isPlaying = false;
+        currentTrack = null;
+        currentTrackPath = null;
+        playingSustainer?.End();
+        playingSustainer = null;
+    }
+
+    private void StartSong(JukeBoxTrack track)
+    {
+        playingSustainer?.End();
+        playingSustainer = null;
+
+        var subSound = new SubSoundDef
+        {
+            name = track.Name,
+            grains = new List<AudioGrain>
+            {
+                new AudioGrain_Clip { clipPath = track.ClipPath }
+            },
+            volumeRange = new FloatRange(12f, 12f),
+            distRange = new FloatRange(0f, 12f),
+            sustainLoop = true,
+            sustainLoopDurationRange = new FloatRange(track.Clip.length, track.Clip.length),
+            muteWhenPaused = true
+        };
+        var soundDef = new SoundDef
+        {
+            defName = $"GloomyFurniture_JukeBox_{parent.thingIDNumber}_{track.Name}",
+            sustain = true,
+            context = SoundContext.MapOnly,
+            maxVoices = 1,
+            maxSimultaneous = 1,
+            subSounds = new List<SubSoundDef> { subSound }
+        };
+
         try
         {
-            currentState = false;
-            if (JukeBoxCore.orignalSongList.Count <= 0)
+            soundDef.ResolveReferences();
+            var soundInfo = SoundInfo.InMap(parent, MaintenanceType.PerTick);
+            soundInfo.volumeFactor = 0.5f;
+            playingSustainer = SoundStarter.TrySpawnSustainer(soundDef, soundInfo);
+            if (playingSustainer == null)
             {
-                JukeBoxCore.orignalSongList.AddRange(DefDatabase<SongDef>.AllDefs);                    
-                //Log.Message("OriginalSongList is Empty");
+                Log.Error($"[GloomyFurniture] Failed to start jukebox track '{track.ClipPath}'.");
+                StopSong();
+                return;
             }
-            DefDatabase<SongDef>.Clear();
-            DefDatabase<SongDef>.Add(JukeBoxCore.orignalSongList);
-            Find.MusicManagerPlay.ForcePlaySong(((CompProperties_JukeBox)props).stopSong, false);
+
+            currentTrack = track;
+            currentTrackPath = track.ClipPath;
+            isPlaying = true;
         }
-        catch(Exception ee)
+        catch (Exception exception)
         {
-            Log.Error(ee.ToString());
+            StopSong();
+            Log.Error($"[GloomyFurniture] Failed to play jukebox track '{track.ClipPath}': {exception}");
         }
     }
-    public void Synchronize()
-    {
-        JukeBoxCore.Scanning();
-    }
+
     public override string CompInspectStringExtra()
     {
-        if (compPowerTrader is not { PowerOn: true }) return string.Empty;
+        if (!IsOperational) return string.Empty;
         string str = "State".Translate() + ": ";
-        if (currentState)
+        if (IsPlaying)
         {
             str += "Play".Translate();
         }
@@ -129,6 +180,7 @@ public class CompJukeBox : ThingComp
         }
         return str;
     }
+
     public override IEnumerable<Gizmo> CompGetGizmosExtra()
     {
         foreach (var c in base.CompGetGizmosExtra())
@@ -136,42 +188,25 @@ public class CompJukeBox : ThingComp
             yield return c;
         }
 
-        if (!compPowerTrader.PowerOn) yield break;
-        yield return new Command_Action
+        if (!IsOperational) yield break;
+        if (IsPlaying)
         {
-            defaultLabel = "nextSong".Translate(),
-            defaultDesc = "nextSongDesc".Translate(),
-            icon = ContentFinder<Texture2D>.Get("UI/Commands/Next"),
-            action = delegate
+            yield return new Command_Action
             {
-                try
-                {
-                    NextSong();
-                }
-                catch (Exception ee)
-                {
-                    Log.Error("NextSong " + ee);
-                }
-            }
-        };
-        if(!currentState)
+                defaultLabel = "nextSong".Translate(),
+                defaultDesc = "nextSongDesc".Translate(),
+                icon = ContentFinder<Texture2D>.Get("UI/Commands/Next"),
+                action = NextSong
+            };
+        }
+        if (!IsPlaying)
         {
             yield return new Command_Action
             {
                 defaultLabel = "playSong".Translate(),
                 defaultDesc = "playSongDesc".Translate(),
                 icon = ContentFinder<Texture2D>.Get("UI/Commands/Play"),
-                action = delegate
-                {
-                    try
-                    {
-                        PlaySong();
-                    }
-                    catch (Exception ee)
-                    {
-                        Log.Error("PlaySong " + ee);
-                    }
-                }
+                action = PlaySong
             };
         }
         else
@@ -181,161 +216,17 @@ public class CompJukeBox : ThingComp
                 defaultLabel = "stopSong".Translate(),
                 defaultDesc = "stopSongDesc".Translate(),
                 icon = ContentFinder<Texture2D>.Get("UI/Commands/Stop"),
-                action = delegate
-                {
-                    try
-                    {
-                        StopSong();
-                    }
-                    catch(Exception ee)
-                    {
-                        Log.Error("StopSong " + ee);
-                    }                            
-                }
+                action = StopSong
             };
         }
-        /*yield return new Command_Action
-            {
-                defaultLabel = "synchronize".Translate(),
-                defaultDesc = "synchronizeDesc".Translate(),
-                icon = ContentFinder<Texture2D>.Get("UI/Commands/Sync", true),
-                action = delegate ()
-                {
-                    Synchronize();
-                }
-            };*/
     }
 }
 
 [StaticConstructorOnStartup]
 public class JukeBoxMod : Mod
 {
-    public string RootDirectory => Content.RootDir;
-
     public JukeBoxMod(ModContentPack content) : base(content)
     {
-        JukeBoxCore.jukeBoxMod = this;
-    }
-}
-public class JukeBoxCore
-{
-    public static bool isInitialized;
-    public static JukeBoxMod jukeBoxMod;
-    public static List<SongDef> customSongList = new();
-    public static List<SongDef> orignalSongList=new();
-    public static HashSet<CompJukeBox> jukeBoxList = new();
-
-    public JukeBoxCore()
-    {
-        Current.Root_Play.musicManagerPlay = new MusicManagerPlay();
-    }
-    public static void Scanning()
-    {
-        isInitialized = true;
-        customSongList ??= new List<SongDef>();
-        try
-        {
-            var files = Directory.GetFiles(jukeBoxMod.RootDirectory + @"\Sounds\Songs", "*.*", SearchOption.AllDirectories);
-            for (var index = 0; index < files.Length; index++)
-            {
-                files[index] = Path.GetFileName(files[index]).Split('.')[0];
-            }
-            customSongList.Clear();
-            foreach (var s in files)
-            {
-                var songDef = new SongEntry(@"Songs/" + s)
-                {
-                    tense = false,
-                    playOnMap = true
-                };
-                customSongList.Add(songDef);
-            }
-            foreach (var s in files)
-            {
-                var songDef = new SongEntry(@"Songs/" + s);
-                songDef.defName = songDef.defName + "_tense";
-                songDef.playOnMap = true;
-                songDef.tense = true;
-                customSongList.Add(songDef);
-            }
-            if (customSongList.Count<=0)
-            {
-                customSongList.AddRange(DefDatabase<SongDef>.AllDefs);
-            }
-        }
-        catch (Exception ee)
-        {
-            Log.Error("Scanning Error - " + ee);
-        }
-    }
-    public static void AddJukeBox(CompJukeBox comp)
-    {
-        jukeBoxList.Add(comp);
-    }
-    public static void RemoveJukeBox(CompJukeBox comp)
-    {
-        if (jukeBoxList.Count ==1)
-        {
-            comp.StopSong();
-        }
-        jukeBoxList.Remove(comp);
-    }
-}
-public class SongEntry : SongDef, IExposable
-{
-    public SongEntry(string path)
-    {
-        clipPath = path;
-        if (defName == "UnnamedDef")
-        {
-            var array = clipPath.Split(new char[]
-            {
-                '/',
-                '\\'
-            });
-            defName = array[array.Length - 1];
-        }
-        clip = clip = ContentFinder<AudioClip>.Get(clipPath);
-    }
-    public override void PostLoad()
-    {
-        base.PostLoad();
-        if (defName != "UnnamedDef")
-            return;
-
-        var array = clipPath.Split(new char[]
-        {
-            '/',
-            '\\'
-        });
-        defName = array[array.Length - 1];
-    }
-
-    public void ExposeData()
-    {
-        Scribe_Values.Look(ref clipPath, "clipPath");
-        Scribe_Values.Look(ref defName, "defName");
-        Scribe_Collections.Look(ref allowedSeasons, "allowedSeasons", LookMode.Undefined, new object[0]);
-        Scribe_Values.Look(ref allowedTimeOfDay, "allowedTimeOfDay", TimeOfDay.Any);
-        Scribe_Values.Look(ref tense, "tense");
-        Scribe_Values.Look(ref commonality, "commonality", 1f);
-        Scribe_Values.Look(ref playOnMap, "playOnMap", true);
-        Scribe_Values.Look(ref volume, "volume", 1f);
-        if (Scribe.mode == LoadSaveMode.PostLoadInit)
-        {
-            PostLoad();
-        }
-        if (Scribe.mode == LoadSaveMode.ResolvingCrossRefs)
-        {
-            ResolveReferences();
-        }
-    }
-    public override void ResolveReferences()
-    {
-        base.ResolveReferences();
-        LongEventHandler.ExecuteWhenFinished(delegate
-        {
-            clip = ContentFinder<AudioClip>.Get(clipPath);
-        });
+        JukeBoxSongCatalog.SetModRootDirectory(Content.RootDir);
     }
 }
