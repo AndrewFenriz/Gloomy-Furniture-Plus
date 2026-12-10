@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="ED_Embrasure" MayRequire="Jaxxa.ED.Embrasures">
+		<defName>GL_Embrasure</defName>
+		<label>Gloomy embrasure</label>
+		<description>An opening in the wall lets colonists fire and throw grenades while under cover.</description>
+		<costStuffCount>15</costStuffCount>
+		<fillPercent>0.70</fillPercent>
+		<uiIconPath>Things/Building/Linked/GL_Embrasure_MenuIcon</uiIconPath>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<statBases>
+			<MaxHitPoints>250</MaxHitPoints>
+			<WorkToBuild>600</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Linked/GL_Embrasure</texPath>
+			<graphicClass>Graphic_Appearances</graphicClass>
+		</graphicData>
+	</ThingDef>
+</Defs>
