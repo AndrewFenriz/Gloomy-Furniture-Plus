@@ -16,7 +16,7 @@ public class Building_GloomyDecoScarecrow : Building
         base.DrawAt(drawLoc, flip);
 
         overlayGraphic ??= GraphicDatabase.Get<Graphic_Multi>("GloomyDeco/ScarecrowUP");
-        Graphics.DrawMesh(OverlayMesh, drawLoc + OverlayOffset, Rotation.AsQuat,
+        Graphics.DrawMesh(OverlayMesh, drawLoc + OverlayOffset, Rot4.North.AsQuat,
             overlayGraphic.MatAt(Rotation, this), 0);
     }
 }

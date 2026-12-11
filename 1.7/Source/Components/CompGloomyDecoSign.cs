@@ -35,7 +35,7 @@ public class CompGloomyDecoSign : ThingComp
     {
         base.PostDraw();
 
-        cropMaterial ??= thingDef.graphic.MatSouth;
+        cropMaterial ??= new Material(thingDef.graphic.MatSouth) { shader = ShaderDatabase.Cutout };
         signMaterial ??= GraphicDatabase.Get<Graphic_Single>("GloomyDeco/SignUP",
             ShaderDatabase.CutoutComplex, Vector2.zero, parent.DrawColor).MatAt(parent.Rotation, parent);
 

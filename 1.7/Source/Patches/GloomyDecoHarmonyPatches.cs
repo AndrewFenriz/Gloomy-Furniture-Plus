@@ -83,6 +83,6 @@ public static class GloomyDecoHarmonyPatches
     {
         var pawn = __instance.pawn;
         return mem != ThoughtDefOf.SoakingWet || pawn?.Spawned != true ||
-               pawn.Position.GetEdifice(pawn.Map)?.def != GloomyDecoDefOf.GloomyDeco_Boat;
+               pawn.Position.GetFirstBuilding(pawn.Map)?.def != GloomyDecoDefOf.GloomyDeco_Boat;
     }
 }
