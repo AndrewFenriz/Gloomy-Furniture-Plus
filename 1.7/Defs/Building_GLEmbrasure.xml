@@ -7,7 +7,7 @@
 		<costStuffCount>15</costStuffCount>
 		<fillPercent>0.70</fillPercent>
 		<uiIconPath>Things/Building/Linked/GloomyFurniture/Embrasure_MenuIcon</uiIconPath>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<statBases>
 			<MaxHitPoints>250</MaxHitPoints>
 			<WorkToBuild>600</WorkToBuild>

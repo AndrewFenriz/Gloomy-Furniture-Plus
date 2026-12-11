@@ -398,4 +398,23 @@
 		<interactionCellOffset>(0,0,0)</interactionCellOffset>
 	</ThingDef>
 
+	<!-- Vanilla production facility visual variant -->
+	<ThingDef ParentName="Gloomy_Vanilla_ToolCabinet">
+		<defName>Gloomy_ToolCabinet</defName>
+		<label>Gloomy tool cabinet</label>
+		<description>A Gloomy visual alternative to the vanilla tool cabinet. Its facility effects and gameplay properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<graphicData>
+			<texPath>Things/Building/Linked/GloomyVariants/ToolCabinet</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(4,4)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+	</ThingDef>
+
 </Defs>

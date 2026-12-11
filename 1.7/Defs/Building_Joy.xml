@@ -286,6 +286,94 @@
 		<uiIconScale>0.64</uiIconScale>
 	</ThingDef>
 
+	<!-- Vanilla recreation visual variants -->
+	<ThingDef ParentName="Gloomy_Vanilla_Telescope">
+		<defName>Gloomy_Telescope</defName>
+		<label>Gloomy telescope</label>
+		<description>A Gloomy visual alternative to the vanilla telescope. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<graphicData>
+			<texPath>Things/Building/Joy/GloomyVariants/Telescope</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+			<shadowData>
+				<volume>(0.5,0.3,0.4)</volume>
+			</shadowData>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="Gloomy_Vanilla_HoopstoneRing">
+		<defName>Gloomy_HoopstoneRing</defName>
+		<label>Gloomy hoopstone ring</label>
+		<description>A Gloomy visual alternative to the vanilla hoopstone ring. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<graphicData>
+			<texPath>Things/Building/Joy/GloomyVariants/HoopstoneRing</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<shadowData>
+				<volume>(0.08,0.2,0.08)</volume>
+				<offset>(0,0,-0.47)</offset>
+			</shadowData>
+			<damageData>
+				<rect>(0.3,0.3,0.4,0.4)</rect>
+			</damageData>
+		</graphicData>
+		<rotatable>true</rotatable>
+	</ThingDef>
+	<ThingDef ParentName="Gloomy_Vanilla_GameOfUrBoard">
+		<defName>Gloomy_GameOfUrBoard</defName>
+		<label>Gloomy game of Ur board</label>
+		<description>A Gloomy visual alternative to the vanilla game of Ur board. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<graphicData>
+			<texPath>Things/Building/Joy/GloomyVariants/GameOfUr</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="Gloomy_Vanilla_HorseshoesPin">
+		<defName>Gloomy_HorseshoesPin</defName>
+		<label>Gloomy horseshoes pin</label>
+		<description>A Gloomy visual alternative to the vanilla horseshoes pin. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<graphicData>
+			<texPath>Things/Building/Joy/GloomyVariants/HorseshoesPin</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(1,1)</drawSize>
+			<shadowData>
+				<volume>(0.08,0.2,0.08)</volume>
+				<offset>(0,0,-0.1)</offset>
+			</shadowData>
+			<damageData>
+				<rect>(0.3,0.3,0.4,0.4)</rect>
+			</damageData>
+		</graphicData>
+		<rotatable>true</rotatable>
+	</ThingDef>
+	<ThingDef ParentName="Gloomy_Vanilla_ChessTable">
+		<defName>Gloomy_ChessTable</defName>
+		<label>Gloomy chess table</label>
+		<description>A Gloomy visual alternative to the vanilla chess table. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
+		<graphicData>
+			<texPath>Things/Building/Joy/GloomyVariants/ChessTable</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,2)</drawSize>
+			<shadowData>
+				<volume>(0.65,0.25,0.6)</volume>
+				<offset>(0,0,-0.15)</offset>
+			</shadowData>
+			<damageData>
+				<rect>(0.09375,0.296875,0.796875,0.703125)</rect>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+	</ThingDef>
+
 	<JoyGiverDef>
 		<defName>JoyGiver_Gloomy_PlayDice</defName>
 		<giverClass>JoyGiver_InteractBuildingSitAdjacent</giverClass>

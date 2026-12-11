@@ -98,7 +98,7 @@
 		<neverMultiSelect>true</neverMultiSelect>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<holdsRoof>true</holdsRoof>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<uiOrder>2000</uiOrder>
 		<staticSunShadowHeight>1.0</staticSunShadowHeight>
 		<blockLight>true</blockLight>
@@ -194,7 +194,7 @@
 		<useStuffTerrainAffordance>true</useStuffTerrainAffordance>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<holdsRoof>true</holdsRoof>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<uiOrder>2000</uiOrder>
 		<staticSunShadowHeight>1.0</staticSunShadowHeight>
 		<blockLight>true</blockLight>
@@ -306,7 +306,7 @@
 				<commandDescKey>CommandDesignateOpenCloseVentDesc</commandDescKey>
 			</li>
 		</comps>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
@@ -385,7 +385,7 @@
 				<commandDescKey>CommandDesignateOpenCloseVentDesc</commandDescKey>
 			</li>
 		</comps>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
@@ -415,7 +415,7 @@
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
 
 	<!-- 창문 -->
@@ -502,7 +502,7 @@
 			<canPlaceOverWall>true</canPlaceOverWall>
 			<supportsWallAttachments>true</supportsWallAttachments>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
@@ -572,7 +572,7 @@
 			<canPlaceOverWall>true</canPlaceOverWall>
 			<supportsWallAttachments>true</supportsWallAttachments>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
@@ -625,7 +625,7 @@
 		<rotatable>false</rotatable>
 		<selectable>true</selectable>
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<staticSunShadowHeight>1.0</staticSunShadowHeight>
 		<blockLight>false</blockLight>
 		<canOverlapZones>false</canOverlapZones>
@@ -667,7 +667,7 @@
 				<texPath>Things/Building/Furniture/DoorOld_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
 
 	<!-- 문틀 -->
@@ -691,7 +691,7 @@
 				<li>Wall</li>
 				<li>Rock</li>
 			</linkFlags>
-			<drawSize>(3.25,3.25)</drawSize>
+			<drawSize>(4,4)</drawSize>
 		</graphicData>
 		<uiIconScale>1.75</uiIconScale>
 		<uiIconOffset>(0,0.15)</uiIconOffset>
@@ -709,7 +709,7 @@
 		<designationHotKey>Misc12</designationHotKey>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<clearBuildingArea>false</clearBuildingArea>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<tradeability>None</tradeability>
 		<building>
 			<isEdifice>false</isEdifice>

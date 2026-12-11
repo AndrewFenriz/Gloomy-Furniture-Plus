@@ -31,4 +31,14 @@
 			<li>Designator_Deconstruct</li>
 		</specialDesignatorClasses>
 	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>GloomyConstruction</defName>
+		<label>GF - Construction</label>
+		<order>520</order>
+		<specialDesignatorClasses>
+			<li>Designator_Cancel</li>
+			<li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+	</DesignationCategoryDef>
 </Defs>

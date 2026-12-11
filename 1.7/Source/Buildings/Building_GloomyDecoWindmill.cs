@@ -1,9 +1,9 @@
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace Gloomylynx.Buildings;
 
-public class CompGloomyDecoWindmill : ThingComp
+public class Building_GloomyDecoWindmill : Building
 {
     private static readonly Vector3 FixedOffset = new(0.02f, 0.5f, 0.58f);
 
@@ -15,29 +15,28 @@ public class CompGloomyDecoWindmill : ThingComp
 
     private Material wingMaterial;
 
-    public override void CompTick()
+    protected override void Tick()
     {
-        base.CompTick();
-        rotation += parent.Map.windManager.WindSpeed;
-        if (rotation >= 360f)
+        base.Tick();
+        if (Map != null)
         {
-            rotation %= 360f;
+            rotation = (rotation + Map.windManager.WindSpeed) % 360f;
         }
     }
 
-    public override void PostDraw()
+    protected override void DrawAt(Vector3 drawLoc, bool flip = false)
     {
-        base.PostDraw();
+        base.DrawAt(drawLoc, flip);
         mesh ??= new GraphicMeshSet(4f, 4f).MeshAt(Rot4.North);
         wingMaterial ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/GloomyDeco/Outdoor/Windmill_Wing",
-            ShaderDatabase.CutoutComplex, Vector2.zero, parent.DrawColor).MatSingle;
+            ShaderDatabase.CutoutComplex, Vector2.zero, DrawColor).MatSingle;
 
-        Graphics.DrawMesh(mesh, parent.DrawPos + FixedOffset, Tilt * GenMath.ToQuat(-rotation), wingMaterial, 0);
+        Graphics.DrawMesh(mesh, drawLoc + FixedOffset, Tilt * GenMath.ToQuat(-rotation), wingMaterial, 0);
     }
 
-    public override void PostExposeData()
+    public override void ExposeData()
     {
-        base.PostExposeData();
+        base.ExposeData();
         Scribe_Values.Look(ref rotation, "rotation");
     }
 }

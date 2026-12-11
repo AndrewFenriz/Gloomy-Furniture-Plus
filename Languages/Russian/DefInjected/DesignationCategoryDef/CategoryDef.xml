@@ -1,8 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <OldStyleFurniture.label>GF - мебель</OldStyleFurniture.label>
-  <OldStyleDeco.label>GF - декор</OldStyleDeco.label>
+  <OldStyleFurniture.label>GF - Мебель</OldStyleFurniture.label>
+  <OldStyleDeco.label>GF - Декор</OldStyleDeco.label>
+  <GloomyConstruction.label>GF - постройка</GloomyConstruction.label>
 
 
 </LanguageData>

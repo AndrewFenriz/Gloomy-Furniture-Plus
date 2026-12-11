@@ -28,5 +28,10 @@
   <GL_Bonfire_Frame.label>очаг (сборка)</GL_Bonfire_Frame.label>
   <GL_Bonfire_Frame.description>Позволяет готовить еду и обогревать помещение. Горит в течение нескольких дней. Как и любой другой источник тепла, костёр следует размещать внутри закрытого помещения, которое он будет обогревать. Перезаправляемый.</GL_Bonfire_Frame.description>
 
+  <Gloomy_ToolCabinet.label>Инструментальный шкаф</Gloomy_ToolCabinet.label>
+  <Gloomy_ToolCabinet.description>Ускоряет работу на производственных столах поблизости.</Gloomy_ToolCabinet.description>
+  <Blueprint_Gloomy_ToolCabinet.label>Инструментальный шкаф (план)</Blueprint_Gloomy_ToolCabinet.label>
+  <Frame_Gloomy_ToolCabinet.label>Инструментальный шкаф (каркас)</Frame_Gloomy_ToolCabinet.label>
+  <Frame_Gloomy_ToolCabinet.description>Ускоряет работу на производственных столах поблизости.</Frame_Gloomy_ToolCabinet.description>
 
 </LanguageData>

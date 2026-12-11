@@ -39,7 +39,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	
@@ -84,7 +84,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	
@@ -129,7 +129,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	
@@ -173,7 +173,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	

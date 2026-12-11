@@ -36,7 +36,7 @@
 		<clearBuildingArea>false</clearBuildingArea>
 		<tradeability>None</tradeability>
 		<minifiedDef>MinifiedThing</minifiedDef>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<building>
 			<isEdifice>false</isEdifice>
 		</building>

@@ -63,6 +63,7 @@
 		<defName>GloomyDeco_Windmill</defName>
 		<label>windmill</label>
 		<description>A giant wheel that spins from the force of winds. This potential source of mechanical work is merely built for the colonists' amusement.</description>
+		<thingClass>Gloomylynx.Buildings.Building_GloomyDecoWindmill</thingClass>
 		<graphicData>
 			<texPath>Things/Building/GloomyDeco/Outdoor/Windmill_Tower</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -100,11 +101,6 @@
 		<fillPercent>1.0</fillPercent>
 		<tickerType>Normal</tickerType>
 		<rotatable>false</rotatable>
-		<comps>
-			<li>
-				<compClass>Gloomylynx.Components.CompGloomyDecoWindmill</compClass>
-			</li>
-		</comps>
 	</ThingDef>
 
 	<ThingDef ParentName="GloomyDecoBuildingBase">

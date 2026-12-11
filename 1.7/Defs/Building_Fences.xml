@@ -90,7 +90,7 @@
 			</blueprintGraphicData>
 			<paintable>true</paintable>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<uiOrder>2020</uiOrder>
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
@@ -152,6 +152,6 @@
 			</relatedBuildCommands>
 			<preferConnectingToFences>true</preferConnectingToFences>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
 </Defs>
