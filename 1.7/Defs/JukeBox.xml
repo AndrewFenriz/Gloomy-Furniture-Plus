@@ -74,7 +74,7 @@
 				<!-- <roomStat>Impressiveness</roomStat> -->
 			<!-- </li> -->
 			<li Class="CompProperties">
-				<compClass>Gloomylynx.CompJukeBox</compClass>
+				<compClass>Gloomylynx.Components.CompJukeBox</compClass>
 			</li>
 		</comps>
 		<tradeTags>
@@ -84,7 +84,7 @@
 
 	<JoyGiverDef>
 		<defName>JoyGiver_ListenSong</defName>
-		<giverClass>Gloomylynx.JoyGiver_ListenSong</giverClass>
+		<giverClass>Gloomylynx.Jobs.JoyGiver_ListenSong</giverClass>
 		<baseChance>3.5</baseChance>
 		<canDoWhileInBed>true</canDoWhileInBed>
 		<thingDefs>
@@ -101,7 +101,7 @@
 	
 	<JobDef>
 		<defName>JobDef_ListenSong</defName>
-		<driverClass>Gloomylynx.JobDriver_ListenSong</driverClass>
+		<driverClass>Gloomylynx.Jobs.JobDriver_ListenSong</driverClass>
 		<reportString>listening song.</reportString>
 		<joyDuration>4000</joyDuration>
 		<joySkill>Artistic</joySkill>
