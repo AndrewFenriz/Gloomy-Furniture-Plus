@@ -1,139 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ThingDef ParentName="Gloomy_Vanilla_Bed">
-		<defName>Gloomy_Bed</defName>
-		<label>Gloomy bed</label>
-		<description>A Gloomy visual alternative to the vanilla single bed. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bedSingle</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(3,4)</drawSize>
-			<damageData>
-				<rect>(0,0.05,1,1.95)</rect>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_DoubleBed">
-		<defName>Gloomy_DoubleBed</defName>
-		<label>Gloomy double bed</label>
-		<description>A Gloomy visual alternative to the vanilla double bed. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bedDouble</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(4.05,4.05)</drawSize>
-			<damageData>
-				<rect>(0,0.05,2,1.95)</rect>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_RoyalBed">
-		<defName>Gloomy_RoyalBed</defName>
-		<label>Gloomy royal bed</label>
-		<description>A Gloomy visual alternative to the vanilla royal bed, with decorative frame and lace. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_ClassyDoubleBed</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0,0.05,2,1.95)</rect>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="Gloomylynx.Components.CompProperties_SecondLayerFollow">
-				<graphicData>
-					<texPath>Things/Building/Furniture/GL_ClassyDoubleBedFrame</texPath>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<shaderType>Transparent</shaderType>
-					<drawSize>(4,4)</drawSize>
-				</graphicData>
-				<altitudeLayer>Pawn</altitudeLayer>
-			</li>
-			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
-				<graphicData>
-					<texPath>Things/Building/Furniture/GL_ClassyDoubleBedLace</texPath>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<shaderType>Transparent</shaderType>
-					<drawSize>(4.05,4.05)</drawSize>
-					<color>(1,1,1,0.93)</color>
-				</graphicData>
-				<altitudeLayer>Blueprint</altitudeLayer>
-			</li>
-		</comps>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_EndTable">
-		<defName>Gloomy_EndTable</defName>
-		<label>Gloomy end table</label>
-		<description>A Gloomy visual alternative to the vanilla end table. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_EndTable</texPath>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_Dresser">
-		<defName>Gloomy_Dresser</defName>
-		<label>Gloomy dresser</label>
-		<description>A Gloomy visual alternative to the vanilla dresser. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Dresser</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_Stool">
-		<defName>Gloomy_Stool</defName>
-		<label>Gloomy stool</label>
-		<description>A Gloomy visual alternative to the vanilla stool. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Chair2</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(3,3)</drawSize>
-			<damageData>
-				<rectN>(0.125,0.296875,0.734375,0.421875)</rectN>
-				<rectS>(0.125,0.296875,0.734375,0.421875)</rectS>
-				<rectE>(0.234375,0.296875,0.5,0.546875)</rectE>
-				<rectW>(0.234375,0.296875,0.5,0.546875)</rectW>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-			<shadowData>
-				<volume>(0.18,0.23,0.18)</volume>
-			</shadowData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_DiningChair">
-		<defName>Gloomy_DiningChair</defName>
-		<label>Gloomy dining chair</label>
-		<description>A Gloomy visual alternative to the vanilla dining chair. Its gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Chair</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(3,3)</drawSize>
-			<damageData>
-				<rectN>(0.25,0.234375,0.5,0.28125)</rectN>
-				<rectS>(0.25,0.234375,0.5,0.28125)</rectS>
-				<rectE>(0.28125,0.25,0.453125,0.25)</rectE>
-				<rectW>(0.28125,0.25,0.453125,0.25)</rectW>
-			</damageData>
-			<shadowData>
-				<volume>(0.23,0.26,0.23)</volume>
-			</shadowData>
-		</graphicData>
-	</ThingDef>
-
 	<ThingDef ParentName="Gloomy_Vanilla_ToolCabinet">
 		<defName>Gloomy_ToolCabinet</defName>
 		<label>Gloomy tool cabinet</label>
 		<description>A Gloomy visual alternative to the vanilla tool cabinet. Its facility effects and gameplay properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Linked/GLV_ToolCabinet</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -151,6 +22,7 @@
 		<defName>Gloomy_Telescope</defName>
 		<label>Gloomy telescope</label>
 		<description>A Gloomy visual alternative to the vanilla telescope. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_Telescope</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -164,6 +36,7 @@
 		<defName>Gloomy_HoopstoneRing</defName>
 		<label>Gloomy hoopstone ring</label>
 		<description>A Gloomy visual alternative to the vanilla hoopstone ring. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_HoopstoneRing</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -182,6 +55,7 @@
 		<defName>Gloomy_GameOfUrBoard</defName>
 		<label>Gloomy game of Ur board</label>
 		<description>A Gloomy visual alternative to the vanilla game of Ur board. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_GameOfUr</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -193,6 +67,7 @@
 		<defName>Gloomy_HorseshoesPin</defName>
 		<label>Gloomy horseshoes pin</label>
 		<description>A Gloomy visual alternative to the vanilla horseshoes pin. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_HorseshoesPin</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -211,6 +86,7 @@
 		<defName>Gloomy_TubeTelevision</defName>
 		<label>Gloomy tube television</label>
 		<description>A Gloomy visual alternative to the vanilla tube television. Its entertainment properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_TubeTelevision</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -224,6 +100,7 @@
 		<defName>Gloomy_ChessTable</defName>
 		<label>Gloomy chess table</label>
 		<description>A Gloomy visual alternative to the vanilla chess table. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_ChessTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -245,6 +122,7 @@
 		<defName>Gloomy_PokerTable</defName>
 		<label>Gloomy poker table</label>
 		<description>A Gloomy visual alternative to the vanilla poker table. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_PokerTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -260,6 +138,7 @@
 		<defName>Gloomy_BilliardsTable</defName>
 		<label>Gloomy billiards table</label>
 		<description>A Gloomy visual alternative to the vanilla billiards table. Its recreation properties are unchanged.</description>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
 			<texPath>Things/Building/Joy/GLV_BilliardsTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -270,171 +149,6 @@
 				<cornerTR>Damage/Corner</cornerTR>
 				<cornerBL>Damage/Corner</cornerBL>
 				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-
-	<ThingDef ParentName="Gloomy_Vanilla_Table1x2c">
-		<defName>Gloomy_Table1x2c</defName>
-		<label>Gloomy small dining table</label>
-		<description>A Gloomy visual alternative to the vanilla small dining table. Its size, seating and gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Table/RGK_Table2x1</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_Table2x2c">
-		<defName>Gloomy_Table2x2c</defName>
-		<label>Gloomy dining table</label>
-		<description>A Gloomy visual alternative to the vanilla dining table. Its size, seating and gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_TableC2x2</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_Table2x4c">
-		<defName>Gloomy_Table2x4c</defName>
-		<label>Gloomy large dining table</label>
-		<description>A Gloomy visual alternative to the vanilla large dining table. Its size, seating and gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Table/RGK_Tableb3x2</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_Table3x3c">
-		<defName>Gloomy_Table3x3c</defName>
-		<label>Gloomy square dining table</label>
-		<description>A Gloomy visual alternative to the vanilla square dining table. Its size, seating and gameplay properties are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Table/RGK_Table3x3</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-
-	<ThingDef ParentName="Gloomy_Vanilla_HandTailoringBench">
-		<defName>Gloomy_HandTailoringBench</defName>
-		<label>Gloomy hand tailoring bench</label>
-		<description>A Gloomy visual alternative to the vanilla hand tailoring bench. Its recipes and work speed are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Production/GLV_HandTailoringBench</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>3.7</drawSize>
-			<shaderType>CutoutComplex</shaderType>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_ElectricTailoringBench">
-		<defName>Gloomy_ElectricTailoringBench</defName>
-		<label>Gloomy electric tailoring bench</label>
-		<description>A Gloomy visual alternative to the vanilla electric tailoring bench. Its recipes and work speed are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Production/GL_TailoringBench</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>3.7</drawSize>
-			<shaderType>CutoutComplex</shaderType>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_FueledSmithy">
-		<defName>Gloomy_FueledSmithy</defName>
-		<label>Gloomy fueled smithy</label>
-		<description>A Gloomy visual alternative to the vanilla fueled smithy. Its recipes and fuel use are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Production/GL_Smithy</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>3.7</drawSize>
-			<shadowData>
-				<volume>(2.8,0.35,0.59)</volume>
-				<offset>(0,0,0.08)</offset>
-			</shadowData>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_FueledStove">
-		<defName>Gloomy_FueledStove</defName>
-		<label>Gloomy fueled stove</label>
-		<description>A Gloomy visual alternative to the vanilla fueled stove. Its recipes and fuel use are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Production/RGK_Countertop</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(4,4)</drawSize>
-			<shaderType>CutoutComplex</shaderType>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
-			</damageData>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_Shelf">
-		<defName>Gloomy_Shelf</defName>
-		<label>Gloomy shelf</label>
-		<description>A Gloomy visual alternative to the vanilla shelf. Its storage settings and capacity are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_Shelf</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(3,2)</drawSize>
-		</graphicData>
-	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_SimpleResearchBench">
-		<defName>Gloomy_SimpleResearchBench</defName>
-		<label>Gloomy simple research bench</label>
-		<description>A Gloomy visual alternative to the vanilla simple research bench. Its research speed and facility behavior are unchanged.</description>
-		<graphicData>
-			<texPath>Things/Building/Production/RGK_reserch</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>4</drawSize>
-			<damageData>
-				<cornerTL>Damage/Corner</cornerTL>
-				<cornerTR>Damage/Corner</cornerTR>
-				<cornerBL>Damage/Corner</cornerBL>
- 			<cornerBR>Damage/Corner</cornerBR>
 			</damageData>
 		</graphicData>
 	</ThingDef>

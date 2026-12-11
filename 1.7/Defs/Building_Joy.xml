@@ -204,7 +204,7 @@
 		<thingCategories>
 			<li>BuildingsJoy</li>
 		</thingCategories>
-		<designationCategory>Joy</designationCategory>
+		<designationCategory>OldStyleFurniture</designationCategory>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<comps>
 			<li>

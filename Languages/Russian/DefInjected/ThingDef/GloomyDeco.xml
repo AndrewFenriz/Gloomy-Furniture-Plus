@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<GloomyDeco_Kennel.label>Простая конура</GloomyDeco_Kennel.label>
+	<GloomyDeco_Kennel.description>Уютное жилище для мелких животных. По какой-то причине они предпочитают спать где угодно, только не в своих домиках.</GloomyDeco_Kennel.description>
+	<Blueprint_GloomyDeco_Kennel.label>Простая конура (чертёж)</Blueprint_GloomyDeco_Kennel.label>
+	<Frame_GloomyDeco_Kennel.label>Простая конура (каркас)</Frame_GloomyDeco_Kennel.label>
+	<Frame_GloomyDeco_Kennel.description>Уютное жилище для мелких животных. По какой-то причине они предпочитают спать где угодно, только не в своих домиках.</Frame_GloomyDeco_Kennel.description>
+	<GloomyDeco_Windmill.label>Ветряная мельница</GloomyDeco_Windmill.label>
+	<GloomyDeco_Windmill.description>Огромное колесо, вращаемое ветром. Этот источник механической энергии построен лишь для развлечения колонистов.</GloomyDeco_Windmill.description>
+	<Blueprint_GloomyDeco_Windmill.label>Ветряная мельница (чертёж)</Blueprint_GloomyDeco_Windmill.label>
+	<Frame_GloomyDeco_Windmill.label>Ветряная мельница (каркас)</Frame_GloomyDeco_Windmill.label>
+	<Frame_GloomyDeco_Windmill.description>Огромное колесо, вращаемое ветром. Этот источник механической энергии построен лишь для развлечения колонистов.</Frame_GloomyDeco_Windmill.description>
+	<GloomyDeco_Rope.label>Верёвка для белья</GloomyDeco_Rope.label>
+	<GloomyDeco_Rope.description>Обычная верёвка для сушки белья. Ничего лишнего — только то, что нужно.</GloomyDeco_Rope.description>
+	<Blueprint_GloomyDeco_Rope.label>Верёвка для белья (чертёж)</Blueprint_GloomyDeco_Rope.label>
+	<Frame_GloomyDeco_Rope.label>Верёвка для белья (каркас)</Frame_GloomyDeco_Rope.label>
+	<Frame_GloomyDeco_Rope.description>Обычная верёвка для сушки белья. Ничего лишнего — только то, что нужно.</Frame_GloomyDeco_Rope.description>
+	<GloomyDeco_Stone.label>Булыжник</GloomyDeco_Stone.label>
+	<GloomyDeco_Stone.description>Небольшой аккуратный булыжник для украшения сада.</GloomyDeco_Stone.description>
+	<Blueprint_GloomyDeco_Stone.label>Булыжник (чертёж)</Blueprint_GloomyDeco_Stone.label>
+	<Blueprint_Install_GloomyDeco_Stone.label>Булыжник (перемещение)</Blueprint_Install_GloomyDeco_Stone.label>
+	<Frame_GloomyDeco_Stone.label>Булыжник (каркас)</Frame_GloomyDeco_Stone.label>
+	<Frame_GloomyDeco_Stone.description>Небольшой аккуратный булыжник для украшения сада.</Frame_GloomyDeco_Stone.description>
+	<GloomyDeco_Lumberjack.label>Пень</GloomyDeco_Lumberjack.label>
+	<GloomyDeco_Lumberjack.description>Обычный пень. На нём удобно колоть дрова.</GloomyDeco_Lumberjack.description>
+	<Blueprint_GloomyDeco_Lumberjack.label>Пень (чертёж)</Blueprint_GloomyDeco_Lumberjack.label>
+	<Blueprint_Install_GloomyDeco_Lumberjack.label>Пень (перемещение)</Blueprint_Install_GloomyDeco_Lumberjack.label>
+	<Frame_GloomyDeco_Lumberjack.label>Пень (каркас)</Frame_GloomyDeco_Lumberjack.label>
+	<Frame_GloomyDeco_Lumberjack.description>Обычный пень. На нём удобно колоть дрова.</Frame_GloomyDeco_Lumberjack.description>
+	<GloomyDeco_Tool.label>Инструмент</GloomyDeco_Tool.label>
+	<GloomyDeco_Tool.description>Универсальный инструмент для самых разных задач. К сожалению, колонисты не знают, как им пользоваться.</GloomyDeco_Tool.description>
+	<Blueprint_GloomyDeco_Tool.label>Инструмент (чертёж)</Blueprint_GloomyDeco_Tool.label>
+	<Blueprint_Install_GloomyDeco_Tool.label>Инструмент (перемещение)</Blueprint_Install_GloomyDeco_Tool.label>
+	<Frame_GloomyDeco_Tool.label>Инструмент (каркас)</Frame_GloomyDeco_Tool.label>
+	<Frame_GloomyDeco_Tool.description>Универсальный инструмент для самых разных задач. К сожалению, колонисты не знают, как им пользоваться.</Frame_GloomyDeco_Tool.description>
+	<GloomyDeco_Sign.label>Табличка урожая</GloomyDeco_Sign.label>
+	<GloomyDeco_Sign.description>Табличка, на которой можно показать символ выращиваемой культуры.</GloomyDeco_Sign.description>
+	<Blueprint_GloomyDeco_Sign.label>Табличка урожая (чертёж)</Blueprint_GloomyDeco_Sign.label>
+	<Frame_GloomyDeco_Sign.label>Табличка урожая (каркас)</Frame_GloomyDeco_Sign.label>
+	<Frame_GloomyDeco_Sign.description>Табличка, на которой можно показать символ выращиваемой культуры.</Frame_GloomyDeco_Sign.description>
+	<GloomyDeco_Scarecrow.label>Пугало</GloomyDeco_Scarecrow.label>
+	<GloomyDeco_Scarecrow.description>Милое пугало, которое, похоже, совсем не пугает ворон.</GloomyDeco_Scarecrow.description>
+	<Blueprint_GloomyDeco_Scarecrow.label>Пугало (чертёж)</Blueprint_GloomyDeco_Scarecrow.label>
+	<Frame_GloomyDeco_Scarecrow.label>Пугало (каркас)</Frame_GloomyDeco_Scarecrow.label>
+	<Frame_GloomyDeco_Scarecrow.description>Милое пугало, которое, похоже, совсем не пугает ворон.</Frame_GloomyDeco_Scarecrow.description>
+	<GloomyDeco_MailBox.label>Почтовый ящик</GloomyDeco_MailBox.label>
+	<GloomyDeco_MailBox.description>Небольшой симпатичный почтовый ящик. Какие письма могут прийти в такое ясное и спокойное утро?\n\nО нет, это сообщение о приближении рейдеров.</GloomyDeco_MailBox.description>
+	<Blueprint_GloomyDeco_MailBox.label>Почтовый ящик (чертёж)</Blueprint_GloomyDeco_MailBox.label>
+	<Frame_GloomyDeco_MailBox.label>Почтовый ящик (каркас)</Frame_GloomyDeco_MailBox.label>
+	<Frame_GloomyDeco_MailBox.description>Небольшой симпатичный почтовый ящик. Какие письма могут прийти в такое ясное и спокойное утро?\n\nО нет, это сообщение о приближении рейдеров.</Frame_GloomyDeco_MailBox.description>
+	<GloomyDeco_Well.label>Колодец</GloomyDeco_Well.label>
+	<GloomyDeco_Well.description>Колодец, из которого можно было бы доставать воду, если углубить его до подземных вод. Впрочем, здесь от него нет никакой пользы.</GloomyDeco_Well.description>
+	<Blueprint_GloomyDeco_Well.label>Колодец (чертёж)</Blueprint_GloomyDeco_Well.label>
+	<Frame_GloomyDeco_Well.label>Колодец (каркас)</Frame_GloomyDeco_Well.label>
+	<Frame_GloomyDeco_Well.description>Колодец, из которого можно было бы доставать воду, если углубить его до подземных вод. Впрочем, здесь от него нет никакой пользы.</Frame_GloomyDeco_Well.description>
+	<GloomyDeco_Bucket.label>Простое ведро</GloomyDeco_Bucket.label>
+	<GloomyDeco_Bucket.description>Простое, но полезное ведро. В нём можно носить воду или хранить зерно.</GloomyDeco_Bucket.description>
+	<Blueprint_GloomyDeco_Bucket.label>Простое ведро (чертёж)</Blueprint_GloomyDeco_Bucket.label>
+	<Blueprint_Install_GloomyDeco_Bucket.label>Простое ведро (перемещение)</Blueprint_Install_GloomyDeco_Bucket.label>
+	<Frame_GloomyDeco_Bucket.label>Простое ведро (каркас)</Frame_GloomyDeco_Bucket.label>
+	<Frame_GloomyDeco_Bucket.description>Простое, но полезное ведро. В нём можно носить воду или хранить зерно.</Frame_GloomyDeco_Bucket.description>
+	<GloomyDeco_Board.label>Доска объявлений</GloomyDeco_Board.label>
+	<GloomyDeco_Board.description>Доска объявлений с самыми разными новостями. Говорят, соседнее поселение сгорело. Как жаль.</GloomyDeco_Board.description>
+	<Blueprint_GloomyDeco_Board.label>Доска объявлений (чертёж)</Blueprint_GloomyDeco_Board.label>
+	<Frame_GloomyDeco_Board.label>Доска объявлений (каркас)</Frame_GloomyDeco_Board.label>
+	<Frame_GloomyDeco_Board.description>Доска объявлений с самыми разными новостями. Говорят, соседнее поселение сгорело. Как жаль.</Frame_GloomyDeco_Board.description>
+	<GloomyDeco_Cart.label>Простая тележка</GloomyDeco_Cart.label>
+	<GloomyDeco_Cart.description>Тачка для перевозки вещей. К сожалению, её колёса не вращаются.</GloomyDeco_Cart.description>
+	<Blueprint_GloomyDeco_Cart.label>Простая тележка (чертёж)</Blueprint_GloomyDeco_Cart.label>
+	<Frame_GloomyDeco_Cart.label>Простая тележка (каркас)</Frame_GloomyDeco_Cart.label>
+	<Frame_GloomyDeco_Cart.description>Тачка для перевозки вещей. К сожалению, её колёса не вращаются.</Frame_GloomyDeco_Cart.description>
+	<GloomyDeco_TrashCan.label>Мусорная корзина</GloomyDeco_TrashCan.label>
+	<GloomyDeco_TrashCan.description>Корзина, которая собирает мусор, появляющийся в той же комнате, максимум до 10 единиц. Колонисты очищают её, когда она заполнена на 80%. Полная корзина снижает чистоту и красоту комнаты.</GloomyDeco_TrashCan.description>
+	<Blueprint_GloomyDeco_TrashCan.label>Мусорная корзина (чертёж)</Blueprint_GloomyDeco_TrashCan.label>
+	<Frame_GloomyDeco_TrashCan.label>Мусорная корзина (каркас)</Frame_GloomyDeco_TrashCan.label>
+	<Frame_GloomyDeco_TrashCan.description>Корзина, которая собирает мусор, появляющийся в той же комнате, максимум до 10 единиц. Колонисты очищают её, когда она заполнена на 80%. Полная корзина снижает чистоту и красоту комнаты.</Frame_GloomyDeco_TrashCan.description>
+	<GloomyDeco_Box.label>Простой ящик</GloomyDeco_Box.label>
+	<GloomyDeco_Box.description>Ящик для хранения вещей, который в экстренной ситуации может защитить от пуль.</GloomyDeco_Box.description>
+	<Blueprint_GloomyDeco_Box.label>Простой ящик (чертёж)</Blueprint_GloomyDeco_Box.label>
+	<Blueprint_Install_GloomyDeco_Box.label>Простой ящик (перемещение)</Blueprint_Install_GloomyDeco_Box.label>
+	<Frame_GloomyDeco_Box.label>Простой ящик (каркас)</Frame_GloomyDeco_Box.label>
+	<Frame_GloomyDeco_Box.description>Ящик для хранения вещей, который в экстренной ситуации может защитить от пуль.</Frame_GloomyDeco_Box.description>
+	<GloomyDeco_Boat.label>Лодка</GloomyDeco_Boat.label>
+	<GloomyDeco_Boat.description>Лодка, которая отлично держится на воде. Почему бы не помедитировать на спокойной воде вдали от этого мира боли и безнадёжности?</GloomyDeco_Boat.description>
+	<Blueprint_GloomyDeco_Boat.label>Лодка (чертёж)</Blueprint_GloomyDeco_Boat.label>
+	<Frame_GloomyDeco_Boat.label>Лодка (каркас)</Frame_GloomyDeco_Boat.label>
+	<Frame_GloomyDeco_Boat.description>Лодка, которая отлично держится на воде. Почему бы не помедитировать на спокойной воде вдали от этого мира боли и безнадёжности?</Frame_GloomyDeco_Boat.description>
+	<GloomyDeco_JobDriver_CleaningTrashCan.reportString>очищает TargetA.</GloomyDeco_JobDriver_CleaningTrashCan.reportString>
+	<GloomyDeco_CleaningTrashCan.label>Очистка мусорной корзины</GloomyDeco_CleaningTrashCan.label>
+	<GloomyDeco_CleaningTrashCan.verb>очистить</GloomyDeco_CleaningTrashCan.verb>
+	<GloomyDeco_CleaningTrashCan.gerund>очищая</GloomyDeco_CleaningTrashCan.gerund>
+</LanguageData>

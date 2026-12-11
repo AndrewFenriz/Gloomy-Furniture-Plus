@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="GloomyDecoBuildingBase">
+		<defName>GloomyDeco_MailBox</defName>
+		<label>mailbox</label>
+		<description>A small and charming mailbox. What could be in the mailbox in such a bright, cheerful morning?\n\nUh oh, it's a message about incoming raiders.</description>
+		<graphicData>
+			<texPath>GloomyDeco/MailBox</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.8,1.8)</drawSize>
+			<damageData>
+				<rect>(0.1,0.1,0.8,0.8)</rect>
+			</damageData>
+			<shadowData>
+				<volume>(0.1,0.5,0.1)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>20</pathCost>
+		<canOverlapZones>true</canOverlapZones>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToBuild>600</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Mass>6</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<size>(1,1)</size>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>40</costStuffCount>
+		<costList>
+			<Steel>20</Steel>
+		</costList>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
+		<comps>
+			<li>
+				<compClass>Gloomylynx.Components.CompGloomyDecoMailbox</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GloomyDecoBuildingBase">
+		<defName>GloomyDeco_TrashCan</defName>
+		<label>trash can</label>
+		<description>It's a trash can that you can throw away trash.\n\nIt can hold up to 10 units of trash from its room. Colonists clean it when it is at least 80% full. When full, it reduces room cleanliness and beauty.</description>
+		<graphicData>
+			<texPath>GloomyDeco/TrashCan</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+			<damageData>
+				<rect>(0.1,0.1,0.8,0.8)</rect>
+			</damageData>
+			<shadowData>
+				<volume>(0.6,0.6,0.6)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>20</pathCost>
+		<canOverlapZones>true</canOverlapZones>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToBuild>600</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Mass>6</Mass>
+		</statBases>
+		<size>(1,1)</size>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>50</costStuffCount>
+		<costList>
+			<Steel>10</Steel>
+		</costList>
+		<defaultPlacingRot>North</defaultPlacingRot>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<comps>
+			<li>
+				<compClass>Gloomylynx.Components.CompGloomyDecoTrashCan</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GloomyDecoBuildingBase">
+		<defName>GloomyDeco_Box</defName>
+		<label>simple box</label>
+		<description>A container that is not only good for storing items, but also stopping bullets in an emergency.</description>
+		<graphicData>
+			<texPath>GloomyDeco/Box</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(1.6,1.6)</drawSize>
+			<damageData>
+				<rect>(0.1,0.1,0.8,0.8)</rect>
+			</damageData>
+			<shadowData>
+				<volume>(0.4,0.4,0.4)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>20</pathCost>
+		<canOverlapZones>true</canOverlapZones>
+		<statBases>
+			<MaxHitPoints>80</MaxHitPoints>
+			<WorkToBuild>400</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Mass>2</Mass>
+			<Beauty>5</Beauty>
+		</statBases>
+		<size>(1,1)</size>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>15</costStuffCount>
+		<costList>
+			<Steel>5</Steel>
+		</costList>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
+		<fillPercent>0.4</fillPercent>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsFurniture</li>
+		</thingCategories>
+		<thingClass>Building_Storage</thingClass>
+		<building>
+			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+			<defaultStorageSettings>
+				<priority>Normal</priority>
+				<filter>
+					<categories>
+						<li>Root</li>
+					</categories>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+		<inspectorTabs>
+			<li>ITab_Storage</li>
+		</inspectorTabs>
+	</ThingDef>
+
+	<ThingDef ParentName="GloomyDecoBuildingBase">
+		<defName>GloomyDeco_Cart</defName>
+		<label>simple cart</label>
+		<description>A wheelbarrow that can store a lot of items. The wheels do not function.</description>
+		<graphicData>
+			<texPath>GloomyDeco/Cart</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2,2)</drawSize>
+			<damageData>
+				<rect>(0.1,0.1,0.8,0.8)</rect>
+			</damageData>
+			<shadowData>
+				<volume>(0.6,0.6,0.6)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>40</pathCost>
+		<canOverlapZones>true</canOverlapZones>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToBuild>800</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Mass>10</Mass>
+			<Beauty>15</Beauty>
+		</statBases>
+		<size>(2,2)</size>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>80</costStuffCount>
+		<costList>
+			<Steel>20</Steel>
+		</costList>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
+		<fillPercent>0.4</fillPercent>
+	</ThingDef>
+
+	<JobDef>
+		<defName>GloomyDeco_JobDriver_CleaningTrashCan</defName>
+		<driverClass>Gloomylynx.Jobs.JobDriver_CleanGloomyDecoTrashCan</driverClass>
+		<reportString>cleaning TargetA.</reportString>
+	</JobDef>
+
+	<WorkGiverDef>
+		<defName>GloomyDeco_CleaningTrashCan</defName>
+		<label>cleaning trash can</label>
+		<giverClass>Gloomylynx.Jobs.WorkGiver_CleanGloomyDecoTrashCan</giverClass>
+		<workType>Cleaning</workType>
+		<verb>clean</verb>
+		<gerund>cleaning</gerund>
+		<priorityInType>1</priorityInType>
+		<requiredCapacities>
+			<li>Manipulation</li>
+		</requiredCapacities>
+	</WorkGiverDef>
+</Defs>
