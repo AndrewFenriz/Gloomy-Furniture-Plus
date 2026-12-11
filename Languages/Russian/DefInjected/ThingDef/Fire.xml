@@ -8,14 +8,6 @@
   <RGK_Fireplace_Frame.label>камин (сборка)</RGK_Fireplace_Frame.label>
   <RGK_Fireplace_Frame.description>Теплый камин, согревающий комнату.</RGK_Fireplace_Frame.description>
 
-  <RGK_FireplaceE.label>электрический камин</RGK_FireplaceE.label>
-  <RGK_FireplaceE.description>Теплый камин согревает комнату. Для работы требуется электричество.</RGK_FireplaceE.description>
-  <RGK_FireplaceE_Blueprint.label>электрический камин (проект)</RGK_FireplaceE_Blueprint.label>
-  <RGK_FireplaceE_Blueprint_Install.label>электрический камин (проект)</RGK_FireplaceE_Blueprint_Install.label>
-  <RGK_FireplaceE_Frame.label>электрический камин (сборка)</RGK_FireplaceE_Frame.label>
-  <RGK_FireplaceE_Frame.description>Теплый камин согревает комнату. Для работы требуется электричество.</RGK_FireplaceE_Frame.description>
-
-
   <!-- светильник "Тип1" -->
 
   <RGK_lamp.label>светильник "Тип1"</RGK_lamp.label>

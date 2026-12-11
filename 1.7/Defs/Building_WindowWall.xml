@@ -415,7 +415,7 @@
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>
-		<!-- <designationCategory>OldStyleFurniture</designationCategory> -->
+		<designationCategory>OldStyleFurniture</designationCategory>
 	</ThingDef>
 
 	<!-- 창문 -->

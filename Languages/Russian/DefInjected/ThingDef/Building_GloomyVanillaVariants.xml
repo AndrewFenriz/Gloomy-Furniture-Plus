@@ -114,21 +114,6 @@
 	<Frame_GLV_Table3x3c.label>Большой квадратный обеденный стол (каркас)</Frame_GLV_Table3x3c.label>
 	<Frame_GLV_Table3x3c.description>Просторный стол для общих трапез.</Frame_GLV_Table3x3c.description>
 
-	<GLV_HandTailoringBench.label>Ручной швейный стол</GLV_HandTailoringBench.label>
-	<GLV_HandTailoringBench.description>Позволяет шить одежду и другие вещи. Электричество не требуется.</GLV_HandTailoringBench.description>
-	<Blueprint_GLV_HandTailoringBench.label>Ручной швейный стол (план)</Blueprint_GLV_HandTailoringBench.label>
-	<Frame_GLV_HandTailoringBench.label>Ручной швейный стол (каркас)</Frame_GLV_HandTailoringBench.label>
-	<Frame_GLV_HandTailoringBench.description>Позволяет шить одежду и другие вещи. Электричество не требуется.</Frame_GLV_HandTailoringBench.description>
-	<GLV_ElectricTailoringBench.label>Электрический швейный стол</GLV_ElectricTailoringBench.label>
-	<GLV_ElectricTailoringBench.description>Для пошива одежды и других швейных работ. Требует электричества.</GLV_ElectricTailoringBench.description>
-	<Blueprint_GLV_ElectricTailoringBench.label>Электрический швейный стол (план)</Blueprint_GLV_ElectricTailoringBench.label>
-	<Frame_GLV_ElectricTailoringBench.label>Электрический швейный стол (каркас)</Frame_GLV_ElectricTailoringBench.label>
-	<Frame_GLV_ElectricTailoringBench.description>Для пошива одежды и других швейных работ. Требует электричества.</Frame_GLV_ElectricTailoringBench.description>
-	<GLV_FueledSmithy.label>Топливная кузница</GLV_FueledSmithy.label>
-	<GLV_FueledSmithy.description>Позволяет ковать металлические изделия, используя топливо.</GLV_FueledSmithy.description>
-	<Blueprint_GLV_FueledSmithy.label>Топливная кузница (план)</Blueprint_GLV_FueledSmithy.label>
-	<Frame_GLV_FueledSmithy.label>Топливная кузница (каркас)</Frame_GLV_FueledSmithy.label>
-	<Frame_GLV_FueledSmithy.description>Позволяет ковать металлические изделия, используя топливо.</Frame_GLV_FueledSmithy.description>
 	<GLV_FueledStove.label>Топливная плита</GLV_FueledStove.label>
 	<GLV_FueledStove.description>Готовит пищу, используя топливо.</GLV_FueledStove.description>
 	<Blueprint_GLV_FueledStove.label>Топливная плита (план)</Blueprint_GLV_FueledStove.label>
@@ -139,9 +124,4 @@
 	<Blueprint_GLV_Shelf.label>Стеллаж (план)</Blueprint_GLV_Shelf.label>
 	<Frame_GLV_Shelf.label>Стеллаж (каркас)</Frame_GLV_Shelf.label>
 	<Frame_GLV_Shelf.description>Удобное место для хранения вещей.</Frame_GLV_Shelf.description>
-	<GLV_SimpleResearchBench.label>Простой исследовательский стол</GLV_SimpleResearchBench.label>
-	<GLV_SimpleResearchBench.description>Стол для проведения исследований.</GLV_SimpleResearchBench.description>
-	<Blueprint_GLV_SimpleResearchBench.label>Простой исследовательский стол (план)</Blueprint_GLV_SimpleResearchBench.label>
-	<Frame_GLV_SimpleResearchBench.label>Простой исследовательский стол (каркас)</Frame_GLV_SimpleResearchBench.label>
-	<Frame_GLV_SimpleResearchBench.description>Стол для проведения исследований.</Frame_GLV_SimpleResearchBench.description>
 </LanguageData>
