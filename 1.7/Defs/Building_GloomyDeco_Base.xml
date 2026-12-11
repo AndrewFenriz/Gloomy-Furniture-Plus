@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef Name="GloomyDecoBuildingBase" ParentName="BuildingBase" Abstract="True">
+		<thingClass>Building</thingClass>
+		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+		<designationCategory>OldStyleDeco</designationCategory>
+	</ThingDef>
+</Defs>
