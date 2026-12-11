@@ -101,94 +101,11 @@
 		<defaultPlacingRot>South</defaultPlacingRot>
 	</ThingDef>
 		
-	<!--Lamp-->
-	<ThingDef ParentName="BuildingBase">
-		<defName>RGK_lamp</defName>
-		<label>Lamp</label>
-		<description>It's a small lamp. I think I can use it safely even when it rains.</description>
-		<category>Building</category>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawRotated>false</drawRotated>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0.35,0.35,0.3,0.3)</rect>
-			</damageData>
-		</graphicData>
-		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
-		<uiIconScale>0.85</uiIconScale>
-		<rotatable>false</rotatable>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>Standable</passability>
-		<constructEffect>ConstructWood</constructEffect>
-		<tickerType>Normal</tickerType>
-		<drawerType>RealtimeOnly</drawerType>
-		<fillPercent>0</fillPercent>
-		<statBases>
-			<MaxHitPoints>80</MaxHitPoints>
-			<WorkToBuild>100</WorkToBuild>
-			<Flammability>0</Flammability>
-			<Mass>1</Mass>
-			<Beauty>5</Beauty>
-		</statBases>
-		<selectable>true</selectable>
-		<costList>
-			<WoodLog>5</WoodLog>
-			<Steel>10</Steel>
-		</costList>
-		<building>
-			<isEdifice>false</isEdifice>
-		</building>
-		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
-		</placeWorkers>
-		<comps>
-			<li Class="CompProperties_Flickable">
-				<commandTexture>UI/Commands/OnOff</commandTexture>
-			</li>
-			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>2.0</fuelConsumptionRate>
-				<fuelCapacity>10.0</fuelCapacity>
-				<fuelFilter>
-					<thingDefs>
-						<li>WoodLog</li>
-						<li>Chemfuel</li>
-					</thingDefs>
-				</fuelFilter>
-				<initialFuelPercent>1</initialFuelPercent>
-			</li>
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(252,187,113,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
-				<fireSize>0.4</fireSize>
-				<offset>(0,0,0.5)</offset>
-			</li>
-		</comps>
-		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_Lamp_DropDown</designatorDropdown>
-		<destroyable>true</destroyable>
-		<tradeability>None</tradeability>
-		<clearBuildingArea>false</clearBuildingArea>
-		<minifiedDef>MinifiedThing</minifiedDef>		
-		<thingCategories>
-			<li>BuildingsFurniture</li>
-		</thingCategories>
-	</ThingDef>
-	<!-- Lamp M -->
+	<!-- Miner's lantern -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>RGK_LampM</defName>
-		<label>Lamp M</label>
-		<description>It's a small lamp. I think I can use it safely even when it rains.</description>
+		<label>Miner's lantern</label>
+		<description>A fuel-powered lantern that lights the way in the dark.</description>
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
@@ -257,7 +174,6 @@
 		</comps>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_Lamp_DropDown</designatorDropdown>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>
@@ -266,85 +182,5 @@
 			<li>BuildingsFurniture</li>
 		</thingCategories>
 	</ThingDef>
-	<!-- Lamp E -->
-	<ThingDef ParentName="BuildingBase">
-		<defName>RGK_lampE</defName>
-		<label>Lamp E</label>
-		<description>It's a small lamp. I think I can use it safely even when it rains. Works as electricity.</description>
-		<category>Building</category>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawRotated>false</drawRotated>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0.35,0.35,0.3,0.3)</rect>
-			</damageData>
-		</graphicData>
-		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
-		<uiIconScale>0.85</uiIconScale>
-		<rotatable>false</rotatable>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>Standable</passability>
-		<constructEffect>ConstructWood</constructEffect>
-		<tickerType>Normal</tickerType>
-		<drawerType>RealtimeOnly</drawerType>
-		<fillPercent>0</fillPercent>
-		<statBases>
-			<MaxHitPoints>80</MaxHitPoints>
-			<WorkToBuild>100</WorkToBuild>
-			<Flammability>0</Flammability>
-			<Mass>1</Mass>
-			<Beauty>5</Beauty>
-		</statBases>
-		<selectable>true</selectable>
-		<costList>
-			<WoodLog>5</WoodLog>
-			<Steel>25</Steel>
-		</costList>
-		<building>
-			<isEdifice>false</isEdifice>
-		</building>
-		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
-		</placeWorkers>
-		<comps>
-			<li Class="CompProperties_Flickable">
-				<commandTexture>UI/Commands/OnOff</commandTexture>
-			</li>
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>25</basePowerConsumption>
-			</li>
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(252,187,113,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
-				<fireSize>0.4</fireSize>
-				<offset>(0,0,0.5)</offset>
-			</li>
-		</comps>
-		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_Lamp_DropDown</designatorDropdown>
-		<destroyable>true</destroyable>
-		<tradeability>None</tradeability>
-		<clearBuildingArea>false</clearBuildingArea>
-		<minifiedDef>MinifiedThing</minifiedDef>	
-		<thingCategories>
-			<li>BuildingsFurniture</li>
-		</thingCategories>
-	</ThingDef>
-
-	<DesignatorDropdownGroupDef>
-		<defName>GL_Lamp_DropDown</defName>
-	</DesignatorDropdownGroupDef>	
 
 </Defs>

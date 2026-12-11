@@ -100,6 +100,7 @@
 		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
 		<fillPercent>1.0</fillPercent>
 		<tickerType>Normal</tickerType>
+		<drawerType>RealtimeOnly</drawerType>
 		<rotatable>false</rotatable>
 	</ThingDef>
 

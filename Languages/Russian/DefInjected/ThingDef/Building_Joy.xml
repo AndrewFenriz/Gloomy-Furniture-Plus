@@ -29,4 +29,28 @@
   <Blueprint_Gloomy_ChessTable.label>Шахматный стол (план)</Blueprint_Gloomy_ChessTable.label>
   <Frame_Gloomy_ChessTable.label>Шахматный стол (каркас)</Frame_Gloomy_ChessTable.label>
   <Frame_Gloomy_ChessTable.description>Для шахматных партий и спокойного отдыха.</Frame_Gloomy_ChessTable.description>
+
+  <GL_TubeTelevision.label>Телевизор</GL_TubeTelevision.label>
+  <GL_TubeTelevision.description>Телевизор с электронно-лучевой трубкой, показывающий движущиеся изображения со звуком.</GL_TubeTelevision.description>
+  <Blueprint_GL_TubeTelevision.label>Телевизор (план)</Blueprint_GL_TubeTelevision.label>
+  <Frame_GL_TubeTelevision.label>Телевизор (каркас)</Frame_GL_TubeTelevision.label>
+  <Frame_GL_TubeTelevision.description>Телевизор с электронно-лучевой трубкой, показывающий движущиеся изображения со звуком.</Frame_GL_TubeTelevision.description>
+
+  <GL_BilliardsTable.label>Бильярдный стол</GL_BilliardsTable.label>
+  <GL_BilliardsTable.description>Стол с мягким покрытием и бортами для игры в бильярд. Развивает меткость.</GL_BilliardsTable.description>
+  <Blueprint_GL_BilliardsTable.label>Бильярдный стол (план)</Blueprint_GL_BilliardsTable.label>
+  <Frame_GL_BilliardsTable.label>Бильярдный стол (каркас)</Frame_GL_BilliardsTable.label>
+  <Frame_GL_BilliardsTable.description>Стол с мягким покрытием и бортами для игры в бильярд. Развивает меткость.</Frame_GL_BilliardsTable.description>
+
+  <GL_PokerTable.label>Покерный стол</GL_PokerTable.label>
+  <GL_PokerTable.description>Стол для покера и других карточных азартных игр.</GL_PokerTable.description>
+  <Blueprint_GL_PokerTable.label>Покерный стол (план)</Blueprint_GL_PokerTable.label>
+  <Frame_GL_PokerTable.label>Покерный стол (каркас)</Frame_GL_PokerTable.label>
+  <Frame_GL_PokerTable.description>Стол для покера и других карточных азартных игр.</Frame_GL_PokerTable.description>
+
+  <Gloomy_DiceTable.label>Стол для игры в кости</Gloomy_DiceTable.label>
+  <Gloomy_DiceTable.description>За этим столом колонисты могут играть в кости и отдыхать.</Gloomy_DiceTable.description>
+  <Blueprint_Gloomy_DiceTable.label>Стол для игры в кости (план)</Blueprint_Gloomy_DiceTable.label>
+  <Frame_Gloomy_DiceTable.label>Стол для игры в кости (каркас)</Frame_Gloomy_DiceTable.label>
+  <Frame_Gloomy_DiceTable.description>За этим столом колонисты могут играть в кости и отдыхать.</Frame_Gloomy_DiceTable.description>
 </LanguageData>

@@ -676,7 +676,7 @@
 		<label>door frame</label>
 		<description>It is a frame to decorate the door.</description>
 		<thingClass>Building</thingClass>
-		<altitudeLayer>PawnUnused</altitudeLayer>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
 		<statBases>
 			<MaxHitPoints>180</MaxHitPoints>
 			<WorkToBuild>2200</WorkToBuild>
@@ -687,6 +687,7 @@
 		<graphicData>
 			<texPath>Things/Building/Furniture/GloomyFurniture/DoorFrame</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
 			<linkFlags>
 				<li>Wall</li>
 				<li>Rock</li>

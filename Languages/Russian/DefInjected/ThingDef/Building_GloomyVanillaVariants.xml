@@ -1,16 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<GLV_Curtains.label>Занавеска для дверного проёма</GLV_Curtains.label>
-	<GLV_Curtains.description>Лёгкая занавеска, которая украшает дверной проём и не мешает проходу.</GLV_Curtains.description>
-	<Blueprint_GLV_Curtains.label>Занавеска для дверного проёма (план)</Blueprint_GLV_Curtains.label>
-	<Frame_GLV_Curtains.label>Занавеска для дверного проёма (каркас)</Frame_GLV_Curtains.label>
-	<Frame_GLV_Curtains.description>Лёгкая занавеска, которая украшает дверной проём и не мешает проходу.</Frame_GLV_Curtains.description>
-	<GLV_DiceTable.label>Стол для игры в кости</GLV_DiceTable.label>
-	<GLV_DiceTable.description>За этим столом колонисты могут играть в кости и отдыхать.</GLV_DiceTable.description>
-	<Blueprint_GLV_DiceTable.label>Стол для игры в кости (план)</Blueprint_GLV_DiceTable.label>
-	<Frame_GLV_DiceTable.label>Стол для игры в кости (каркас)</Frame_GLV_DiceTable.label>
-	<Frame_GLV_DiceTable.description>За этим столом колонисты могут играть в кости и отдыхать.</Frame_GLV_DiceTable.description>
-
 	<GLV_Bed.label>Кровать с резным изголовьем</GLV_Bed.label>
 	<GLV_Bed.description>Односпальная кровать с высоким деревянным изголовьем.</GLV_Bed.description>
 	<Blueprint_GLV_Bed.label>Кровать с резным изголовьем (план)</Blueprint_GLV_Bed.label>

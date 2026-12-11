@@ -93,6 +93,9 @@
 
   <GL_DoorFrame.label>дверная арка</GL_DoorFrame.label>
   <GL_DoorFrame.description>Дверная арка, которую можно использовать как дверной проем или для украшения двери.</GL_DoorFrame.description>
+  <Blueprint_GL_DoorFrame.label>Дверная арка (план)</Blueprint_GL_DoorFrame.label>
+  <Frame_GL_DoorFrame.label>Дверная арка (каркас)</Frame_GL_DoorFrame.label>
+  <Frame_GL_DoorFrame.description>Дверная арка, которую можно использовать как дверной проём или для украшения двери.</Frame_GL_DoorFrame.description>
 
 
   <!-- 19.03.17 바닥 경계석 -->
