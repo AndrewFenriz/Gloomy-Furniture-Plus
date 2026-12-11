@@ -1,104 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ThingDef ParentName="BuildingBase">
-		<defName>GLV_Curtains</defName>
-		<label>Gloomy doorway curtains</label>
-		<description>Decorative curtains for a doorway. They do not block passage.</description>
-		<thingClass>Building</thingClass>
-		<passability>PassThroughOnly</passability>
-		<canOverlapZones>true</canOverlapZones>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GLV_Curtains</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawSize>(3.25,3.25)</drawSize>
-		</graphicData>
-		<fillPercent>0.15</fillPercent>
-		<castEdgeShadows>false</castEdgeShadows>
-		<uiIconPath>Things/Building/Furniture/GLV_Curtains_UI</uiIconPath>
-		<uiIconScale>1.5</uiIconScale>
-		<stuffCategories>
-			<li>Fabric</li>
-			<li>Leathery</li>
-		</stuffCategories>
-		<costStuffCount>20</costStuffCount>
-		<techLevel>Medieval</techLevel>
-		<researchPrerequisites>
-			<li>ComplexFurniture</li>
-		</researchPrerequisites>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<statBases>
-			<MaxHitPoints>100</MaxHitPoints>
-			<Flammability>1.0</Flammability>
-			<WorkToBuild>200</WorkToBuild>
-			<Mass>10</Mass>
-			<Beauty>5</Beauty>
-		</statBases>
-		<clearBuildingArea>false</clearBuildingArea>
-		<tradeability>None</tradeability>
-		<minifiedDef>MinifiedThing</minifiedDef>
-		<designationCategory>OldStyleDeco</designationCategory>
-		<building>
-			<isEdifice>false</isEdifice>
-		</building>
-		<thingCategories>
-			<li>BuildingsFurniture</li>
-		</thingCategories>
-	</ThingDef>
-
-	<ThingDef ParentName="BuildingBase">
-		<defName>GLV_DiceTable</defName>
-		<label>Gloomy dice table</label>
-		<description>A table for playing dice. It provides cerebral recreation and preserves the vanilla dice game's rules.</description>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Joy/GLV_DiceTable</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(4,4)</drawSize>
-		</graphicData>
-		<rotatable>true</rotatable>
-		<altitudeLayer>Building</altitudeLayer>
-		<socialPropernessMatters>true</socialPropernessMatters>
-		<fillPercent>0.40</fillPercent>
-		<building>
-			<joyKind>Gaming_Cerebral</joyKind>
-		</building>
-		<statBases>
-			<MaxHitPoints>150</MaxHitPoints>
-			<WorkToBuild>8000</WorkToBuild>
-			<Mass>40</Mass>
-			<Flammability>1.0</Flammability>
-			<Beauty>2</Beauty>
-			<JoyGainFactor>1.2</JoyGainFactor>
-		</statBases>
-		<size>(2,1)</size>
-		<stuffCategories>
-			<li>Woody</li>
-		</stuffCategories>
-		<costStuffCount>30</costStuffCount>
-		<costList>
-			<Cloth>25</Cloth>
-		</costList>
-		<pathCost>70</pathCost>
-		<passability>PassThroughOnly</passability>
-		<canOverlapZones>false</canOverlapZones>
-		<researchPrerequisites>
-			<li>ComplexFurniture</li>
-		</researchPrerequisites>
-		<thingCategories>
-			<li>BuildingsJoy</li>
-		</thingCategories>
-		<designationCategory>Joy</designationCategory>
-		<minifiedDef>MinifiedThing</minifiedDef>
-		<comps>
-			<li>
-				<compClass>CompQuality</compClass>
-			</li>
-		</comps>
-	</ThingDef>
-
-	<ThingDef ParentName="GLV_Vanilla_Bed">
-		<defName>GLV_Bed</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Bed">
+		<defName>Gloomy_Bed</defName>
 		<label>Gloomy bed</label>
 		<description>A Gloomy visual alternative to the vanilla single bed. Its gameplay properties are unchanged.</description>
 		<graphicData>
@@ -111,8 +14,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_DoubleBed">
-		<defName>GLV_DoubleBed</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_DoubleBed">
+		<defName>Gloomy_DoubleBed</defName>
 		<label>Gloomy double bed</label>
 		<description>A Gloomy visual alternative to the vanilla double bed. Its gameplay properties are unchanged.</description>
 		<graphicData>
@@ -125,8 +28,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_RoyalBed">
-		<defName>GLV_RoyalBed</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_RoyalBed">
+		<defName>Gloomy_RoyalBed</defName>
 		<label>Gloomy royal bed</label>
 		<description>A Gloomy visual alternative to the vanilla royal bed, with decorative frame and lace. Its gameplay properties are unchanged.</description>
 		<graphicData>
@@ -139,7 +42,7 @@
 			</damageData>
 		</graphicData>
 		<comps>
-			<li Class="Gloomylynx.CompProperties_SecondLayerFollow">
+			<li Class="Gloomylynx.Components.CompProperties_SecondLayerFollow">
 				<graphicData>
 					<texPath>Things/Building/Furniture/GL_ClassyDoubleBedFrame</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
@@ -148,7 +51,7 @@
 				</graphicData>
 				<altitudeLayer>Pawn</altitudeLayer>
 			</li>
-			<li Class="Gloomylynx.CompProperties_SecondLayer">
+			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
 				<graphicData>
 					<texPath>Things/Building/Furniture/GL_ClassyDoubleBedLace</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
@@ -160,16 +63,16 @@
 			</li>
 		</comps>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_EndTable">
-		<defName>GLV_EndTable</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_EndTable">
+		<defName>Gloomy_EndTable</defName>
 		<label>Gloomy end table</label>
 		<description>A Gloomy visual alternative to the vanilla end table. Its gameplay properties are unchanged.</description>
 		<graphicData>
 			<texPath>Things/Building/Furniture/RGK_EndTable</texPath>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_Dresser">
-		<defName>GLV_Dresser</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Dresser">
+		<defName>Gloomy_Dresser</defName>
 		<label>Gloomy dresser</label>
 		<description>A Gloomy visual alternative to the vanilla dresser. Its gameplay properties are unchanged.</description>
 		<graphicData>
@@ -184,8 +87,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_Stool">
-		<defName>GLV_Stool</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Stool">
+		<defName>Gloomy_Stool</defName>
 		<label>Gloomy stool</label>
 		<description>A Gloomy visual alternative to the vanilla stool. Its gameplay properties are unchanged.</description>
 		<graphicData>
@@ -207,8 +110,8 @@
 			</shadowData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_DiningChair">
-		<defName>GLV_DiningChair</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_DiningChair">
+		<defName>Gloomy_DiningChair</defName>
 		<label>Gloomy dining chair</label>
 		<description>A Gloomy visual alternative to the vanilla dining chair. Its gameplay properties are unchanged.</description>
 		<graphicData>
@@ -227,8 +130,8 @@
 		</graphicData>
 	</ThingDef>
 
-	<ThingDef ParentName="GLV_Vanilla_ToolCabinet">
-		<defName>GLV_ToolCabinet</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_ToolCabinet">
+		<defName>Gloomy_ToolCabinet</defName>
 		<label>Gloomy tool cabinet</label>
 		<description>A Gloomy visual alternative to the vanilla tool cabinet. Its facility effects and gameplay properties are unchanged.</description>
 		<graphicData>
@@ -244,8 +147,8 @@
 		</graphicData>
 	</ThingDef>
 
-	<ThingDef ParentName="GLV_Vanilla_Telescope">
-		<defName>GLV_Telescope</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Telescope">
+		<defName>Gloomy_Telescope</defName>
 		<label>Gloomy telescope</label>
 		<description>A Gloomy visual alternative to the vanilla telescope. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -257,8 +160,8 @@
 			</shadowData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_HoopstoneRing">
-		<defName>GLV_HoopstoneRing</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_HoopstoneRing">
+		<defName>Gloomy_HoopstoneRing</defName>
 		<label>Gloomy hoopstone ring</label>
 		<description>A Gloomy visual alternative to the vanilla hoopstone ring. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -275,8 +178,8 @@
 		</graphicData>
 		<rotatable>true</rotatable>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_GameOfUrBoard">
-		<defName>GLV_GameOfUrBoard</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_GameOfUrBoard">
+		<defName>Gloomy_GameOfUrBoard</defName>
 		<label>Gloomy game of Ur board</label>
 		<description>A Gloomy visual alternative to the vanilla game of Ur board. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -286,8 +189,8 @@
 			<drawSize>(2,2)</drawSize>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_HorseshoesPin">
-		<defName>GLV_HorseshoesPin</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_HorseshoesPin">
+		<defName>Gloomy_HorseshoesPin</defName>
 		<label>Gloomy horseshoes pin</label>
 		<description>A Gloomy visual alternative to the vanilla horseshoes pin. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -304,8 +207,8 @@
 		</graphicData>
 		<rotatable>true</rotatable>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_TubeTelevision">
-		<defName>GLV_TubeTelevision</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_TubeTelevision">
+		<defName>Gloomy_TubeTelevision</defName>
 		<label>Gloomy tube television</label>
 		<description>A Gloomy visual alternative to the vanilla tube television. Its entertainment properties are unchanged.</description>
 		<graphicData>
@@ -317,8 +220,8 @@
 			</shadowData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_ChessTable">
-		<defName>GLV_ChessTable</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_ChessTable">
+		<defName>Gloomy_ChessTable</defName>
 		<label>Gloomy chess table</label>
 		<description>A Gloomy visual alternative to the vanilla chess table. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -338,8 +241,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_PokerTable">
-		<defName>GLV_PokerTable</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_PokerTable">
+		<defName>Gloomy_PokerTable</defName>
 		<label>Gloomy poker table</label>
 		<description>A Gloomy visual alternative to the vanilla poker table. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -353,8 +256,8 @@
 			</shadowData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_BilliardsTable">
-		<defName>GLV_BilliardsTable</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_BilliardsTable">
+		<defName>Gloomy_BilliardsTable</defName>
 		<label>Gloomy billiards table</label>
 		<description>A Gloomy visual alternative to the vanilla billiards table. Its recreation properties are unchanged.</description>
 		<graphicData>
@@ -371,8 +274,8 @@
 		</graphicData>
 	</ThingDef>
 
-	<ThingDef ParentName="GLV_Vanilla_Table1x2c">
-		<defName>GLV_Table1x2c</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Table1x2c">
+		<defName>Gloomy_Table1x2c</defName>
 		<label>Gloomy small dining table</label>
 		<description>A Gloomy visual alternative to the vanilla small dining table. Its size, seating and gameplay properties are unchanged.</description>
 		<graphicData>
@@ -387,8 +290,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_Table2x2c">
-		<defName>GLV_Table2x2c</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Table2x2c">
+		<defName>Gloomy_Table2x2c</defName>
 		<label>Gloomy dining table</label>
 		<description>A Gloomy visual alternative to the vanilla dining table. Its size, seating and gameplay properties are unchanged.</description>
 		<graphicData>
@@ -403,8 +306,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_Table2x4c">
-		<defName>GLV_Table2x4c</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Table2x4c">
+		<defName>Gloomy_Table2x4c</defName>
 		<label>Gloomy large dining table</label>
 		<description>A Gloomy visual alternative to the vanilla large dining table. Its size, seating and gameplay properties are unchanged.</description>
 		<graphicData>
@@ -419,8 +322,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_Table3x3c">
-		<defName>GLV_Table3x3c</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Table3x3c">
+		<defName>Gloomy_Table3x3c</defName>
 		<label>Gloomy square dining table</label>
 		<description>A Gloomy visual alternative to the vanilla square dining table. Its size, seating and gameplay properties are unchanged.</description>
 		<graphicData>
@@ -436,8 +339,8 @@
 		</graphicData>
 	</ThingDef>
 
-	<ThingDef ParentName="GLV_Vanilla_HandTailoringBench">
-		<defName>GLV_HandTailoringBench</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_HandTailoringBench">
+		<defName>Gloomy_HandTailoringBench</defName>
 		<label>Gloomy hand tailoring bench</label>
 		<description>A Gloomy visual alternative to the vanilla hand tailoring bench. Its recipes and work speed are unchanged.</description>
 		<graphicData>
@@ -453,8 +356,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_ElectricTailoringBench">
-		<defName>GLV_ElectricTailoringBench</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_ElectricTailoringBench">
+		<defName>Gloomy_ElectricTailoringBench</defName>
 		<label>Gloomy electric tailoring bench</label>
 		<description>A Gloomy visual alternative to the vanilla electric tailoring bench. Its recipes and work speed are unchanged.</description>
 		<graphicData>
@@ -470,8 +373,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_FueledSmithy">
-		<defName>GLV_FueledSmithy</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_FueledSmithy">
+		<defName>Gloomy_FueledSmithy</defName>
 		<label>Gloomy fueled smithy</label>
 		<description>A Gloomy visual alternative to the vanilla fueled smithy. Its recipes and fuel use are unchanged.</description>
 		<graphicData>
@@ -491,8 +394,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_FueledStove">
-		<defName>GLV_FueledStove</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_FueledStove">
+		<defName>Gloomy_FueledStove</defName>
 		<label>Gloomy fueled stove</label>
 		<description>A Gloomy visual alternative to the vanilla fueled stove. Its recipes and fuel use are unchanged.</description>
 		<graphicData>
@@ -508,8 +411,8 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_Shelf">
-		<defName>GLV_Shelf</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_Shelf">
+		<defName>Gloomy_Shelf</defName>
 		<label>Gloomy shelf</label>
 		<description>A Gloomy visual alternative to the vanilla shelf. Its storage settings and capacity are unchanged.</description>
 		<graphicData>
@@ -518,8 +421,8 @@
 			<drawSize>(3,2)</drawSize>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="GLV_Vanilla_SimpleResearchBench">
-		<defName>GLV_SimpleResearchBench</defName>
+	<ThingDef ParentName="Gloomy_Vanilla_SimpleResearchBench">
+		<defName>Gloomy_SimpleResearchBench</defName>
 		<label>Gloomy simple research bench</label>
 		<description>A Gloomy visual alternative to the vanilla simple research bench. Its research speed and facility behavior are unchanged.</description>
 		<graphicData>
@@ -531,8 +434,9 @@
 				<cornerTL>Damage/Corner</cornerTL>
 				<cornerTR>Damage/Corner</cornerTR>
 				<cornerBL>Damage/Corner</cornerBL>
-				<cornerBR>Damage/Corner</cornerBR>
+ 			<cornerBR>Damage/Corner</cornerBR>
 			</damageData>
 		</graphicData>
 	</ThingDef>
+
 </Defs>

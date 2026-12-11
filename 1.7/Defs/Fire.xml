@@ -75,15 +75,15 @@
 				<heatPerSecond>25</heatPerSecond>
 				<heatPushMaxTemperature>25</heatPushMaxTemperature>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.5</fireSize>
 				<offset>(0,1,0.2)</offset>
 				<showRotateList>
 					<li>South</li>
 				</showRotateList>
 			</li>
-			<li Class="Gloomylynx.CompProperties_SecondLayer">
+			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
 				<graphicData>
 					<texPath>Things/Building/Furniture/RGK_Fireplace2_dual</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
@@ -104,7 +104,7 @@
 		<defName>RGK_FireplaceE</defName>
 		<label>fire place E</label>
 		<description>It's a warm fireplace that warms the room. Works as electricity.</description>    
-		<thingClass>Gloomylynx.Building_GloomyHeater</thingClass>
+		<thingClass>Gloomylynx.Buildings.Building_GloomyHeater</thingClass>
 		<category>Building</category>
 		<drawerType>RealtimeOnly</drawerType>
 		<graphicData>
@@ -170,15 +170,15 @@
 				<energyPerSecond>21</energyPerSecond>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.5</fireSize>
 				<offset>(0,1,0.2)</offset>
 				<showRotateList>
 					<li>South</li>
 				</showRotateList>
 			</li>
-			<li Class="Gloomylynx.CompProperties_SecondLayer">
+			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
 				<graphicData>
 					<texPath>Things/Building/Furniture/RGK_Fireplace2_dual</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
@@ -239,7 +239,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.PlaceWorker_PassableObject</li>
+			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -262,8 +262,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.5)</offset>
 			</li>
@@ -321,7 +321,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.PlaceWorker_PassableObject</li>
+			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -344,8 +344,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.0)</offset>
 			</li>
@@ -404,7 +404,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.PlaceWorker_PassableObject</li>
+			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -420,8 +420,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.5)</offset>
 			</li>
@@ -482,7 +482,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.PlaceWorker_PassableObject</li>
+			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -505,8 +505,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.5)</offset>
 			</li>
@@ -564,7 +564,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.PlaceWorker_PassableObject</li>
+			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -587,8 +587,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.0)</offset>
 			</li>
@@ -647,7 +647,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.PlaceWorker_PassableObject</li>
+			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -663,8 +663,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
+			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
+				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.5)</offset>
 			</li>
@@ -681,535 +681,9 @@
 		</thingCategories>
 	</ThingDef>
 
-	<!-- Street Lamp -->
-	<ThingDef ParentName="BuildingBase">
-		<defName>RGK_Street_Lamp_L</defName>
-		<label>Street lamp</label>
-		<description>It's a street lamp.</description>
-		<category>Building</category>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Street_LampE</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawRotated>false</drawRotated>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0.35,0.35,0.3,0.3)</rect>
-			</damageData>
-		</graphicData>
-		<uiIconPath>Things/Building/Furniture/GL_Street_Lamp_Icon</uiIconPath>
-		<uiIconScale>1.25</uiIconScale>
-		<rotatable>false</rotatable>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>PassThroughOnly</passability>
-		<pathCost>8</pathCost>
-		<constructEffect>ConstructMetal</constructEffect>
-		<tickerType>Normal</tickerType>
-		<fillPercent>0.2</fillPercent>
-		<statBases>
-			<MaxHitPoints>120</MaxHitPoints>
-			<WorkToBuild>250</WorkToBuild>
-			<Flammability>0</Flammability>
-			<Beauty>8</Beauty>
-		</statBases>
-		<selectable>true</selectable>
-		<costList>
-			<WoodLog>15</WoodLog>
-			<Steel>25</Steel>
-		</costList>
-		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
-		<placeWorkers>
-			<li>PlaceWorker_GlowRadius</li>
-		</placeWorkers>
-		<comps>
-			<li Class="CompProperties_Flickable">
-				<commandTexture>UI/Commands/OnOff</commandTexture>
-			</li>
-			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>2</fuelConsumptionRate>
-				<fuelCapacity>50.0</fuelCapacity>
-				<fuelFilter>
-					<thingDefs>
-						<li>WoodLog</li>
-						<li>Chemfuel</li>
-					</thingDefs>
-				</fuelFilter>
-				<initialFuelPercent>1</initialFuelPercent>
-			</li>
-			<li Class="CompProperties_Glower">
-				<glowRadius>16</glowRadius>
-				<glowColor>(214,148,94,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_StreetLamp_DropDown</designatorDropdown>
-		<destroyable>true</destroyable>
-		<tradeability>None</tradeability>
-	</ThingDef>
-
-	<ThingDef ParentName="BuildingBase">
-		<defName>RGK_Street_Lamp</defName>
-		<label>Street lamp E</label>
-		<description>It's a street lamp. It lights the way in the dark. Works as electricity.</description>
-		<category>Building</category>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Street_LampE</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawRotated>false</drawRotated>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0.35,0.35,0.3,0.3)</rect>
-			</damageData>
-		</graphicData>
-		<uiIconPath>Things/Building/Furniture/GL_Street_Lamp_Icon</uiIconPath>
-		<uiIconScale>1.25</uiIconScale>
-		<rotatable>false</rotatable>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>PassThroughOnly</passability>
-		<pathCost>8</pathCost>
-		<constructEffect>ConstructMetal</constructEffect>
-		<tickerType>Normal</tickerType>
-		<fillPercent>0.2</fillPercent>
-		<statBases>
-			<MaxHitPoints>120</MaxHitPoints>
-			<WorkToBuild>250</WorkToBuild>
-			<Flammability>0</Flammability>
-			<Beauty>8</Beauty>
-		</statBases>
-		<selectable>true</selectable>
-		<costList>
-			<WoodLog>15</WoodLog>
-			<Steel>25</Steel>
-		</costList>
-		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
-		<researchPrerequisites>
-			<li>ColoredLights</li>
-		</researchPrerequisites>
-		<placeWorkers>
-			<li>PlaceWorker_GlowRadius</li>
-		</placeWorkers>
-		<comps>      
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>100</basePowerConsumption>
-				<powerUpgrades>
-					<li>
-						<researchProject>ColoredLights</researchProject>
-						<factor>0.5</factor>
-					</li>
-				</powerUpgrades>
-			</li>
-			<li Class="CompProperties_Flickable">
-				<commandTexture>UI/Commands/OnOff</commandTexture>
-			</li>
-			<li Class="CompProperties_Glower">
-				<glowRadius>24</glowRadius>
-				<glowColor>(214,148,94,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_StreetLamp_DropDown</designatorDropdown>
-		<destroyable>true</destroyable>
-		<tradeability>None</tradeability>
-	</ThingDef>
-
-	<!-- Street Lamp Seven -->
-	<ThingDef ParentName="BuildingBase">
-		<defName>RGK_Street_Lamp_Seven</defName>
-		<label>Street lamp</label>
-		<description>It's a street lamp. It lights the way in the dark.</description>
-		<category>Building</category>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Lamp_SevenE</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0.35,0.35,0.3,0.3)</rect>
-			</damageData>
-		</graphicData>
-		<drawerType>RealtimeOnly</drawerType>
-		<uiIconPath>Things/Building/Furniture/GL_Lamp_Seven_Icon</uiIconPath>
-		<uiIconScale>1.25</uiIconScale>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>PassThroughOnly</passability>
-		<pathCost>8</pathCost>
-		<constructEffect>ConstructMetal</constructEffect>
-		<tickerType>Normal</tickerType>
-		<fillPercent>0.15</fillPercent>
-		<statBases>
-			<MaxHitPoints>120</MaxHitPoints>
-			<WorkToBuild>250</WorkToBuild>
-			<Flammability>0</Flammability>
-			<Beauty>8</Beauty>
-		</statBases>
-		<selectable>true</selectable>
-		<costList>
-			<WoodLog>15</WoodLog>
-			<Steel>25</Steel>
-		</costList>
-		<rotatable>true</rotatable>
-		<building>
-			<isEdifice>true</isEdifice>
-		</building>
-		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
-		<placeWorkers>
-			<li>PlaceWorker_GlowRadius</li>
-		</placeWorkers>
-		<comps>
-			<li Class="CompProperties_Flickable">
-				<commandTexture>UI/Commands/OnOff</commandTexture>
-			</li>
-			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>2</fuelConsumptionRate>
-				<fuelCapacity>50.0</fuelCapacity>
-				<fuelFilter>
-					<thingDefs>
-						<li>WoodLog</li>
-						<li>Chemfuel</li>
-					</thingDefs>
-				</fuelFilter>
-				<initialFuelPercent>1</initialFuelPercent>
-			</li>
-			<li Class="CompProperties_Glower">
-				<glowRadius>16</glowRadius>
-				<glowColor>(214,148,94,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
-				<fireSize>0.2</fireSize>
-				<offset>(0,0,0.45)</offset>
-			</li>
-		</comps>
-		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_StreetLamp_Seven_DropDown</designatorDropdown>
-		<designationHotKey>Misc6</designationHotKey>
-		<destroyable>true</destroyable>
-		<tradeability>None</tradeability>
-		<clearBuildingArea>false</clearBuildingArea>
-	</ThingDef>
-
-	<ThingDef ParentName="BuildingBase">
-		<defName>RGK_Street_Lamp_SevenE</defName>
-		<label>Street lamp E</label>
-		<description>It's a street lamp. It lights the way in the dark. Works as electricity.</description>
-		<category>Building</category>
-		<thingClass>Building</thingClass>
-		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Lamp_SevenE</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<shaderType>CutoutComplex</shaderType>
-			<drawSize>(4,4)</drawSize>
-			<damageData>
-				<rect>(0.35,0.35,0.3,0.3)</rect>
-			</damageData>
-		</graphicData>		
-		<drawerType>RealtimeOnly</drawerType>
-		<uiIconPath>Things/Building/Furniture/GL_Lamp_Seven_Icon</uiIconPath>
-		<uiIconScale>1.25</uiIconScale>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>PassThroughOnly</passability>
-		<pathCost>8</pathCost>
-		<constructEffect>ConstructMetal</constructEffect>
-		<tickerType>Normal</tickerType>
-		<fillPercent>0.15</fillPercent>
-		<statBases>
-			<MaxHitPoints>120</MaxHitPoints>
-			<WorkToBuild>250</WorkToBuild>
-			<Flammability>0</Flammability>
-			<Beauty>8</Beauty>
-		</statBases>
-		<selectable>true</selectable>
-		<costList>
-			<WoodLog>15</WoodLog>
-			<Steel>35</Steel>
-		</costList>
-		<building>
-			<isEdifice>true</isEdifice>
-		</building>
-		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
-		<researchPrerequisites>
-			<li>ColoredLights</li>
-		</researchPrerequisites>
-		<placeWorkers>
-			<li>PlaceWorker_GlowRadius</li>
-		</placeWorkers>
-		<comps>
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>100</basePowerConsumption>
-				<powerUpgrades>
-					<li>
-						<researchProject>ColoredLights</researchProject>
-						<factor>0.5</factor>
-					</li>
-				</powerUpgrades>
-			</li>
-			<li Class="CompProperties_Flickable">
-				<commandTexture>UI/Commands/OnOff</commandTexture>
-			</li>	
-			<li Class="CompProperties_Glower">
-				<glowRadius>24</glowRadius>
-				<glowColor>(214,148,94,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-			<li Class="Gloomylynx.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.CompFireOverlayRotatable</compClass>
-				<fireSize>0.2</fireSize>
-				<offset>(0,0,0.45)</offset>
-			</li>
-		</comps>
-		<rotatable>true</rotatable>
-		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_StreetLamp_Seven_DropDown</designatorDropdown>
-		<designationHotKey>Misc6</designationHotKey>
-		<destroyable>true</destroyable>
-		<tradeability>None</tradeability>
-		<clearBuildingArea>false</clearBuildingArea>
-	</ThingDef>
-
-
-
-	<!-- 글루미 벽랜턴: LampBase 계승. 바닐라 WallLamp와 동일한 벽부착·미니파이·building 블록; GlowRadius는 placeWorkers Inherit=False로 제거. 글루미 전용: 메뉴/드롭다운/재료·스탯·연구·연료형. -->
-	<ThingDef Abstract="True" Name="WallLightBase" ParentName="LampBase">
-		<researchPrerequisites Inherit="False" />
-		<minifiedDef>MinifiedThing</minifiedDef>
-		<designationCategory>OldStyleFurniture</designationCategory>
-		<designatorDropdown>GL_WallLamp_DropDown</designatorDropdown>
-		<altitudeLayer>BuildingOnTop</altitudeLayer>
-		<passability>Standable</passability>
-		<terrainAffordanceNeeded IsNull="True" />
-		<pathCost>0</pathCost>
-		<statBases>
-			<MaxHitPoints>45</MaxHitPoints>
-			<WorkToBuild>100</WorkToBuild>
-			<Flammability>0.0</Flammability>
-			<Mass>2</Mass>
-		</statBases>
-		<costList>
-			<Steel>20</Steel>
-			<WoodLog>5</WoodLog>
-		</costList>
-		<placeWorkers Inherit="False">
-			<li>Placeworker_AttachedToWall</li>
-		</placeWorkers>
-		<building>
-			<isEdifice>false</isEdifice>
-			<isAttachment>true</isAttachment>
-		</building>
-		<rotatable>true</rotatable>
-		<overrideMinifiedRot>North</overrideMinifiedRot>
-		<minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
-		<uiIconPath>Things/Building/Furniture/GL_WallLit_menuicon</uiIconPath>
-		<uiIconScale>1.5</uiIconScale>
-	</ThingDef>
-
-	<!-- 랜턴 (연료) -->
-	<ThingDef ParentName="WallLightBase">
-		<defName>GL_Wall_Lamp</defName>
-		<label>wall lamp</label>
-		<tickerType>Normal</tickerType>
-		<researchPrerequisites>
-			<li>ComplexFurniture</li>
-		</researchPrerequisites>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2.5,2.5)</drawSize>
-			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
-			<drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
-			<drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
-			<drawOffsetEast>(0.9,0,0)</drawOffsetEast>
-			<damageData>
-				<enabled>false</enabled>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>2.0</fuelConsumptionRate>
-				<fuelCapacity>10.0</fuelCapacity>
-				<fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
-				<fuelFilter>
-					<thingDefs>
-						<li>WoodLog</li>
-						<li>Chemfuel</li>
-					</thingDefs>
-				</fuelFilter>
-				<initialFuelPercent>1</initialFuelPercent>
-				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
-				<functionsInVacuum>false</functionsInVacuum>
-			</li>
-			<li Class="CompProperties_Styleable" />
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(252,187,113,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<description>A light fixture designed to be mounted on a wall.</description>
-	</ThingDef>
-
-	<ThingDef ParentName="WallLightBase">
-		<defName>GL_Wall_LampE</defName>
-		<label>wall lamp E</label>
-		<researchPrerequisites>
-			<li>Electricity</li>
-		</researchPrerequisites>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2.5,2.5)</drawSize>
-			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
-			<drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
-			<drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
-			<drawOffsetEast>(0.9,0,0)</drawOffsetEast>
-			<damageData>
-				<enabled>false</enabled>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>10</basePowerConsumption>
-				<powerUpgrades>
-					<li>
-						<researchProject>ColoredLights</researchProject>
-						<factor>0.5</factor>
-					</li>
-				</powerUpgrades>
-			</li>
-			<li Class="CompProperties_Styleable" />
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(252,187,113,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<description>A light fixture designed to be mounted on a wall.</description>
-	</ThingDef>
-
-	<!-- White type-->
-	<!-- 랜턴 (연료) -->
-	<ThingDef ParentName="WallLightBase">
-		<defName>GL_Wall_Lamp_White</defName>
-		<label>wall lamp(white)</label>
-		<tickerType>Normal</tickerType>
-		<researchPrerequisites>
-			<li>ComplexFurniture</li>
-		</researchPrerequisites>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2.5,2.5)</drawSize>
-			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
-			<drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
-			<drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
-			<drawOffsetEast>(0.9,0,0)</drawOffsetEast>
-			<damageData>
-				<enabled>false</enabled>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>2.0</fuelConsumptionRate>
-				<fuelCapacity>10.0</fuelCapacity>
-				<fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
-				<fuelFilter>
-					<thingDefs>
-						<li>WoodLog</li>
-						<li>Chemfuel</li>
-					</thingDefs>
-				</fuelFilter>
-				<initialFuelPercent>1</initialFuelPercent>
-				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
-				<functionsInVacuum>false</functionsInVacuum>
-			</li>
-			<li Class="CompProperties_Styleable" />
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(255,255,255,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<description>A light fixture designed to be mounted on a wall.</description>
-	</ThingDef>
-
-	<ThingDef ParentName="WallLightBase">
-		<defName>GL_Wall_LampE_White</defName>
-		<label>wall lamp E(white)</label>
-		<researchPrerequisites>
-			<li>Electricity</li>
-		</researchPrerequisites>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2.5,2.5)</drawSize>
-			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
-			<drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
-			<drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
-			<drawOffsetEast>(0.9,0,0)</drawOffsetEast>
-			<damageData>
-				<enabled>false</enabled>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>10</basePowerConsumption>
-				<powerUpgrades>
-					<li>
-						<researchProject>ColoredLights</researchProject>
-						<factor>0.5</factor>
-					</li>
-				</powerUpgrades>
-			</li>
-			<li Class="CompProperties_Styleable" />
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(255,255,255,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<description>A light fixture designed to be mounted on a wall.</description>
-	</ThingDef>
-
 
 	<DesignatorDropdownGroupDef>
 		<defName>GL_Lamp_DropDown</defName>
 	</DesignatorDropdownGroupDef>	
-	<DesignatorDropdownGroupDef>
-		<defName>GL_StreetLamp_DropDown</defName>
-	</DesignatorDropdownGroupDef>
-	<DesignatorDropdownGroupDef>
-		<defName>GL_StreetLamp_Seven_DropDown</defName>
-	</DesignatorDropdownGroupDef>	
-	<DesignatorDropdownGroupDef>
-		<defName>GL_WallLamp_DropDown</defName> 
-	</DesignatorDropdownGroupDef>
-
-
 
 </Defs>
