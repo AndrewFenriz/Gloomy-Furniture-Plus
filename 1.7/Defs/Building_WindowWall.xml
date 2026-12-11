@@ -49,14 +49,14 @@
 		<defName>RGK_Wall</defName>
 		<label>wall</label>
 		<description>An impassable wall. Capable of holding up a roof.</description>
-		<thingClass>Gloomylynx.Buildings.GL_Building</thingClass>
+		<thingClass>Building</thingClass>
 		<category>Building</category>
 		<noRightClickDraftAttack>true</noRightClickDraftAttack>
 		<replaceTags>
 			<li>Wall</li>
 		</replaceTags>
 		<graphicData>
-			<texPath>Things/Building/Linked/RGK_Wall</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/Wall_Wood</texPath>
 			<graphicClass>Graphic_Appearances</graphicClass>
 			<linkType>CornerFiller</linkType>
 			<linkFlags>
@@ -74,7 +74,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/RGK_WallBricks_MenuIcon</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/WallBricks_Wood_MenuIcon</uiIconPath>
 		<statBases>
 			<MaxHitPoints>300</MaxHitPoints>
 			<WorkToBuild>135</WorkToBuild>
@@ -113,7 +113,7 @@
 			<supportsWallAttachments>true</supportsWallAttachments>
 			<isStuffableAirtight>true</isStuffableAirtight>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_Wall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 		</building>
 		<comps>
@@ -141,14 +141,14 @@
 		<defName>GL_Wall</defName>
 		<label>wall</label>
 		<description>An impassable wall. Capable of holding up a roof.</description>
-		<thingClass>Gloomylynx.Buildings.GL_Building</thingClass>
+		<thingClass>Building</thingClass>
 		<category>Building</category>
 		<noRightClickDraftAttack>true</noRightClickDraftAttack>
 		<replaceTags>
 			<li>Wall</li>
 		</replaceTags>
 		<graphicData>
-			<texPath>Things/Building/Linked/GL_Wall</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/Wall_Stuffable</texPath>
 			<graphicClass>Graphic_Appearances</graphicClass>
 			<linkType>CornerFiller</linkType>
 			<linkFlags>
@@ -166,7 +166,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/GL_WallBricks_MenuIcon</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/WallBricks_Stuffable_MenuIcon</uiIconPath>
 		<statBases>
 			<MaxHitPoints>300</MaxHitPoints>
 			<WorkToBuild>135</WorkToBuild>
@@ -209,7 +209,7 @@
 			<supportsWallAttachments>true</supportsWallAttachments>
 			<isStuffableAirtight>true</isStuffableAirtight>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_Wall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 		</building>
 		<comps>
@@ -240,7 +240,7 @@
 		<category>Building</category>
 		<description>It's a wall where air can come in and out.</description>
 		<graphicData>
-			<texPath>Things/Building/Linked/RGK_VentWall</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Wood</texPath>
 			<shaderType>CutoutComplex</shaderType>
 			<graphicClass>Graphic_Appearances</graphicClass>
 			<linkType>CornerFiller</linkType>
@@ -259,7 +259,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/RGK_VentWall_MenuIcon</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/VentWall_Wood_MenuIcon</uiIconPath>
 		<statBases>
 			<Beauty>3</Beauty>
 			<MaxHitPoints>200</MaxHitPoints>
@@ -292,7 +292,7 @@
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_VentWall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 			<isInert>true</isInert>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -318,7 +318,7 @@
 		<category>Building</category>
 		<description>It's a wall where air can come in and out.</description>
 		<graphicData>
-			<texPath>Things/Building/Linked/GL_VentWall</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Stuffable</texPath>
 			<graphicClass>Graphic_Appearances</graphicClass>
 			<linkType>CornerFiller</linkType>
 			<linkFlags>
@@ -336,7 +336,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/GL_VentWall_MenuIcon</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/VentWall_Stuffable_MenuIcon</uiIconPath>
 		<statBases>
 			<Beauty>3</Beauty>
 			<MaxHitPoints>200</MaxHitPoints>
@@ -371,7 +371,7 @@
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_VentWall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 			<isInert>true</isInert>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -391,7 +391,7 @@
 
 	<!--Don't touch-->
 	<ThingDef Abstract="True" Name="WallWindowBase" ParentName="BuildingBase">
-		<thingClass>Gloomylynx.Buildings.GL_Building</thingClass>
+		<thingClass>Building</thingClass>
 		<category>Building</category>
 		<thingCategories>
 			<li>BuildingsFurniture</li>
@@ -423,7 +423,7 @@
 		<defName>RGK_window</defName>
 		<label>window</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_window</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/window</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -435,13 +435,13 @@
 			<li>Woody</li>
 		</stuffCategories>
 		<costStuffCount>5</costStuffCount>
-		<uiIconPath>Things/Building/Furniture/RGK_window_south</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/window_south</uiIconPath>
 		<description>It's a window where you can look outside.</description>
 	</ThingDef>
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>RGK_WindowWall</defName>
 		<label>window wall</label>
-		<thingClass>Gloomylynx.Buildings.GL_Building</thingClass>
+		<thingClass>Building</thingClass>
 		<category>Building</category>
 		<description>A window through which light can pass through.</description>
 		<graphicData>
@@ -495,7 +495,7 @@
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_Wall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 			<isInert>true</isInert>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -510,11 +510,11 @@
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>GL_WindowWall</defName>
 		<label>window wall</label>
-		<thingClass>Gloomylynx.Buildings.GL_Building</thingClass>
+		<thingClass>Building</thingClass>
 		<category>Building</category>
 		<description>A window through which light can pass through.</description>
 		<graphicData>
-			<texPath>Things/Building/Linked/GL_WindowWall</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/WindowWall_Stuffable</texPath>
 			<graphicClass>Graphic_Appearances</graphicClass>
 			<linkType>CornerFiller</linkType>
 			<linkFlags>
@@ -532,7 +532,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/GL_WindowWall_MeunuIcon</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/WindowWall_Stuffable_MeunuIcon</uiIconPath>
 		<statBases>
 			<Beauty>3</Beauty>
 			<MaxHitPoints>200</MaxHitPoints>
@@ -565,7 +565,7 @@
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_Wall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 			<isInert>true</isInert>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -582,10 +582,10 @@
 		<defName>GL_FlowerWall</defName>
 		<label>Flower wall</label>
 		<description>Wall decorated with flowers.</description>
-		<thingClass>Gloomylynx.Buildings.GL_Building</thingClass>
+		<thingClass>Building</thingClass>
 		<category>Building</category>
 		<graphicData>
-			<texPath>Things/Building/Linked/GL_FlowerWall</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/FlowerWall</texPath>
 			<graphicClass>Graphic_Appearances</graphicClass>
 			<linkType>Basic</linkType>
 			<linkFlags>
@@ -602,7 +602,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/GL_FlowerWall_MenuIcon</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/FlowerWall_MenuIcon</uiIconPath>
 		<statBases>
 			<Beauty>10</Beauty>
 			<MaxHitPoints>150</MaxHitPoints>
@@ -632,7 +632,7 @@
 		<building>
 			<isInert>true</isInert>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RGK_Wall_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 			<supportsWallAttachments>true</supportsWallAttachments>
 		</building>
@@ -685,7 +685,7 @@
 			<Beauty>25</Beauty>
 		</statBases>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_DoorFrame</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/DoorFrame</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<linkFlags>
 				<li>Wall</li>
@@ -695,7 +695,7 @@
 		</graphicData>
 		<uiIconScale>1.75</uiIconScale>
 		<uiIconOffset>(0,0.15)</uiIconOffset>
-		<uiIconPath>Things/Building/Furniture/GL_DoorFrame_south</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/DoorFrame_south</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
 		</stuffCategories>

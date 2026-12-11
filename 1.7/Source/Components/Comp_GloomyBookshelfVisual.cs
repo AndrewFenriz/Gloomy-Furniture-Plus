@@ -92,7 +92,7 @@ public class CompProperties_GloomyBookshelfVisual : CompProperties
 
     public float bookSpacingAlong = -1f;
 
-    public string bookSpineTexPath = "Things/Building/Furniture/GL_BookBox_book";
+    public string bookSpineTexPath = "Things/Building/Furniture/BookBox_book";
 
     public bool UseVanillaBookSpacing => bookSpacingAlong < 0f;
 

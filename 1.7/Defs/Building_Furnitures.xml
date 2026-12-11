@@ -7,7 +7,7 @@
 		<label>dresser</label>
 		<description>A dresser. Gives a small comfort bonus to all nearby beds. Placing more than one dresser near the same bed has no effect.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Dresser</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Dresser</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -62,7 +62,7 @@
 		<surfaceType>Item</surfaceType>
 		<uiIconScale>0.90</uiIconScale>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_EndTable</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/EndTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 		</graphicData>
 		<statBases>
@@ -103,7 +103,7 @@
 		<description>A small bedside table which makes nearby beds a little bit more comfortable. Must be placed directly adjacent to the head of the bed. Placing more than one end table near the same bed has no effect.</description>
 		<surfaceType>Item</surfaceType>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGKEndTableLight</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/EndTableLight</texPath>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(3,3)</drawSize>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -184,7 +184,7 @@
 		<description>A small bedside table which makes nearby beds a little bit more comfortable. Must be placed directly adjacent to the head of the bed. Placing more than one end table near the same bed has no effect.Works as electricity.</description>
 		<surfaceType>Item</surfaceType>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGKEndTableLight</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/EndTableLight</texPath>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(3,3)</drawSize>
 			<graphicClass>Graphic_Multi</graphicClass>

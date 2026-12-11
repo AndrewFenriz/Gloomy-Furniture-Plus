@@ -15,7 +15,7 @@ public class Building_GloomyDecoScarecrow : Building
     {
         base.DrawAt(drawLoc, flip);
 
-        overlayGraphic ??= GraphicDatabase.Get<Graphic_Multi>("GloomyDeco/ScarecrowUP");
+        overlayGraphic ??= GraphicDatabase.Get<Graphic_Multi>("Things/Building/GloomyDeco/Outdoor/ScarecrowUP");
         Graphics.DrawMesh(OverlayMesh, drawLoc + OverlayOffset, Rot4.North.AsQuat,
             overlayGraphic.MatAt(Rotation, this), 0);
     }

@@ -8,7 +8,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryWood</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryWood</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -53,7 +53,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryStone</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryStone</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -98,7 +98,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryWoodCorner</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryWoodCorner</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -142,7 +142,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryStoneCorner</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryStoneCorner</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>

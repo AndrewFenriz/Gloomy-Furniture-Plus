@@ -6,7 +6,7 @@
 		<label>chess table</label>
 		<description>The ancient game of kings. Fun for a few hours here and there, even playing alone. It trains intellectual skills.</description>
 		<graphicData>
-			<texPath>Things/Building/Joy/RGK_ChessTable</texPath>
+			<texPath>Things/Building/Joy/GloomyFurniture/ChessTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(2,2)</drawSize>
@@ -167,7 +167,7 @@
 		<description>A table for playing dice. It provides cerebral recreation and preserves the vanilla dice game's rules.</description>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_DiceTable</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/DiceTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4,4)</drawSize>
@@ -219,7 +219,7 @@
 		<label>tube television</label>
 		<description>A cathode ray tube display for showing moving pictures with sound. Even on the rimworlds, there is often an old transmitter running something at least marginally interesting.</description>
 		<graphicData>
-			<texPath>Things/Building/Joy/RGK_TV</texPath>
+			<texPath>Things/Building/Joy/GloomyFurniture/TV</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(3,3)</drawSize>

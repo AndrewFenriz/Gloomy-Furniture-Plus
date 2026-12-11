@@ -6,7 +6,7 @@
 		<description>A heavy table for butchering dead creatures into pieces of raw meat.</description>
 		<thingClass>Building_WorkTable</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Production/GL_TableButcher</texPath>
+			<texPath>Things/Building/Production/GloomyFurniture/TableButcher</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -71,7 +71,7 @@
 		<description>A wood-fueled stove with an attached countertop for preparing meals.</description>
 		<thingClass>Building_WorkTable_HeatPush</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Production/RGK_Countertop</texPath>
+			<texPath>Things/Building/Production/GloomyFurniture/Countertop</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -168,7 +168,7 @@
 		<description>A electric stove with an attached countertop for preparing meals.</description>
 		<thingClass>Building_WorkTable_HeatPush</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Production/RGK_Countertop</texPath>
+			<texPath>Things/Building/Production/GloomyFurniture/Countertop</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -273,7 +273,7 @@
 		</thingCategories>
 		<minifiedDef>MinifiedThing</minifiedDef>	
 		<graphicData>
-			<texPath>Things/Building/Production/GL_FurnaceBase</texPath>
+			<texPath>Things/Building/Production/GloomyFurniture/FurnaceBase</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -285,7 +285,7 @@
 			</damageData>
 		</graphicData>
 		<drawerType>RealtimeOnly</drawerType>
-		<uiIconPath>UI/Icon/GL_Texture_Furnace</uiIconPath>
+		<uiIconPath>UI/Icon/GloomyFurniture/Texture_Furnace</uiIconPath>
 		<uiIconScale>1</uiIconScale>
 		<altitudeLayer>Building</altitudeLayer>
 		<tickerType>Normal</tickerType>
@@ -342,12 +342,12 @@
 			</li>
 			<li Class="Gloomylynx.Components.CompProperties_SecondLayerOnOffable">
 				<graphicDataOn>
-					<texPath>Things/Building/Production/GL_FurnaceOn</texPath>
+					<texPath>Things/Building/Production/GloomyFurniture/FurnaceOn</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>(3,3)</drawSize>
 				</graphicDataOn>
 				<graphicDataOff>
-					<texPath>Things/Building/Production/GL_FurnaceOff</texPath>
+					<texPath>Things/Building/Production/GloomyFurniture/FurnaceOff</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>(3,3)</drawSize>
 				</graphicDataOff>

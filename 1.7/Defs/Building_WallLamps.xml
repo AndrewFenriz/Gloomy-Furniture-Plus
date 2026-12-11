@@ -30,7 +30,7 @@
 		<rotatable>true</rotatable>
 		<overrideMinifiedRot>North</overrideMinifiedRot>
 		<minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
-		<uiIconPath>Things/Building/Furniture/GL_WallLit_menuicon</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/WallLit_menuicon</uiIconPath>
 		<uiIconScale>1.5</uiIconScale>
 	</ThingDef>
 
@@ -43,7 +43,7 @@
 			<li>ComplexFurniture</li>
 		</researchPrerequisites>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WallLit</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2.5,2.5)</drawSize>
 			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
@@ -87,7 +87,7 @@
 			<li>Electricity</li>
 		</researchPrerequisites>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WallLit</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2.5,2.5)</drawSize>
 			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
@@ -130,7 +130,7 @@
 			<li>ComplexFurniture</li>
 		</researchPrerequisites>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WallLit</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2.5,2.5)</drawSize>
 			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
@@ -174,7 +174,7 @@
 			<li>Electricity</li>
 		</researchPrerequisites>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WallLit</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2.5,2.5)</drawSize>
 			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>

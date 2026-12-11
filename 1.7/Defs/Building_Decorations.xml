@@ -8,13 +8,13 @@
 		<passability>PassThroughOnly</passability>
 		<canOverlapZones>true</canOverlapZones>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GLV_Curtains</texPath>
+			<texPath>Things/Building/Furniture/GloomyVariants/Curtains</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(3.25,3.25)</drawSize>
 		</graphicData>
 		<fillPercent>0.15</fillPercent>
 		<castEdgeShadows>false</castEdgeShadows>
-		<uiIconPath>Things/Building/Furniture/GLV_Curtains_UI</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyVariants/Curtains_UI</uiIconPath>
 		<uiIconScale>1.5</uiIconScale>
 		<stuffCategories>
 			<li>Fabric</li>
@@ -52,7 +52,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Flower</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Flower</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawRotated>false</drawRotated>
 			<drawSize>(2,2)</drawSize>
@@ -60,7 +60,7 @@
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_Flower</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/Flower</uiIconPath>
 		<uiIconScale>2</uiIconScale>
 		<uiIconOffset>(0,0.15)</uiIconOffset>
 		<rotatable>true</rotatable>
@@ -106,7 +106,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Teaset</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Teaset</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawRotated>false</drawRotated>
@@ -118,7 +118,7 @@
 		<placeWorkers>
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
-		<uiIconPath>Things/Building/Furniture/RGK_Teaset</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/Teaset</uiIconPath>
 		<uiIconScale>1.75</uiIconScale>
 		<rotatable>true</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -160,7 +160,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_Teddy</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Teddy</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2,2)</drawSize>
 			<damageData>

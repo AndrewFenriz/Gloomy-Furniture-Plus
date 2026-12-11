@@ -29,7 +29,7 @@ public class CompGloomyDecoWindmill : ThingComp
     {
         base.PostDraw();
         mesh ??= new GraphicMeshSet(4f, 4f).MeshAt(Rot4.North);
-        wingMaterial ??= GraphicDatabase.Get<Graphic_Single>("GloomyDeco/Windmill_Wing",
+        wingMaterial ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/GloomyDeco/Outdoor/Windmill_Wing",
             ShaderDatabase.CutoutComplex, Vector2.zero, parent.DrawColor).MatSingle;
 
         Graphics.DrawMesh(mesh, parent.DrawPos + FixedOffset, Tilt * GenMath.ToQuat(-rotation), wingMaterial, 0);

@@ -6,7 +6,7 @@
 		<label>bed</label>
 		<description>A cozy mattress and sheets on a frame for resting.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bedSingle</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/bedSingle</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(3,4)</drawSize>
@@ -64,7 +64,7 @@
 		<label>bed2</label>
 		<description>A cozy mattress and sheets on a frame for resting.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bedSingle2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/bedSingle2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(3,4)</drawSize>
@@ -122,7 +122,7 @@
 		<label>double bed</label>
 		<description>A simple double-wide bed that fits two people.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bedDouble</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/bedDouble</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4.05,4.05)</drawSize>
@@ -182,7 +182,7 @@
 		<label>double bed2</label>
 		<description>A Celtic double-wide bed that fits two people.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bedDouble2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/bedDouble2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4.05,4.05)</drawSize>
@@ -244,7 +244,7 @@
 		<description>Elegant bed decorated with lace that fits two people. It is very comfortable and doesn't get disturbed during sleep.</description>
 		<altitudeLayer>Building</altitudeLayer>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_ClassyDoubleBed</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/ClassyDoubleBed</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4,4)</drawSize>
@@ -267,7 +267,7 @@
 			</li>
 			<li Class="Gloomylynx.Components.CompProperties_SecondLayerFollow">
 				<graphicData>
-					<texPath>Things/Building/Furniture/GL_ClassyDoubleBedFrame</texPath>
+					<texPath>Things/Building/Furniture/GloomyFurniture/ClassyDoubleBedFrame</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<shaderType>Transparent</shaderType>
 					<drawSize>(4,4)</drawSize>
@@ -276,7 +276,7 @@
 			</li>
 			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
 				<graphicData>
-					<texPath>Things/Building/Furniture/GL_ClassyDoubleBedLace</texPath>
+					<texPath>Things/Building/Furniture/GloomyFurniture/ClassyDoubleBedLace</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<shaderType>Transparent</shaderType>
 					<drawSize>(4.05,4.05)</drawSize>

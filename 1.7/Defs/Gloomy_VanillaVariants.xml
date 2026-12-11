@@ -6,7 +6,7 @@
 		<description>A Gloomy visual alternative to the vanilla tool cabinet. Its facility effects and gameplay properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Linked/GLV_ToolCabinet</texPath>
+			<texPath>Things/Building/Linked/GloomyVariants/ToolCabinet</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -24,7 +24,7 @@
 		<description>A Gloomy visual alternative to the vanilla telescope. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_Telescope</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/Telescope</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<shadowData>
@@ -38,7 +38,7 @@
 		<description>A Gloomy visual alternative to the vanilla hoopstone ring. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_HoopstoneRing</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/HoopstoneRing</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<shadowData>
@@ -57,7 +57,7 @@
 		<description>A Gloomy visual alternative to the vanilla game of Ur board. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_GameOfUr</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/GameOfUr</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(2,2)</drawSize>
@@ -69,7 +69,7 @@
 		<description>A Gloomy visual alternative to the vanilla horseshoes pin. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_HorseshoesPin</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/HorseshoesPin</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<shadowData>
@@ -88,7 +88,7 @@
 		<description>A Gloomy visual alternative to the vanilla tube television. Its entertainment properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_TubeTelevision</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/TubeTelevision</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<shadowData>
@@ -102,7 +102,7 @@
 		<description>A Gloomy visual alternative to the vanilla chess table. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_ChessTable</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/ChessTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2,2)</drawSize>
 			<shadowData>
@@ -124,7 +124,7 @@
 		<description>A Gloomy visual alternative to the vanilla poker table. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_PokerTable</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/PokerTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4,4)</drawSize>
@@ -140,7 +140,7 @@
 		<description>A Gloomy visual alternative to the vanilla billiards table. Its recreation properties are unchanged.</description>
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<graphicData>
-			<texPath>Things/Building/Joy/GLV_BilliardsTable</texPath>
+			<texPath>Things/Building/Joy/GloomyVariants/BilliardsTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4,4)</drawSize>

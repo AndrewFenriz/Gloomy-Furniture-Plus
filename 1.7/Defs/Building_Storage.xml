@@ -7,7 +7,7 @@
 		<description>A shelf that stores wine or alcohol.</description>
 		<thingClass>Building_Storage</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_WineRackB</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WineRackB</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -82,7 +82,7 @@
 		<preventDroppingThingsOn>true</preventDroppingThingsOn>
 		<deselectedSelectionBracketFactor>0.3</deselectedSelectionBracketFactor>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_DresserA</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/DresserA</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<damageData>
@@ -170,7 +170,7 @@
 		<preventDroppingThingsOn>true</preventDroppingThingsOn>
 		<deselectedSelectionBracketFactor>0.3</deselectedSelectionBracketFactor>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_DresserB</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/DresserB</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<damageData>
@@ -256,7 +256,7 @@
 		<label>bookshelf</label>
 		<description>Books stored here passively enhance academic work done nearby and increase the bookcase's beauty. Stored books never deteriorate.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BookBox</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BookBox</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>3</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -291,7 +291,7 @@
 		</building>
 		<comps>
 			<li Class="Gloomylynx.Components.CompProperties_GloomyBookshelfVisual">
-				<bookSpineTexPath>Things/Building/Furniture/GL_BookBox_book</bookSpineTexPath>
+				<bookSpineTexPath>Things/Building/Furniture/BookBox_book</bookSpineTexPath>
 				<!-- 기본 false: 1권 = drawLoc + bookOriginOffset, 슬롯마다 +bookAlongStep. true면 바닐라 수식(남향 외는 의미 거의 없음). -->
 				<matchVanillaBookcaseMetrics>false</matchVanillaBookcaseMetrics>
 				<!-- 1권(슬롯1) 중심: drawLoc 기준 -->
@@ -315,7 +315,7 @@
 		<label>cupboard</label>
 		<description>A shelf for Tableware. Increases Cook speed when placed near fueled stove table.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_Cupboard</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Cupboard</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>3</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -366,7 +366,7 @@
 		<label>tableware shelf</label>
 		<description>A shelf for Tableware. Increases Cook speed when placed near fueled stove table.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_TablewareShelf</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/TablewareShelf</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>4</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -375,7 +375,7 @@
 		</graphicData>
 		<thingClass>Building</thingClass>
 		<uiIconScale>2.2</uiIconScale>
-		<uiIconPath>Things/Building/Furniture/GL_TablewareShelf_Icon</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/TablewareShelf_Icon</uiIconPath>
 		<uiIconOffset>(0, 0)</uiIconOffset>
 		<size>(2,1)</size>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -429,7 +429,7 @@
 		<description>It's a cask for animals. You can store food and hay.</description>
 		<thingClass>Building_Storage</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_manger</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/manger</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2,2)</drawSize>
 		</graphicData>
@@ -490,7 +490,7 @@
 		<label>shelf</label>
 		<description>A shelf for storing miscellaneous items. Items stored in this will not deteriorate, even if outside.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_Shelf</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Shelf</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,2)</drawSize>
 		</graphicData>
@@ -530,7 +530,7 @@
 		<description>It's a cask for animals. You can store food and hay.</description>
 		<thingClass>Building_Storage</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_DogBowl</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/DogBowl</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(1,1)</drawSize>
 		</graphicData>
@@ -581,7 +581,7 @@
 		<description>A locker for storing miscellaneous items. Items stored in this will not deteriorate, even if outside. Also it prevents the contents from being damaged by fire.</description>
 		<thingClass>Gloomylynx.Buildings.Building_Locker</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_Locker</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Locker</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1,1)</drawSize>
 		</graphicData>

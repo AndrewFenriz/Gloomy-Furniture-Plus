@@ -58,7 +58,7 @@ public class CompGloomyDecoTrashCan : ThingComp
     {
         base.PostDraw();
 
-        fillGraphicMaterial ??= GraphicDatabase.Get<Graphic_Single>("GloomyDeco/TrashCanFull",
+        fillGraphicMaterial ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/GloomyDeco/Storage/TrashCanFull",
             ShaderDatabase.CutoutComplex, Vector2.one, parent.DrawColor).MatAt(parent.Rotation, parent);
 
         if (NeedCleaning)

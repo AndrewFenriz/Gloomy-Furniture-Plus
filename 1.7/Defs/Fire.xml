@@ -12,7 +12,7 @@
 		<minifiedDef>MinifiedThing</minifiedDef>	
 		<drawerType>RealtimeOnly</drawerType>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Fireplace2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Fireplace2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<drawOffsetNorth>(0,-1,0)</drawOffsetNorth>
@@ -24,7 +24,7 @@
 				<cornerBR>Damage/Corner</cornerBR>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_Fireplace2_south</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/Fireplace2_south</uiIconPath>
 		<uiIconOffset>(0, 0.15)</uiIconOffset>
 		<uiIconScale>1.5</uiIconScale>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -85,7 +85,7 @@
 			</li>
 			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
 				<graphicData>
-					<texPath>Things/Building/Furniture/RGK_Fireplace2_dual</texPath>
+					<texPath>Things/Building/Furniture/GloomyFurniture/Fireplace2_dual</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<shaderType>Transparent</shaderType>
 					<drawSize>(3,3)</drawSize>
@@ -109,7 +109,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_lamp2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawRotated>false</drawRotated>
 			<drawSize>(4,4)</drawSize>
@@ -117,7 +117,7 @@
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_lamp_Backup</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
 		<uiIconScale>0.85</uiIconScale>
 		<rotatable>false</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -192,14 +192,14 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_lamp2_Backup</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2_Backup</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawRotated>false</drawRotated>
 			<damageData>
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_lamp_Backup</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
 		<uiIconScale>0.85</uiIconScale>
 		<rotatable>false</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -274,7 +274,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_lamp2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawRotated>false</drawRotated>
 			<drawSize>(4,4)</drawSize>
@@ -282,7 +282,7 @@
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_lamp_Backup</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
 		<uiIconScale>0.85</uiIconScale>
 		<rotatable>false</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -352,7 +352,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_lamp2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawRotated>false</drawRotated>
 			<drawSize>(4,4)</drawSize>
@@ -360,7 +360,7 @@
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_lamp_Backup</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
 		<uiIconScale>0.85</uiIconScale>
 		<rotatable>false</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -435,14 +435,14 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_lamp2_Backup</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2_Backup</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawRotated>false</drawRotated>
 			<damageData>
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_lamp_Backup</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
 		<uiIconScale>0.85</uiIconScale>
 		<rotatable>false</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -517,7 +517,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_lamp2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/lamp2</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawRotated>false</drawRotated>
 			<drawSize>(4,4)</drawSize>
@@ -525,7 +525,7 @@
 				<rect>(0.35,0.35,0.3,0.3)</rect>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Furniture/RGK_lamp_Backup</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/lamp_Backup</uiIconPath>
 		<uiIconScale>0.85</uiIconScale>
 		<rotatable>false</rotatable>
 		<altitudeLayer>BuildingOnTop</altitudeLayer>
