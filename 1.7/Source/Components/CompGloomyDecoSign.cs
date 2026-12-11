@@ -9,11 +9,15 @@ namespace Gloomylynx.Components;
 [StaticConstructorOnStartup]
 public class CompGloomyDecoSign : ThingComp
 {
+    private static readonly Dictionary<ThingDef, Material> CropMaterials = new();
+
     private static readonly Mesh CropMesh = new GraphicMeshSet(0.34f, 0.34f).MeshAt(Rot4.North);
 
     private static readonly Mesh SignMesh = new GraphicMeshSet(1.5f, 1.5f).MeshAt(Rot4.North);
 
     private static readonly Texture2D SelectCropIcon = ContentFinder<Texture2D>.Get("UI/Commands/SetPlantToGrow");
+
+    private static List<ThingDef> allowedThingDefs;
 
     public ThingDef thingDef = ThingDefOf.RawPotatoes;
 
@@ -35,7 +39,7 @@ public class CompGloomyDecoSign : ThingComp
     {
         base.PostDraw();
 
-        cropMaterial ??= new Material(thingDef.graphic.MatSouth) { shader = ShaderDatabase.Cutout };
+        cropMaterial ??= GetCropMaterial(thingDef);
         signMaterial ??= GraphicDatabase.Get<Graphic_Single>("GloomyDeco/SignUP",
             ShaderDatabase.CutoutComplex, Vector2.zero, parent.DrawColor).MatAt(parent.Rotation, parent);
 
@@ -60,11 +64,22 @@ public class CompGloomyDecoSign : ThingComp
 
     private static List<ThingDef> AllowedThingDefs()
     {
-        return DefDatabase<ThingDef>.AllDefsListForReading
+        return allowedThingDefs ??= DefDatabase<ThingDef>.AllDefsListForReading
             .Where(def => def.plant is { Sowable: true, harvestedThingDef: not null })
             .Select(def => def.plant.harvestedThingDef)
             .Distinct()
             .ToList();
+    }
+
+    private static Material GetCropMaterial(ThingDef cropDef)
+    {
+        if (CropMaterials.TryGetValue(cropDef, out var material))
+            return material;
+
+        material = new Material(cropDef.graphic.MatSouth) { shader = ShaderDatabase.Cutout };
+        CropMaterials.Add(cropDef, material);
+
+        return material;
     }
 
     public void SetThingDef(ThingDef newThingDef)

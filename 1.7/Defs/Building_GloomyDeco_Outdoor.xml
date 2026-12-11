@@ -97,7 +97,7 @@
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
-		<fillPercent>0.5</fillPercent>
+		<fillPercent>1.0</fillPercent>
 		<tickerType>Normal</tickerType>
 		<rotatable>false</rotatable>
 		<comps>

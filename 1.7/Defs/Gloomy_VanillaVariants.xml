@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ThingDef ParentName="Gloomy_Vanilla_Bed">
+	<ThingDef ParentName="Bed">
 		<defName>Gloomy_Bed</defName>
 		<label>Gloomy bed</label>
 		<description>A Gloomy visual alternative to the vanilla single bed. Its gameplay properties are unchanged.</description>
@@ -14,7 +14,7 @@
 			</damageData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_DoubleBed">
+	<ThingDef ParentName="DoubleBed">
 		<defName>Gloomy_DoubleBed</defName>
 		<label>Gloomy double bed</label>
 		<description>A Gloomy visual alternative to the vanilla double bed. Its gameplay properties are unchanged.</description>

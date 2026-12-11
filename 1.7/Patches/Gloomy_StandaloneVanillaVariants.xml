@@ -1,16 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 	<Operation Class="PatchOperationAttributeSet">
-		<xpath>Defs/ThingDef[defName="Bed"]</xpath>
-		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_Bed</value>
-	</Operation>
-	<Operation Class="PatchOperationAttributeSet">
-		<xpath>Defs/ThingDef[defName="DoubleBed"]</xpath>
-		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_DoubleBed</value>
-	</Operation>
-	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="RoyalBed"]</xpath>
 		<attribute>Name</attribute>
 		<value>Gloomy_Vanilla_RoyalBed</value>

@@ -1,3 +1,4 @@
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -30,6 +31,17 @@ public class CompGloomyDecoTrashCan : ThingComp
     public void Clean()
     {
         trash = 0f;
+    }
+
+    public override float GetStatOffset(StatDef stat)
+    {
+        var offset = base.GetStatOffset(stat);
+        if (IsDirty && (stat == StatDefOf.Cleanliness || stat == StatDefOf.Beauty))
+        {
+            offset -= 30f;
+        }
+
+        return offset;
     }
 
     public override void PostExposeData()
