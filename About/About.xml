@@ -26,6 +26,7 @@ The jukebox plays several country songs. You can buy it through a exotic merchan
 	<loadAfter>
 		<li>brrainz.harmony</li>
 		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
 		<li>Jaxxa.ED.Embrasures</li>
 	</loadAfter>
 </ModMetaData>

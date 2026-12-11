@@ -40,10 +40,62 @@
 						<things>
 							<li>Dresser</li>
 							<li>RGK_Dresser</li>
+							<li>WardrobeA</li>
+							<li>WardrobeB</li>
 						</things>
 					</li>
 				</value>
 			</li>
 		</operations>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Ludeon.RimWorld.Royalty</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="Drape"]/altitudeLayer</xpath>
+					<value>
+						<altitudeLayer>Building</altitudeLayer>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="Drape"]</xpath>
+					<value>
+						<drawerType>MapMeshAndRealTime</drawerType>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="Drape"]/passability</xpath>
+					<value>
+						<passability>Impassable</passability>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="Drape"]</xpath>
+					<value>
+						<comps>
+							<li Class="Gloomylynx.Components.CompProperties_SecondLayerFollow">
+								<graphicData>
+									<texPath>Things/Building/Furniture/Drape_back</texPath>
+									<graphicClass>Graphic_Multi</graphicClass>
+									<shaderType>CutoutComplex</shaderType>
+									<drawSize>(4.2,4.2)</drawSize>
+								</graphicData>
+								<altitudeLayer>PawnState</altitudeLayer>
+							</li>
+						</comps>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="Drape"]</xpath>
+					<value>
+						<disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+					</value>
+				</li>
+			</operations>
+		</match>
 	</Operation>
 </Patch>
