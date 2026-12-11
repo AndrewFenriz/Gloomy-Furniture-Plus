@@ -5,7 +5,7 @@
 		<defName>RGK_TableA</defName>
 		<label>table (2x2)</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_TableA2x2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/TableA2x2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -40,7 +40,7 @@
 		<defName>RGK_TableC</defName>
 		<label>table C (2x2)</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_TableC2x2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/TableC2x2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -75,7 +75,7 @@
 		<defName>RGK_TableB</defName>
 		<label>celtic table (2x2)</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_TableB2x2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/TableB2x2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -114,7 +114,7 @@
 		<defName>RGK_TableD</defName>
 		<label>celtic table (2x2)</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_TableD2x2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/TableD2x2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -154,7 +154,7 @@
 		<defName>RGK_TableE</defName>
 		<label>celtic table (2x1)</label>
 		<graphicData>
-			<texPath>Things/Building/Table/RGK_Table2x1</texPath>
+			<texPath>Things/Building/Table/GloomyFurniture/Table2x1</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -193,7 +193,7 @@
 		<defName>RGK_TableF</defName>
 		<label>celtic table (3x2)</label>
 		<graphicData>
-			<texPath>Things/Building/Table/RGK_Tableb3x2</texPath>
+			<texPath>Things/Building/Table/GloomyFurniture/Tableb3x2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -232,7 +232,7 @@
 		<defName>RGK_TableG</defName>
 		<label>celtic table (2x2)</label>
 		<graphicData>
-			<texPath>Things/Building/Table/RGK_Table2x2</texPath>
+			<texPath>Things/Building/Table/GloomyFurniture/Table2x2</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -271,7 +271,7 @@
 		<defName>RGK_TableH</defName>
 		<label>celtic table (3x3)</label>
 		<graphicData>
-			<texPath>Things/Building/Table/RGK_Table3x3</texPath>
+			<texPath>Things/Building/Table/GloomyFurniture/Table3x3</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>
@@ -311,7 +311,7 @@
 		<defName>RGK_MiniTableA</defName>
 		<label>mini table</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_MiniTable</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/MiniTable</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2,2)</drawSize>
 			<damageData>
@@ -343,7 +343,7 @@
 		<defName>RGK_MiniTableB</defName>
 		<label>mini table</label>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_MiniTable2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/MiniTable2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2,2)</drawSize>
 			<damageData>

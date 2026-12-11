@@ -11,7 +11,7 @@
 			<li>Wall</li>
 		</replaceTags>
 		<graphicData>
-			<texPath>Things/Building/Linked/RGK_WoodFence</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/WoodFence</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<linkType>Asymmetric</linkType>
 			<linkFlags>
@@ -49,7 +49,7 @@
 				<edgeRight>Damage/Edge</edgeRight>
 			</damageData>
 		</graphicData>
-		<uiIconPath>Things/Building/Linked/RGK_WoodFenceIco</uiIconPath>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/WoodFenceIco</uiIconPath>
 		<statBases>
 			<Beauty>3</Beauty>
 			<MaxHitPoints>75</MaxHitPoints>
@@ -86,11 +86,11 @@
 				<li>RGK_Door</li>
 			</relatedBuildCommands>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/RKG_WoodFence_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Linked/GloomyFurniture/WoodFence_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 			<paintable>true</paintable>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<uiOrder>2020</uiOrder>
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
@@ -140,7 +140,7 @@
 			<soundDoorCloseManual>Door_FenceGateManual</soundDoorCloseManual>
 			<blueprintClass>Blueprint_Door</blueprintClass>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Furniture/RKG_WoodGate_Blueprint_Atlas</texPath>
+				<texPath>Things/Building/Furniture/GloomyFurniture/WoodGate_Blueprint_Atlas</texPath>
 				<graphicClass>Graphic_Multi</graphicClass>
 			</blueprintGraphicData>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -152,6 +152,6 @@
 			</relatedBuildCommands>
 			<preferConnectingToFences>true</preferConnectingToFences>
 		</building>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
 </Defs>

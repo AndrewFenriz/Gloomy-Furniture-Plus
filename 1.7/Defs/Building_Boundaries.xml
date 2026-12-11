@@ -8,7 +8,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryWood</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryWood</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -39,7 +39,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	
@@ -53,7 +53,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryStone</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryStone</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -84,7 +84,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	
@@ -98,7 +98,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryWoodCorner</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryWoodCorner</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -129,7 +129,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	
@@ -142,7 +142,7 @@
 		<category>Building</category>
 		<thingClass>Building</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_BoundaryStoneCorner</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/BoundaryStoneCorner</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -173,7 +173,7 @@
 			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
-		<designationCategory>OldStyleDeco</designationCategory>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<destroyable>true</destroyable>
 		<tradeability>None</tradeability>
 		<clearBuildingArea>false</clearBuildingArea>	

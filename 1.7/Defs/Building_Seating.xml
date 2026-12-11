@@ -6,7 +6,7 @@
 		<label>RGK bucket</label>
 		<description>bucket.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_bucket</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/bucket</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<damageData>
@@ -53,7 +53,7 @@
 		<label>RGK orc barrel</label>
 		<description>Just orc barrel</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_orc</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/orc</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<damageData>
@@ -100,7 +100,7 @@
 		<label>simple chair</label>
 		<description>A simple platform on which to sit. Not very comfortable, but much better than nothing. Can be used at tables, work stations, and elsewhere.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Chair2</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Chair2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<damageData>
 				<rectN>(0.125,0.296875,0.734375,0.421875)</rectN>
@@ -145,7 +145,7 @@
 		<label>chair</label>
 		<description>A comfortable chair. Can be used at tables, work stations, and elsewhere.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Chair</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Chair</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<damageData>
@@ -186,7 +186,7 @@
 		<label>dining chair</label>
 		<description>A comfortable and attractive chair. Can be used at tables, work stations, and elsewhere.</description>
 		<graphicData>
-			<texPath>Things/Building/Furniture/RGK_Chair3</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/Chair3</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<damageData>

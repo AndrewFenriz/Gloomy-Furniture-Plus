@@ -30,7 +30,7 @@
 		<rotatable>true</rotatable>
 		<overrideMinifiedRot>North</overrideMinifiedRot>
 		<minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
-		<uiIconPath>Things/Building/Furniture/GL_WallLit_menuicon</uiIconPath>
+		<uiIconPath>Things/Building/Furniture/GloomyFurniture/WallLit_menuicon</uiIconPath>
 		<uiIconScale>1.5</uiIconScale>
 	</ThingDef>
 
@@ -43,7 +43,7 @@
 			<li>ComplexFurniture</li>
 		</researchPrerequisites>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WallLit</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2.5,2.5)</drawSize>
 			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
@@ -87,7 +87,7 @@
 			<li>Electricity</li>
 		</researchPrerequisites>
 		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WallLit</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(2.5,2.5)</drawSize>
 			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
@@ -113,93 +113,6 @@
 			<li Class="CompProperties_Glower">
 				<glowRadius>10</glowRadius>
 				<glowColor>(252,187,113,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<description>A light fixture designed to be mounted on a wall.</description>
-	</ThingDef>
-
-	<!-- White type-->
-	<!-- 랜턴 (연료) -->
-	<ThingDef ParentName="WallLightBase">
-		<defName>GL_Wall_Lamp_White</defName>
-		<label>wall lamp(white)</label>
-		<tickerType>Normal</tickerType>
-		<researchPrerequisites>
-			<li>ComplexFurniture</li>
-		</researchPrerequisites>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2.5,2.5)</drawSize>
-			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
-			<drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
-			<drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
-			<drawOffsetEast>(0.9,0,0)</drawOffsetEast>
-			<damageData>
-				<enabled>false</enabled>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>2.0</fuelConsumptionRate>
-				<fuelCapacity>10.0</fuelCapacity>
-				<fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
-				<fuelFilter>
-					<thingDefs>
-						<li>WoodLog</li>
-						<li>Chemfuel</li>
-					</thingDefs>
-				</fuelFilter>
-				<initialFuelPercent>1</initialFuelPercent>
-				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
-				<functionsInVacuum>false</functionsInVacuum>
-			</li>
-			<li Class="CompProperties_Styleable" />
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(255,255,255,0)</glowColor>
-				<colorPickerEnabled>true</colorPickerEnabled>
-				<darklightToggle>true</darklightToggle>
-			</li>
-		</comps>
-		<description>A light fixture designed to be mounted on a wall.</description>
-	</ThingDef>
-
-	<ThingDef ParentName="WallLightBase">
-		<defName>GL_Wall_LampE_White</defName>
-		<label>wall lamp E(white)</label>
-		<researchPrerequisites>
-			<li>Electricity</li>
-		</researchPrerequisites>
-		<graphicData>
-			<texPath>Things/Building/Furniture/GL_WallLit</texPath>
-			<graphicClass>Graphic_Multi</graphicClass>
-			<drawSize>(2.5,2.5)</drawSize>
-			<drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
-			<drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
-			<drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
-			<drawOffsetEast>(0.9,0,0)</drawOffsetEast>
-			<damageData>
-				<enabled>false</enabled>
-			</damageData>
-		</graphicData>
-		<comps>
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>10</basePowerConsumption>
-				<powerUpgrades>
-					<li>
-						<researchProject>ColoredLights</researchProject>
-						<factor>0.5</factor>
-					</li>
-				</powerUpgrades>
-			</li>
-			<li Class="CompProperties_Styleable" />
-			<li Class="CompProperties_Glower">
-				<glowRadius>10</glowRadius>
-				<glowColor>(255,255,255,0)</glowColor>
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>

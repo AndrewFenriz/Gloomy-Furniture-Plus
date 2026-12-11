@@ -6,14 +6,14 @@
 		<description>An opening in the wall lets colonists fire and throw grenades while under cover.</description>
 		<costStuffCount>15</costStuffCount>
 		<fillPercent>0.70</fillPercent>
-		<uiIconPath>Things/Building/Linked/GL_Embrasure_MenuIcon</uiIconPath>
-		<designationCategory>OldStyleFurniture</designationCategory>
+		<uiIconPath>Things/Building/Linked/GloomyFurniture/Embrasure_MenuIcon</uiIconPath>
+		<designationCategory>GloomyConstruction</designationCategory>
 		<statBases>
 			<MaxHitPoints>250</MaxHitPoints>
 			<WorkToBuild>600</WorkToBuild>
 		</statBases>
 		<graphicData>
-			<texPath>Things/Building/Linked/GL_Embrasure</texPath>
+			<texPath>Things/Building/Linked/GloomyFurniture/Embrasure</texPath>
 			<graphicClass>Graphic_Appearances</graphicClass>
 		</graphicData>
 	</ThingDef>

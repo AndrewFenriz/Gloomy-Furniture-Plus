@@ -5,7 +5,7 @@
 		<label>clothesline</label>
 		<description>An unremarkable clothesline that will do its job.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Rope</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Rope</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(2,2)</drawSize>
@@ -41,7 +41,7 @@
 		<label>cobblestone</label>
 		<description>A small and shapely cobblestone.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Stone</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Stone</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(0.8,0.8)</drawSize>
 		</graphicData>
@@ -75,7 +75,7 @@
 		<label>stump</label>
 		<description>The usual tree stump. It could be used to chop firewood.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Lumberjack</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Lumberjack</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(1,1)</drawSize>
@@ -116,7 +116,7 @@
 		<label>tool</label>
 		<description>A multitool with many different purposes. Unfortunately, colonists do not seem to know how it is used.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Tool</texPath>
+			<texPath>Things/Building/GloomyDeco/Props/Tool</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1.5,1.5)</drawSize>
 		</graphicData>
@@ -150,7 +150,7 @@
 		<label>crop sign</label>
 		<description>A signpost with endless possibilities.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Sign</texPath>
+			<texPath>Things/Building/GloomyDeco/Props/Sign</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(1.5,1.5)</drawSize>
@@ -197,7 +197,7 @@
 		<label>simple bucket</label>
 		<description>A simple but efficient bucket. It can be used to transport water or store grains.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Bucket</texPath>
+			<texPath>Things/Building/GloomyDeco/Storage/Bucket</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(1,1)</drawSize>
@@ -242,7 +242,7 @@
 		<label>board</label>
 		<description>A message board filled with various news. A nearby settlement has burned down nearby? How sad.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Board</texPath>
+			<texPath>Things/Building/GloomyDeco/Props/Board</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(4,3)</drawSize>

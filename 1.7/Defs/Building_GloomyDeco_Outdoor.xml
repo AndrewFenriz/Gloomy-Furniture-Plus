@@ -5,7 +5,7 @@
 		<label>simple kennel</label>
 		<description>A comfy home for small animals. For some reason, the animals sleep in anywhere except for these houses.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Kennel</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Kennel</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(1.5,1.5)</drawSize>
@@ -63,8 +63,9 @@
 		<defName>GloomyDeco_Windmill</defName>
 		<label>windmill</label>
 		<description>A giant wheel that spins from the force of winds. This potential source of mechanical work is merely built for the colonists' amusement.</description>
+		<thingClass>Gloomylynx.Buildings.Building_GloomyDecoWindmill</thingClass>
 		<graphicData>
-			<texPath>GloomyDeco/Windmill_Tower</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Windmill_Tower</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(5,5)</drawSize>
@@ -100,11 +101,6 @@
 		<fillPercent>1.0</fillPercent>
 		<tickerType>Normal</tickerType>
 		<rotatable>false</rotatable>
-		<comps>
-			<li>
-				<compClass>Gloomylynx.Components.CompGloomyDecoWindmill</compClass>
-			</li>
-		</comps>
 	</ThingDef>
 
 	<ThingDef ParentName="GloomyDecoBuildingBase">
@@ -112,7 +108,7 @@
 		<label>scarecrow</label>
 		<description>A cute scarecrow. It does not seem to retain its purpose of scaring crows.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Scarecrow</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Scarecrow</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1.4,1.4)</drawSize>
 			<damageData>
@@ -151,7 +147,7 @@
 		<label>well</label>
 		<description>A well that can be used to acquire groundwater when dug far down. There seems to be no use for this.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Well</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Well</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(2.4,2.4)</drawSize>
@@ -190,7 +186,7 @@
 		<label>boat</label>
 		<description>A perfectly buoyant boat. Why not spend time meditating on calm waters, away from this world of pain and hopelessness?</description>
 		<graphicData>
-			<texPath>GloomyDeco/Boat</texPath>
+			<texPath>Things/Building/GloomyDeco/Outdoor/Boat</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<damageData>

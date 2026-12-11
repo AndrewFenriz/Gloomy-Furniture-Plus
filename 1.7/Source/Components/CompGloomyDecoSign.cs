@@ -40,7 +40,7 @@ public class CompGloomyDecoSign : ThingComp
         base.PostDraw();
 
         cropMaterial ??= GetCropMaterial(thingDef);
-        signMaterial ??= GraphicDatabase.Get<Graphic_Single>("GloomyDeco/SignUP",
+        signMaterial ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/GloomyDeco/Props/SignUP",
             ShaderDatabase.CutoutComplex, Vector2.zero, parent.DrawColor).MatAt(parent.Rotation, parent);
 
         Graphics.DrawMesh(CropMesh, parent.DrawPos + new Vector3(0f, 0.1f, 0.2f),

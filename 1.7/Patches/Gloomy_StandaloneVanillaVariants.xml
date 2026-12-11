@@ -26,23 +26,8 @@
 		<value>Gloomy_Vanilla_HorseshoesPin</value>
 	</Operation>
 	<Operation Class="PatchOperationAttributeSet">
-		<xpath>Defs/ThingDef[defName="TubeTelevision"]</xpath>
-		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_TubeTelevision</value>
-	</Operation>
-	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="ChessTable"]</xpath>
 		<attribute>Name</attribute>
 		<value>Gloomy_Vanilla_ChessTable</value>
-	</Operation>
-	<Operation Class="PatchOperationAttributeSet">
-		<xpath>Defs/ThingDef[defName="PokerTable"]</xpath>
-		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_PokerTable</value>
-	</Operation>
-	<Operation Class="PatchOperationAttributeSet">
-		<xpath>Defs/ThingDef[defName="BilliardsTable"]</xpath>
-		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_BilliardsTable</value>
 	</Operation>
 </Patch>

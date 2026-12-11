@@ -5,7 +5,7 @@
 		<label>mailbox</label>
 		<description>A small and charming mailbox. What could be in the mailbox in such a bright, cheerful morning?\n\nUh oh, it's a message about incoming raiders.</description>
 		<graphicData>
-			<texPath>GloomyDeco/MailBox</texPath>
+			<texPath>Things/Building/GloomyDeco/Storage/MailBox</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(1.8,1.8)</drawSize>
@@ -51,7 +51,7 @@
 		<label>trash can</label>
 		<description>It's a trash can that you can throw away trash.\n\nIt can hold up to 10 units of trash from its room. Colonists clean it when it is at least 80% full. When full, it reduces room cleanliness and beauty.</description>
 		<graphicData>
-			<texPath>GloomyDeco/TrashCan</texPath>
+			<texPath>Things/Building/GloomyDeco/Storage/TrashCan</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<damageData>
@@ -94,7 +94,7 @@
 		<label>simple box</label>
 		<description>A container that is not only good for storing items, but also stopping bullets in an emergency.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Box</texPath>
+			<texPath>Things/Building/GloomyDeco/Storage/Box</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1.6,1.6)</drawSize>
 			<damageData>
@@ -155,7 +155,7 @@
 		<label>simple cart</label>
 		<description>A wheelbarrow that can store a lot of items. The wheels do not function.</description>
 		<graphicData>
-			<texPath>GloomyDeco/Cart</texPath>
+			<texPath>Things/Building/GloomyDeco/Storage/Cart</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>(2,2)</drawSize>

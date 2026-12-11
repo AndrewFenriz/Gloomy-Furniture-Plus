@@ -12,17 +12,17 @@ public class CompGloomyDecoMailbox : ThingComp
     public override IEnumerable<Gizmo> CompGetGizmosExtra()
     {
         yield return MakeCommand("GD_AllLabel", "GD_AllDesc",
-            "GloomyDeco/MailBoxIcon/All", null);
+            "UI/Commands/GloomyDeco/Mailbox/All", null);
         yield return MakeCommand("GD_RedLabel", "GD_RedDesc",
-            "GloomyDeco/MailBoxIcon/Red", LetterDefOf.ThreatBig);
+            "UI/Commands/GloomyDeco/Mailbox/Red", LetterDefOf.ThreatBig);
         yield return MakeCommand("GD_PinkLabel", "GD_PinkDesc",
-            "GloomyDeco/MailBoxIcon/Pink", LetterDefOf.ThreatSmall);
+            "UI/Commands/GloomyDeco/Mailbox/Pink", LetterDefOf.ThreatSmall);
         yield return MakeCommand("GD_YellowLabel", "GD_YellowDesc",
-            "GloomyDeco/MailBoxIcon/Yellow", LetterDefOf.NegativeEvent);
+            "UI/Commands/GloomyDeco/Mailbox/Yellow", LetterDefOf.NegativeEvent);
         yield return MakeCommand("GD_GrayLabel", "GD_GrayDesc",
-            "GloomyDeco/MailBoxIcon/Gray", LetterDefOf.NeutralEvent);
+            "UI/Commands/GloomyDeco/Mailbox/Gray", LetterDefOf.NeutralEvent);
         yield return MakeCommand("GD_BlueLabel", "GD_BlueDesc",
-            "GloomyDeco/MailBoxIcon/Blue", LetterDefOf.PositiveEvent);
+            "UI/Commands/GloomyDeco/Mailbox/Blue", LetterDefOf.PositiveEvent);
     }
 
     private static Command_Action MakeCommand(string labelKey, string descriptionKey, string iconPath, LetterDef letterDef)
