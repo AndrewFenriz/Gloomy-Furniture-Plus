@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<GD_AllLabel>Очистить список писем</GD_AllLabel>
+	<GD_AllDesc>Удаляет все письма из списка.</GD_AllDesc>
+	<GD_RedLabel>Удалить большие угрозы</GD_RedLabel>
+	<GD_RedDesc>Удаляет письма о крупных угрозах.</GD_RedDesc>
+	<GD_PinkLabel>Удалить малые угрозы</GD_PinkLabel>
+	<GD_PinkDesc>Удаляет письма о небольших угрозах.</GD_PinkDesc>
+	<GD_YellowLabel>Удалить негативные события</GD_YellowLabel>
+	<GD_YellowDesc>Удаляет письма о негативных событиях.</GD_YellowDesc>
+	<GD_GrayLabel>Удалить нейтральные события</GD_GrayLabel>
+	<GD_GrayDesc>Удаляет письма о нейтральных событиях.</GD_GrayDesc>
+	<GD_BlueLabel>Удалить положительные события</GD_BlueLabel>
+	<GD_BlueDesc>Удаляет письма о положительных событиях.</GD_BlueDesc>
+	<GD_SelectCropLabel>Выбрать культуру</GD_SelectCropLabel>
+	<GD_SelectCropDesc>Выберите культуру, которая будет изображена на табличке.</GD_SelectCropDesc>
+	<GD_Apply>Применить</GD_Apply>
+	<GD_Cancel>Отмена</GD_Cancel>
+</LanguageData>

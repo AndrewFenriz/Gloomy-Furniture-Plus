@@ -11,26 +11,26 @@ public class CompGloomyDecoMailbox : ThingComp
 {
     public override IEnumerable<Gizmo> CompGetGizmosExtra()
     {
-        yield return MakeCommand("Clear all letters", "Remove all letters from the letter stack.",
+        yield return MakeCommand("GD_AllLabel", "GD_AllDesc",
             "GloomyDeco/MailBoxIcon/All", null);
-        yield return MakeCommand("Clear threats", "Remove major threat letters.",
+        yield return MakeCommand("GD_RedLabel", "GD_RedDesc",
             "GloomyDeco/MailBoxIcon/Red", LetterDefOf.ThreatBig);
-        yield return MakeCommand("Clear minor threats", "Remove minor threat letters.",
+        yield return MakeCommand("GD_PinkLabel", "GD_PinkDesc",
             "GloomyDeco/MailBoxIcon/Pink", LetterDefOf.ThreatSmall);
-        yield return MakeCommand("Clear negative events", "Remove negative event letters.",
+        yield return MakeCommand("GD_YellowLabel", "GD_YellowDesc",
             "GloomyDeco/MailBoxIcon/Yellow", LetterDefOf.NegativeEvent);
-        yield return MakeCommand("Clear neutral events", "Remove neutral event letters.",
+        yield return MakeCommand("GD_GrayLabel", "GD_GrayDesc",
             "GloomyDeco/MailBoxIcon/Gray", LetterDefOf.NeutralEvent);
-        yield return MakeCommand("Clear positive events", "Remove positive event letters.",
+        yield return MakeCommand("GD_BlueLabel", "GD_BlueDesc",
             "GloomyDeco/MailBoxIcon/Blue", LetterDefOf.PositiveEvent);
     }
 
-    private static Command_Action MakeCommand(string label, string description, string iconPath, LetterDef letterDef)
+    private static Command_Action MakeCommand(string labelKey, string descriptionKey, string iconPath, LetterDef letterDef)
     {
         return new Command_Action
         {
-            defaultLabel = label,
-            defaultDesc = description,
+            defaultLabel = Translator.Translate(labelKey),
+            defaultDesc = Translator.Translate(descriptionKey),
             icon = ContentFinder<Texture2D>.Get(iconPath),
             action = () => ClearLetters(letterDef)
         };

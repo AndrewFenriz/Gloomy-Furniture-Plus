@@ -85,7 +85,7 @@ public class Window_GloomyDecoSign : Window
         var applyRect = new Rect(inRect.x, inRect.yMax - FooterHeight, buttonWidth, FooterHeight - 4f);
         var cancelRect = new Rect(applyRect.xMax + 8f, applyRect.y, buttonWidth, applyRect.height);
 
-        if (Widgets.ButtonText(applyRect, "Apply"))
+        if (Widgets.ButtonText(applyRect, "GD_Apply".Translate()))
         {
             foreach (var signComp in comps)
             {
@@ -95,7 +95,7 @@ public class Window_GloomyDecoSign : Window
             Close();
         }
 
-        if (Widgets.ButtonText(cancelRect, "Cancel"))
+        if (Widgets.ButtonText(cancelRect, "GD_Cancel".Translate()))
         {
             Close();
         }
