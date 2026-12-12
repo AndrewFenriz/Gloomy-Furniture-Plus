@@ -155,27 +155,27 @@
 
   <RGK_Flower.label>replica flower</RGK_Flower.label>
   <RGK_Flower.description>It's a flowerpot replica. It'll be in bloom forever.</RGK_Flower.description>
-  <RGK_Flower_Blueprint.label>replica flower (blueprint)</RGK_Flower_Blueprint.label>
-  <RGK_Flower_Blueprint_Install.label>replica flower (blueprint)</RGK_Flower_Blueprint_Install.label>
-  <RGK_Flower_Frame.label>replica flower (building)</RGK_Flower_Frame.label>
-  <RGK_Flower_Frame.description>It's a flowerpot replica. It'll be in bloom forever.</RGK_Flower_Frame.description>
+  <Blueprint_RGK_Flower.label>replica flower (blueprint)</Blueprint_RGK_Flower.label>
+  <Blueprint_Install_RGK_Flower.label>replica flower (blueprint)</Blueprint_Install_RGK_Flower.label>
+  <Frame_RGK_Flower.label>replica flower (building)</Frame_RGK_Flower.label>
+  <Frame_RGK_Flower.description>It's a flowerpot replica. It'll be in bloom forever.</Frame_RGK_Flower.description>
 
   <RGK_Teaset.label>tea set</RGK_Teaset.label>
   <RGK_Teaset.description>This is a set of decorative teas. It looks like a luxury, and it's a shame to use it.</RGK_Teaset.description>
-  <RGK_Teaset_Blueprint.label>tea set (blueprint)</RGK_Teaset_Blueprint.label>
-  <RGK_Teaset_Blueprint_Install.label>tea set (blueprint)</RGK_Teaset_Blueprint_Install.label>
-  <RGK_Teaset_Frame.label>tea set (building)</RGK_Teaset_Frame.label>
-  <RGK_Teaset_Frame.description>This is a set of decorative teas. It looks like a luxury, and it's a shame to use it.</RGK_Teaset_Frame.description>
+  <Blueprint_RGK_Teaset.label>tea set (blueprint)</Blueprint_RGK_Teaset.label>
+  <Blueprint_Install_RGK_Teaset.label>tea set (blueprint)</Blueprint_Install_RGK_Teaset.label>
+  <Frame_RGK_Teaset.label>tea set (building)</Frame_RGK_Teaset.label>
+  <Frame_RGK_Teaset.description>This is a set of decorative teas. It looks like a luxury, and it's a shame to use it.</Frame_RGK_Teaset.description>
 
 
   <!-- Teddy bear -->
 
   <GL_Teddy.label>teddy bear</GL_Teddy.label>
   <GL_Teddy.description>It is a fluffy teddy bear.</GL_Teddy.description>
-  <GL_Teddy_Blueprint.label>teddy bear (blueprint)</GL_Teddy_Blueprint.label>
-  <GL_Teddy_Blueprint_Install.label>teddy bear (blueprint)</GL_Teddy_Blueprint_Install.label>
-  <GL_Teddy_Frame.label>teddy bear (building)</GL_Teddy_Frame.label>
-  <GL_Teddy_Frame.description>It is a fluffy teddy bear.</GL_Teddy_Frame.description>
+  <Blueprint_GL_Teddy.label>teddy bear (blueprint)</Blueprint_GL_Teddy.label>
+  <Blueprint_Install_GL_Teddy.label>teddy bear (blueprint)</Blueprint_Install_GL_Teddy.label>
+  <Frame_GL_Teddy.label>teddy bear (building)</Frame_GL_Teddy.label>
+  <Frame_GL_Teddy.description>It is a fluffy teddy bear.</Frame_GL_Teddy.description>
 
 
 </LanguageData>

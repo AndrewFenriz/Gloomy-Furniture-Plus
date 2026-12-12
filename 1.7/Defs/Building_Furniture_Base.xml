@@ -14,6 +14,10 @@
 
 	<ThingDef Name="RGKFurnitureWithQualityBase" ParentName="RGKFurnitureBase" Abstract="True">
 		<thingClass>Building</thingClass>
+		<stuffCategories>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
 		<comps>
 			<li>
 				<compClass>CompQuality</compClass>

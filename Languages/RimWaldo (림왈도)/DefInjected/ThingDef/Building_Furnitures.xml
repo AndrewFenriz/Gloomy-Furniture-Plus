@@ -155,26 +155,26 @@
 
   <RGK_Flower.label>모조 화분</RGK_Flower.label>
   <RGK_Flower.description>모조꽃으로 만든 화분입니다. 이 꽃은 영원할겁니다.</RGK_Flower.description>
-  <RGK_Flower_Blueprint.label>모조 화분 (청사진)</RGK_Flower_Blueprint.label>
-  <RGK_Flower_Blueprint_Install.label>모조 화분 (청사진)</RGK_Flower_Blueprint_Install.label>
-  <RGK_Flower_Frame.label>모조 화분 (건설중)</RGK_Flower_Frame.label>
-  <RGK_Flower_Frame.description>모조꽃으로 만든 화분입니다. 이 꽃은 영원할겁니다.</RGK_Flower_Frame.description>
+  <Blueprint_RGK_Flower.label>모조 화분 (청사진)</Blueprint_RGK_Flower.label>
+  <Blueprint_Install_RGK_Flower.label>모조 화분 (청사진)</Blueprint_Install_RGK_Flower.label>
+  <Frame_RGK_Flower.label>모조 화분 (건설중)</Frame_RGK_Flower.label>
+  <Frame_RGK_Flower.description>모조꽃으로 만든 화분입니다. 이 꽃은 영원할겁니다.</Frame_RGK_Flower.description>
 
   <RGK_Teaset.label>다기 세트</RGK_Teaset.label>
   <RGK_Teaset.description>장식용 다기 세트입니다. 우아하고 격식있어 보입니다.</RGK_Teaset.description>
-  <RGK_Teaset_Blueprint.label>다기 세트 (청사진)</RGK_Teaset_Blueprint.label>
-  <RGK_Teaset_Blueprint_Install.label>tea set (청사진)</RGK_Teaset_Blueprint_Install.label>
-  <RGK_Teaset_Frame.label>다기 세트 (건설중)</RGK_Teaset_Frame.label>
-  <RGK_Teaset_Frame.description>장식용 다기 세트입니다. 우아하고 격식있어 보입니다.</RGK_Teaset_Frame.description>
+  <Blueprint_RGK_Teaset.label>다기 세트 (청사진)</Blueprint_RGK_Teaset.label>
+  <Blueprint_Install_RGK_Teaset.label>tea set (청사진)</Blueprint_Install_RGK_Teaset.label>
+  <Frame_RGK_Teaset.label>다기 세트 (건설중)</Frame_RGK_Teaset.label>
+  <Frame_RGK_Teaset.description>장식용 다기 세트입니다. 우아하고 격식있어 보입니다.</Frame_RGK_Teaset.description>
 
 
   <!-- Teddy bear -->
 
   <GL_Teddy.label>곰 인형</GL_Teddy.label>
   <GL_Teddy.description>폭신폭신한 곰인형입니다.</GL_Teddy.description>
-  <GL_Teddy_Blueprint.label>곰 인형 (청사진)</GL_Teddy_Blueprint.label>
-  <GL_Teddy_Blueprint_Install.label>곰 인형 (청사진)</GL_Teddy_Blueprint_Install.label>
-  <GL_Teddy_Frame.label>곰 인형 (건설중)</GL_Teddy_Frame.label>
-  <GL_Teddy_Frame.description>폭신폭신한 곰인형입니다.</GL_Teddy_Frame.description>
+  <Blueprint_GL_Teddy.label>곰 인형 (청사진)</Blueprint_GL_Teddy.label>
+  <Blueprint_Install_GL_Teddy.label>곰 인형 (청사진)</Blueprint_Install_GL_Teddy.label>
+  <Frame_GL_Teddy.label>곰 인형 (건설중)</Frame_GL_Teddy.label>
+  <Frame_GL_Teddy.description>폭신폭신한 곰인형입니다.</Frame_GL_Teddy.description>
 
 </LanguageData>

@@ -29,6 +29,7 @@
 		<minTechLevelToBuild>Medieval</minTechLevelToBuild>
 		<building>
 			<joyKind>Gaming_Cerebral</joyKind>
+			<paintable>true</paintable>
 		</building>
 		<researchPrerequisites>
 			<li>ComplexFurniture</li>
@@ -43,6 +44,8 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>70</costStuffCount>
 		<pathCost>30</pathCost>
@@ -73,6 +76,7 @@
 		<building>
 			<joyKind>Gaming_Cerebral</joyKind>
 			<buildingSizeCategory>Medium</buildingSizeCategory>
+			<paintable>true</paintable>
 		</building>
 		<statBases>
 			<MaxHitPoints>250</MaxHitPoints>
@@ -85,6 +89,8 @@
 		<size>(2,2)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>50</costStuffCount>
 		<costList>
@@ -129,6 +135,7 @@
 		<building>
 			<joyKind>Gaming_Dexterity</joyKind>
 			<buildingSizeCategory>Medium</buildingSizeCategory>
+			<paintable>true</paintable>
 		</building>
 		<statBases>
 			<MaxHitPoints>250</MaxHitPoints>
@@ -141,6 +148,8 @@
 		<size>(2,3)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<costList>
@@ -245,6 +254,8 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>30</costStuffCount>
 		<costList>
@@ -256,6 +267,7 @@
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
 			<joyKind>Television</joyKind>
+			<paintable>true</paintable>
 			<spawnedConceptLearnOpportunity>TVForSickPeople</spawnedConceptLearnOpportunity>
 			<boughtConceptLearnOpportunity>TVForSickPeople</boughtConceptLearnOpportunity>
 			<watchBuildingStandDistanceRange>2~4</watchBuildingStandDistanceRange>

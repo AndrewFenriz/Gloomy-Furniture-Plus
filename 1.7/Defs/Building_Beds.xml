@@ -24,6 +24,7 @@
 					<li>WardrobeA</li>
 					<li>WardrobeB</li>
 					<li>GL_Teddy</li>
+					<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -41,11 +42,14 @@
 		<size>(1,2)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<building>
 			<bed_showSleeperBody>False</bed_showSleeperBody>
 			<bed_healPerDay>5</bed_healPerDay>
+			<paintable>true</paintable>
 		</building>
 		<fillPercent>0.4</fillPercent>
 		<pathCost>60</pathCost>
@@ -82,6 +86,7 @@
 					<li>WardrobeA</li>
 					<li>WardrobeB</li>
 					<li>GL_Teddy</li>
+					<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -99,11 +104,14 @@
 		<size>(1,2)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<building>
 			<bed_showSleeperBody>False</bed_showSleeperBody>
 			<bed_healPerDay>5</bed_healPerDay>
+			<paintable>true</paintable>
 		</building>
 		<fillPercent>0.4</fillPercent>
 		<pathCost>60</pathCost>
@@ -140,6 +148,7 @@
 					<li>WardrobeA</li>
 					<li>WardrobeB</li>
 					<li>GL_Teddy</li>
+					<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -157,11 +166,14 @@
 		<size>(2,2)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>85</costStuffCount>
 		<building>
 			<bed_showSleeperBody>False</bed_showSleeperBody>
 			<bed_healPerDay>5</bed_healPerDay>
+			<paintable>true</paintable>
 		</building>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<fillPercent>0.4</fillPercent>
@@ -200,6 +212,7 @@
 					<li>WardrobeA</li>
 					<li>WardrobeB</li>
 					<li>GL_Teddy</li>
+					<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -217,11 +230,14 @@
 		<size>(2,2)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>85</costStuffCount>
 		<building>
 			<bed_showSleeperBody>False</bed_showSleeperBody>
 			<bed_healPerDay>5</bed_healPerDay>
+			<paintable>true</paintable>
 		</building>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<fillPercent>0.4</fillPercent>
@@ -263,6 +279,7 @@
 					<li>WardrobeA</li>
 					<li>WardrobeB</li>
 					<li>GL_Teddy</li>
+					<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
 				</linkableFacilities>
 			</li>
 			<li Class="Gloomylynx.Components.CompProperties_SecondLayerFollow">
@@ -299,6 +316,8 @@
 		<size>(2,2)</size>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>100</costStuffCount>
 		<costList>
@@ -307,6 +326,7 @@
 		<building>
 			<bed_showSleeperBody>False</bed_showSleeperBody>
 			<bed_healPerDay>5</bed_healPerDay>
+			<paintable>true</paintable>
 		</building>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<fillPercent>0.5</fillPercent>

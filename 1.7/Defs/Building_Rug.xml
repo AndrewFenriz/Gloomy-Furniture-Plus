@@ -14,6 +14,9 @@
 		<thingCategories>
 			<li>BuildingsFurniture</li>
 		</thingCategories>
+		<building>
+			<paintable>true</paintable>
+		</building>
 		<comps>
 			<li>
 				<compClass>CompQuality</compClass>

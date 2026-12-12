@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GL_Small_Shelf.label>маленькая полка</GL_Small_Shelf.label>
+	<GL_Small_Shelf.description>Полка для хранения разных предметов. Предметы на ней не портятся, даже если она стоит на улице.</GL_Small_Shelf.description>
+	<Blueprint_GL_Small_Shelf.label>маленькая полка (проект)</Blueprint_GL_Small_Shelf.label>
+	<Frame_GL_Small_Shelf.label>маленькая полка (сборка)</Frame_GL_Small_Shelf.label>
+	<Frame_GL_Small_Shelf.description>Полка для хранения разных предметов. Предметы на ней не портятся, даже если она стоит на улице.</Frame_GL_Small_Shelf.description>
+	<GL_WineRackMedium.label>винная стойка среднего размера</GL_WineRackMedium.label>
+	<GL_WineRackMedium.description>Стойка для хранения вина и другого алкоголя, отличающаяся по дизайну от обычной винной стойки.</GL_WineRackMedium.description>
+	<Blueprint_GL_WineRackMedium.label>винная стойка среднего размера (проект)</Blueprint_GL_WineRackMedium.label>
+	<Frame_GL_WineRackMedium.label>винная стойка среднего размера (сборка)</Frame_GL_WineRackMedium.label>
+	<Frame_GL_WineRackMedium.description>Стойка для хранения вина и другого алкоголя, отличающаяся по дизайну от обычной винной стойки.</Frame_GL_WineRackMedium.description>
+</LanguageData>

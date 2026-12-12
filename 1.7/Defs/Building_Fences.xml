@@ -58,6 +58,8 @@
 		</statBases>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>5</costStuffCount>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -121,6 +123,8 @@
 		<uiIconPath>Things/Building/Furniture/WoodFenceGate_icon</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>25</costStuffCount>
 		<costList>

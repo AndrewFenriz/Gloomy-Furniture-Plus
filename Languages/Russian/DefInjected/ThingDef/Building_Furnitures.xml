@@ -155,27 +155,27 @@
 
   <RGK_Flower.label>искуственный цветок</RGK_Flower.label>
   <RGK_Flower.description>Искуственный цветок будет цвести вечно. Не требует ухода.</RGK_Flower.description>
-  <RGK_Flower_Blueprint.label>искуственный цветок (проект)</RGK_Flower_Blueprint.label>
-  <RGK_Flower_Blueprint_Install.label>искуственный цветок (проект)</RGK_Flower_Blueprint_Install.label>
-  <RGK_Flower_Frame.label>искуственный цветок (сборка)</RGK_Flower_Frame.label>
-  <RGK_Flower_Frame.description>Искуственный цветок будет цвести вечно. Не требует ухода.</RGK_Flower_Frame.description>
+  <Blueprint_RGK_Flower.label>искуственный цветок (проект)</Blueprint_RGK_Flower.label>
+  <Blueprint_Install_RGK_Flower.label>искуственный цветок (проект)</Blueprint_Install_RGK_Flower.label>
+  <Frame_RGK_Flower.label>искуственный цветок (сборка)</Frame_RGK_Flower.label>
+  <Frame_RGK_Flower.description>Искуственный цветок будет цвести вечно. Не требует ухода.</Frame_RGK_Flower.description>
 
   <RGK_Teaset.label>чайный сервиз</RGK_Teaset.label>
   <RGK_Teaset.description>Декоративный чайный сервиз. Красиво выглядит, но никогда не используется - владельцы его очень берегут.</RGK_Teaset.description>
-  <RGK_Teaset_Blueprint.label>чайный сервиз (проект)</RGK_Teaset_Blueprint.label>
-  <RGK_Teaset_Blueprint_Install.label>чайный сервиз (проект)</RGK_Teaset_Blueprint_Install.label>
-  <RGK_Teaset_Frame.label>чайный сервиз (сборка)</RGK_Teaset_Frame.label>
-  <RGK_Teaset_Frame.description>Декоративный чайный сервиз. Красиво выглядит, но никогда не используется - владельцы его очень берегут.</RGK_Teaset_Frame.description>
+  <Blueprint_RGK_Teaset.label>чайный сервиз (проект)</Blueprint_RGK_Teaset.label>
+  <Blueprint_Install_RGK_Teaset.label>чайный сервиз (проект)</Blueprint_Install_RGK_Teaset.label>
+  <Frame_RGK_Teaset.label>чайный сервиз (сборка)</Frame_RGK_Teaset.label>
+  <Frame_RGK_Teaset.description>Декоративный чайный сервиз. Красиво выглядит, но никогда не используется - владельцы его очень берегут.</Frame_RGK_Teaset.description>
 
 
   <!-- Teddy bear -->
 
   <GL_Teddy.label>мишка тедди</GL_Teddy.label>
   <GL_Teddy.description>Пушистый плюшевый медвежонок.</GL_Teddy.description>
-  <GL_Teddy_Blueprint.label>мишка тедди (проект)</GL_Teddy_Blueprint.label>
-  <GL_Teddy_Blueprint_Install.label>мишка тедди (проект)</GL_Teddy_Blueprint_Install.label>
-  <GL_Teddy_Frame.label>мишка тедди (сборка)</GL_Teddy_Frame.label>
-  <GL_Teddy_Frame.description>Пушистый плюшевый медвежонок.</GL_Teddy_Frame.description>
+  <Blueprint_GL_Teddy.label>мишка тедди (проект)</Blueprint_GL_Teddy.label>
+  <Blueprint_Install_GL_Teddy.label>мишка тедди (проект)</Blueprint_Install_GL_Teddy.label>
+  <Frame_GL_Teddy.label>мишка тедди (сборка)</Frame_GL_Teddy.label>
+  <Frame_GL_Teddy.description>Пушистый плюшевый медвежонок.</Frame_GL_Teddy.description>
 
 
 </LanguageData>

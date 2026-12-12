@@ -270,6 +270,8 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>5</costStuffCount>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -293,6 +295,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -372,6 +375,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -410,6 +414,7 @@
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<building>
 			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
 		</building>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<rotatable>true</rotatable>
@@ -475,6 +480,8 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>10</costStuffCount>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -496,6 +503,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -566,6 +574,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -632,6 +641,7 @@
 		<blockLight>false</blockLight>
 		<canOverlapZones>false</canOverlapZones>
 		<building>
+			<paintable>true</paintable>
 			<isInert>true</isInert>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
@@ -661,6 +671,8 @@
 		<uiIconPath>Things/Building/Furniture/DoorOld_MenuIcon</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<designationHotKey>Misc12</designationHotKey>
@@ -668,6 +680,7 @@
 			<blueprintGraphicData>
 				<texPath>Things/Building/Furniture/DoorOld_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
+			<paintable>true</paintable>
 		</building>
 		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
@@ -747,6 +760,8 @@
 		<uiIconPath>Things/Building/Furniture/GloomyFurniture/DoorFrame_south</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>		
 		<placeWorkers>
@@ -762,6 +777,7 @@
 		<tradeability>None</tradeability>
 		<building>
 			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
 		</building>
 	</ThingDef>
 </Defs>

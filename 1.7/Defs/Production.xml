@@ -22,6 +22,8 @@
 		<costStuffCount>80</costStuffCount>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<altitudeLayer>Building</altitudeLayer>
 		<fillPercent>0.5</fillPercent>
@@ -48,6 +50,7 @@
 		</inspectorTabs>
 		<building>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+			<paintable>true</paintable>
 		</building>
 		<comps>
 			<li Class="CompProperties_AffectedByFacilities">
@@ -87,6 +90,8 @@
 		<staticSunShadowHeight>0.20</staticSunShadowHeight>		
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<altitudeLayer>Building</altitudeLayer>
@@ -157,6 +162,7 @@
 			</li>
 		</comps>
 		<building>
+			<paintable>true</paintable>
 			<isMealSource>true</isMealSource>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
@@ -191,6 +197,8 @@
 		</costList>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<altitudeLayer>Building</altitudeLayer>
@@ -258,6 +266,7 @@
 			</li>
 		</comps>
 		<building>
+			<paintable>true</paintable>
 			<isMealSource>true</isMealSource>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>

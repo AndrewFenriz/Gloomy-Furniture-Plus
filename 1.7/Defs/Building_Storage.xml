@@ -26,6 +26,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>50</costStuffCount>
 		<uiIconScale>0.65</uiIconScale>
@@ -40,6 +42,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>3</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -98,6 +101,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>50</costStuffCount>
 		<uiIconScale>0.65</uiIconScale>
@@ -112,6 +117,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>3</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -174,6 +180,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>120</costStuffCount>
 		<statBases>
@@ -186,6 +194,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<storageGroupTag>GL_Wardrobe</storageGroupTag>
 			<maxItemsInCell>10</maxItemsInCell>
 			<blueprintClass>Blueprint_StorageWithRoomHighlight</blueprintClass>
@@ -262,6 +271,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>120</costStuffCount>
 		<statBases>
@@ -274,6 +285,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<storageGroupTag>GL_Wardrobe</storageGroupTag>
 			<maxItemsInCell>10</maxItemsInCell>
 			<blueprintClass>Blueprint_StorageWithRoomHighlight</blueprintClass>
@@ -356,9 +368,12 @@
 		</costList>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>150</costStuffCount>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>10</maxItemsInCell>
 		</building>
 		<comps>
@@ -416,8 +431,13 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>120</costStuffCount>
+		<building>
+			<paintable>true</paintable>
+		</building>
 		<comps>
 			<li Class="CompProperties_Facility">
 				<statOffsets>
@@ -473,6 +493,8 @@
 		</costList>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<comps>
@@ -491,6 +513,7 @@
 		<building>
 			<canPlaceOverWall>true</canPlaceOverWall>
 			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
 		</building>
 		<clearBuildingArea>false</clearBuildingArea>
 		<constructionSkillPrerequisite>7</constructionSkillPrerequisite>
@@ -511,6 +534,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>75</costStuffCount>
 		<statBases>
@@ -522,6 +547,7 @@
 		<size>(2,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>2</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -568,6 +594,8 @@
 		</graphicData>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<statBases>
@@ -580,6 +608,7 @@
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<defaultStorageSettings>
 				<priority>Important</priority>
 				<filter>
@@ -610,6 +639,8 @@
 		<passability>Standable</passability>
 		<fillPercent>0.0</fillPercent>
 		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
 			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>30</costStuffCount>
@@ -622,6 +653,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>3</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -664,6 +696,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>60</costStuffCount>
 		<costList>
@@ -678,6 +712,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
 			<defaultStorageSettings>
