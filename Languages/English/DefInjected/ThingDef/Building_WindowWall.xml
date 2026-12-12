@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 벽 -->
+  <!-- Wall -->
 
   <RGK_Wall.label>wall</RGK_Wall.label>
   <RGK_Wall.description>An impassable wall. Capable of holding up a roof.</RGK_Wall.description>
@@ -10,7 +10,7 @@
   <RGK_Wall_Frame.description>An impassable wall. Capable of holding up a roof.</RGK_Wall_Frame.description>
 
 
-  <!-- 신규 벽 -->
+  <!-- New wall -->
 
   <GL_Wall.label>wall</GL_Wall.label>
   <GL_Wall.description>An impassable wall. Capable of holding up a roof.</GL_Wall.description>
@@ -19,7 +19,7 @@
   <GL_Wall_Frame.description>An impassable wall. Capable of holding up a roof.</GL_Wall_Frame.description>
 
 
-  <!-- 환풍벽 -->
+  <!-- Vent wall -->
 
   <RGK_VentWall.label>vent wall</RGK_VentWall.label>
   <RGK_VentWall.description>It's a wall where air can come in and out.</RGK_VentWall.description>
@@ -28,7 +28,7 @@
   <RGK_VentWall_Frame.description>It's a wall where air can come in and out.</RGK_VentWall_Frame.description>
 
 
-  <!-- 신규 환풍벽 -->
+  <!-- New vent wall -->
 
   <GL_VentWall.label>vent wall</GL_VentWall.label>
   <GL_VentWall.description>It's a wall where air can come in and out.</GL_VentWall.description>
@@ -37,7 +37,7 @@
   <GL_VentWall_Frame.description>It's a wall where air can come in and out.</GL_VentWall_Frame.description>
 
 
-  <!-- 창문 -->
+  <!-- Window -->
 
   <RGK_window.label>window</RGK_window.label>
   <RGK_window.description>It's a window where you can look outside.</RGK_window.description>
@@ -50,7 +50,7 @@
   <RGK_WindowWall_Frame.description>A window through which light can pass through.</RGK_WindowWall_Frame.description>
 
 
-  <!-- 신규 창문 -->
+  <!-- New window -->
 
   <GL_WindowWall.label>window wall</GL_WindowWall.label>
   <GL_WindowWall.description>A window through which light can pass through.</GL_WindowWall.description>
@@ -59,7 +59,7 @@
   <GL_WindowWall_Frame.description>A window through which light can pass through.</GL_WindowWall_Frame.description>
 
 
-  <!-- 울타리 -->
+  <!-- Fence -->
 
   <RGK_WoodFence.label>fence</RGK_WoodFence.label>
   <RGK_WoodFence.description>A fence to trap livestock or protect it from outside beasts.</RGK_WoodFence.description>
@@ -68,7 +68,7 @@
   <RGK_WoodFence_Frame.description>A fence to trap livestock or protect it from outside beasts.</RGK_WoodFence_Frame.description>
 
 
-  <!-- 꽃벽 -->
+  <!-- Flower wall -->
 
   <GL_FlowerWall.label>flower wall</GL_FlowerWall.label>
   <GL_FlowerWall.description>Wall decorated with flowers.</GL_FlowerWall.description>
@@ -77,25 +77,25 @@
   <GL_FlowerWall_Frame.description>Wall decorated with flowers.</GL_FlowerWall_Frame.description>
 
 
-  <!-- 올드스타일 문 -->
+  <!-- Old-style door -->
 
   <RGK_DoorOld.label>classic door</RGK_DoorOld.label>
   <RGK_DoorOld.description>Divides rooms. Simple doors must be manually opened, which slows people down. The amount of slowdown depends on what the door is made of.</RGK_DoorOld.description>
 
 
-  <!-- 울타리문 -->
+  <!-- Fence gate -->
 
   <RGK_Door.label>door</RGK_Door.label>
   <RGK_Door.description>Divides rooms. Simple doors must be manually opened, which slows people down. The amount of slowdown depends on what the door is made of.</RGK_Door.description>
 
 
-  <!-- 문틀 -->
+  <!-- Door frame -->
 
   <GL_DoorFrame.label>door frame</GL_DoorFrame.label>
   <GL_DoorFrame.description>It is a frame to decorate the door.</GL_DoorFrame.description>
 
 
-  <!-- 19.03.17 바닥 경계석 -->
+  <!-- 19.03.17 floor boundary stones -->
 
   <GL_BoundaryWood.label>boundary stone</GL_BoundaryWood.label>
   <GL_BoundaryWood.description>It is the boundary tree for boundary division.</GL_BoundaryWood.description>

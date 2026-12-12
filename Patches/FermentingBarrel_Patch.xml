@@ -27,7 +27,7 @@
 		</operations>
 	</Operation>
 
-	<!-- 건축 메뉴 아이콘: 동쪽 면 텍스처 + 스케일 -->
+	<!-- Building menu icon: east-facing texture and scale -->
 	<Operation Class="PatchOperationSequence">
 		<success>Always</success>
 		<operations>
@@ -67,7 +67,7 @@
 		</operations>
 	</Operation>
 
-	<!-- 베지터블 가든 패치 -->
+	<!-- Vegetable Garden patch -->
 	<Operation Class="PatchOperationFindMod">
 		<mods>
 			<li>VGP Garden Drinks</li>
@@ -75,7 +75,7 @@
 		<match Class="PatchOperationSequence">
 			<success>Always</success>
 			<operations>
-				<!-- 그래픽패치 -->
+				<!-- Graphics patch -->
 				<li Class="PatchOperationTest">
 					<xpath>Defs/ThingDef[defName = "FermentingBarrel"]</xpath>
 				</li>
@@ -96,7 +96,7 @@
 						</graphicData>
 					</value>
 				</li>
-				<!-- 큰술통 패치 -->
+				<!-- Large fermenting barrel patch -->
 				<li Class="PatchOperationTest">
 					<xpath>Defs/ThingDef[defName = "VG_LargeFermentingBarrel"]</xpath>
 				</li>
@@ -150,7 +150,7 @@
 						</value>
 					</nomatch>
 				</li>
-				<!-- 와인랙 패치 -->
+				<!-- Wine rack patch -->
 				<li Class="PatchOperationTest">
 					<xpath>*/ThingCategoryDef[defName = "PrecursorBase"]</xpath>
 				</li>
@@ -166,7 +166,7 @@
 		</match>
 	</Operation>
 
-	<!-- 소재 패치 -->
+	<!-- Material patch -->
 	<Operation Class="PatchOperationSequence">
 		<success>Always</success>
 		<operations>

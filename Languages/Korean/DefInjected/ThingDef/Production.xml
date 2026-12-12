@@ -1,24 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- 도축대 -->
+  <!-- Butcher table -->
 
   <GL_TableButcher.label>도축대</GL_TableButcher.label>
   <GL_TableButcher.description>죽은 생명체를 썰어 고기로 만들 수 있는 도축대입니다.</GL_TableButcher.description>
 
 
-  <!-- 연료 조리대 -->
+  <!-- Fuel-powered stove -->
 
   <RGK_FueledStove.label>조리대</RGK_FueledStove.label>
   <RGK_FueledStove.description>음식을 만들 수 있는 조리대입니다. 땔감같은 것을 넣어 불로 요리할 수 있습니다.</RGK_FueledStove.description>
 
 
-  <!-- 전기 조리대 -->
+  <!-- Electric stove -->
 
   <GL_ElectricStove.label>전기 조리대</GL_ElectricStove.label>
   <GL_ElectricStove.description>음식을 만들 수 있는 조리대입니다. 전기로 작동합니다.</GL_ElectricStove.description>
 
 
-  <!-- 화톳불 -->
+  <!-- Bonfire -->
 
   <GL_Bonfire.label>화톳불</GL_Bonfire.label>
   <GL_Bonfire.description>요리가 가능한 화톳불입니다. 한번에 많은 양의 요리가 가능합니다.</GL_Bonfire.description>

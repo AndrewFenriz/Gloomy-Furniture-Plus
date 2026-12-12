@@ -73,7 +73,7 @@
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 		<designationCategory>OldStyleFurniture</designationCategory>
 	</ThingDef>
-	<!-- 옷장: 내부 ThingOwner 보관(책장 패턴). A/B는 텍스처만 다름 -->
+	<!-- Wardrobe: stores items in an internal ThingOwner (bookcase pattern); A/B differ only in texture. -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>WardrobeA</defName>
 		<label>wardrobe</label>
@@ -250,7 +250,7 @@
 			</li>
 		</comps>
 	</ThingDef>
-	<!-- 책장: BookcaseBase의 바닐라 책 보관·독서 보너스 사용 -->
+	<!-- Bookshelf: uses vanilla book storage and reading bonuses from BookcaseBase. -->
 	<ThingDef ParentName="BookcaseBase">
 		<defName>GL_Bookshelf</defName>
 		<label>bookshelf</label>
@@ -309,7 +309,7 @@
 		</comps>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 	</ThingDef>
-	<!-- 식기장 -->
+	<!-- Tableware cupboard -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_Cupboard</defName>
 		<label>cupboard</label>
@@ -360,7 +360,7 @@
 		</placeWorkers>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 	</ThingDef>
-	<!-- 식기선반 -->
+	<!-- Tableware shelf -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_TablewareShelf</defName>
 		<label>tableware shelf</label>
@@ -484,7 +484,7 @@
 		</researchPrerequisites>
 		<designationCategory>OldStyleFurniture</designationCategory>
 	</ThingDef>
-	<!-- 선반 -->
+	<!-- Shelf -->
 	<ThingDef ParentName="StorageShelfBase">
 		<defName>GL_Shelf</defName>
 		<label>shelf</label>
@@ -523,7 +523,7 @@
 			</li>
 		</comps>
 	</ThingDef>
-	<!-- 개밥그릇 -->
+	<!-- Dog bowl -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>RGK_DogBowl</defName>
 		<label>bowl</label>
@@ -574,7 +574,7 @@
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<rotatable>false</rotatable>
 	</ThingDef>
-	<!-- 보관함 -->
+	<!-- Locker -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>GL_Locker</defName>
 		<label>locker</label>

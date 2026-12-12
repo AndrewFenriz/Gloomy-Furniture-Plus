@@ -32,7 +32,7 @@
   <RGK_bedDoubleB_Frame.description>這張印花雙人床，適合兩個人。</RGK_bedDoubleB_Frame.description>
 
 
-  <!-- 레이스 더블 침대 -->
+  <!-- Lace double bed -->
 
   <GL_ClassyDoubleBed.label>雙人床(睡簾)</GL_ClassyDoubleBed.label>
   <GL_ClassyDoubleBed.description>一張雙人床，帶有睡簾，看起來十分優雅。</GL_ClassyDoubleBed.description>
@@ -105,7 +105,7 @@
   <RGKDiningChair_Frame.description>一個舒適且惹人喜愛的椅子。 可以搭配桌子或工作台使用。</RGKDiningChair_Frame.description>
 
 
-  <!-- 공원벤치 -->
+  <!-- Park bench -->
 
   <GL_Bench.label>長椅</GL_Bench.label>
   <GL_Bench.description>這是一張公園長椅。 但是夫妻不能坐在這裡。</GL_Bench.description>
@@ -213,7 +213,7 @@
   <RGK_Manger_Frame.description>這是動物的飼料槽。 你可以儲存食物和乾草。</RGK_Manger_Frame.description>
 
 
-  <!-- 선반 -->
+  <!-- Shelf -->
 
   <GL_Shelf.label>架子</GL_Shelf.label>
   <GL_Shelf.description>用於存放雜項的架子。 存儲在其中的物品即使在室外也不會惡化。</GL_Shelf.description>
@@ -223,7 +223,7 @@
   <GL_Shelf_Frame.description>用於存放雜項的架子。 存儲在其中的物品即使在室外也不會惡化。</GL_Shelf_Frame.description>
 
 
-  <!-- 개밥그릇 -->
+  <!-- Dog bowl -->
 
   <RGK_DogBowl.label>飼料碗</RGK_DogBowl.label>
   <RGK_DogBowl.description>這是動物的飼料碗。 你可以儲存食物和乾草。</RGK_DogBowl.description>
@@ -233,7 +233,7 @@
   <RGK_DogBowl_Frame.description>這是動物的飼料碗。 你可以儲存食物和乾草。</RGK_DogBowl_Frame.description>
 
 
-  <!-- 보관함 -->
+  <!-- Locker -->
 
   <GL_Locker.label>儲物櫃</GL_Locker.label>
   <GL_Locker.description>用於存放雜項的儲物櫃。 存儲在其中的物品即使在室外也不會惡化。 它還可以防止內容物被火燒毀。</GL_Locker.description>

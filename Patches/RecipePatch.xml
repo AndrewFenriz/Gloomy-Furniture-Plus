@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-	<!-- 레시피 호환성 추가 -->
+	<!-- Add recipe compatibility -->
 	<Operation Class="PatchOperationSequence">
 		<success>Always</success>
 		<operations>

@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 벽 -->
+  <!-- Wall -->
 
   <RGK_Wall.label>목재벽</RGK_Wall.label>
   <RGK_Wall.description>통과 불가능한 벽입니다. 지붕을 지탱할 수 있습니다.</RGK_Wall.description>
@@ -10,7 +10,7 @@
   <RGK_Wall_Frame.description>통과 불가능한 벽입니다. 지붕을 지탱할 수 있습니다.</RGK_Wall_Frame.description>
 
 
-  <!-- 신규 벽 -->
+  <!-- New wall -->
 
   <GL_Wall.label>벽</GL_Wall.label>
   <GL_Wall.description>통과 불가능한 벽입니다. 지붕을 지탱할 수 있습니다.</GL_Wall.description>
@@ -19,7 +19,7 @@
   <GL_Wall_Frame.description>통과 불가능한 벽입니다. 지붕을 지탱할 수 있습니다.</GL_Wall_Frame.description>
 
 
-  <!-- 환풍벽 -->
+  <!-- Vent wall -->
 
   <RGK_VentWall.label>환풍벽</RGK_VentWall.label>
   <RGK_VentWall.description>공기가 통할 수 있는 벽입니다.</RGK_VentWall.description>
@@ -28,7 +28,7 @@
   <RGK_VentWall_Frame.description>공기가 통할 수 있는 벽입니다.</RGK_VentWall_Frame.description>
 
 
-  <!-- 신규 환풍벽 -->
+  <!-- New vent wall -->
 
   <GL_VentWall.label>환풍벽</GL_VentWall.label>
   <GL_VentWall.description>공기가 통할 수 있는 벽입니다.</GL_VentWall.description>
@@ -37,7 +37,7 @@
   <GL_VentWall_Frame.description>공기가 통할 수 있는 벽입니다.</GL_VentWall_Frame.description>
 
 
-  <!-- 창문 -->
+  <!-- Window -->
 
   <RGK_window.label>창문 (창문벽으로 교체하세요)</RGK_window.label>
   <RGK_window.description>창문이 뚫려있는 벽입니다. 빛을 투과할 수 있습니다.</RGK_window.description>
@@ -50,7 +50,7 @@
   <RGK_WindowWall_Frame.description>창문이 뚫려있는 벽입니다. 빛을 투과할 수 있습니다.</RGK_WindowWall_Frame.description>
 
 
-  <!-- 신규 창문 -->
+  <!-- New window -->
 
   <GL_WindowWall.label>창문 벽</GL_WindowWall.label>
   <GL_WindowWall.description>창문이 뚫려있는 벽입니다. 빛을 투과할 수 있습니다.</GL_WindowWall.description>
@@ -59,7 +59,7 @@
   <GL_WindowWall_Frame.description>창문이 뚫려있는 벽입니다. 빛을 투과할 수 있습니다.</GL_WindowWall_Frame.description>
 
 
-  <!-- 울타리 -->
+  <!-- Fence -->
 
   <RGK_WoodFence.label>울타리</RGK_WoodFence.label>
   <RGK_WoodFence.description>바깥의 짐승들로부터 가축을 지키는 목재 울타리 입니다.</RGK_WoodFence.description>
@@ -68,7 +68,7 @@
   <RGK_WoodFence_Frame.description>바깥의 짐승들로부터 가축을 지키는 목재 울타리 입니다.</RGK_WoodFence_Frame.description>
 
 
-  <!-- 꽃벽 -->
+  <!-- Flower wall -->
 
   <GL_FlowerWall.label>화단</GL_FlowerWall.label>
   <GL_FlowerWall.description>가짜 꽃으로 꾸며진 화단입니다.</GL_FlowerWall.description>
@@ -77,25 +77,25 @@
   <GL_FlowerWall_Frame.description>가짜 꽃으로 꾸며진 화단입니다.</GL_FlowerWall_Frame.description>
 
 
-  <!-- 올드스타일 문 -->
+  <!-- Old-style door -->
 
   <RGK_DoorOld.label>문</RGK_DoorOld.label>
   <RGK_DoorOld.description>방을 나눕니다. 수동으로 열고 닫으며 문 통과시 이동속도가 느려집니다.</RGK_DoorOld.description>
 
 
-  <!-- 울타리문 -->
+  <!-- Fence gate -->
 
   <RGK_Door.label>울타리 문</RGK_Door.label>
   <RGK_Door.description>울타리 사이에 놓을 수 있는 울타리 문입니다.</RGK_Door.description>
 
 
-  <!-- 문틀 -->
+  <!-- Door frame -->
 
   <GL_DoorFrame.label>문틀</GL_DoorFrame.label>
   <GL_DoorFrame.description>문주변을 꾸며주는 틀입니다.</GL_DoorFrame.description>
 
 
-  <!-- 19.03.17 바닥 경계석 -->
+  <!-- 19.03.17 floor boundary stones -->
 
   <GL_BoundaryWood.label>경계목</GL_BoundaryWood.label>
   <GL_BoundaryWood.description>바닥의 경계를 구분짓기 위한 경계목입니다.</GL_BoundaryWood.description>

@@ -15,7 +15,7 @@
 		</statBases>
 	</ThingDef>
 
-	<!-- Core Wall relatedBuildCommands 기준. 모드 수동문·자동문을 추가하고 나머지 바닐라 문은 유지. -->
+	<!-- Uses Core Wall relatedBuildCommands as a baseline. Adds the mod's manual and automatic doors while keeping the remaining vanilla doors. -->
 	<ThingDef Abstract="True" Name="Gloomy_WallRelatedCommandsLayer" ParentName="BuildingBase">
 		<building>
 			<relatedBuildCommands>
@@ -43,10 +43,10 @@
 				<li>Vent</li>
 			</relatedBuildCommands>
 		</building>
-		<!-- 1.6: 벽형 설계 드로우(직선 드래그 등) — placingDraggableDimensions 필드 없음 -->
+		<!-- 1.6: wall-style designator drawing (e.g. straight-line drag); no placingDraggableDimensions field. -->
 		<drawStyleCategory>Walls</drawStyleCategory>
 	</ThingDef>
-	<!--벽-->
+	<!-- Wall -->
 	<ThingDef ParentName="Gloomy_WallRelatedCommandsLayer">
 		<defName>RGK_Wall</defName>
 		<label>wall</label>
@@ -138,7 +138,7 @@
 		</damageMultipliers>
 	</ThingDef>
 
-	<!-- 신규 벽 -->
+	<!-- New wall -->
 	<ThingDef ParentName="Gloomy_WallRelatedCommandsLayer">
 		<defName>GL_Wall</defName>
 		<label>wall</label>
@@ -234,7 +234,7 @@
 		</damageMultipliers>
 	</ThingDef>
 
-	<!-- 환풍벽 -->
+	<!-- Vent wall -->
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>RGK_VentWall</defName>
 		<label>vent wall</label>
@@ -312,7 +312,7 @@
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
-	<!-- 신규 환풍벽 -->	
+	<!-- New vent wall -->	
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>GL_VentWall</defName>
 		<label>vent wall</label>
@@ -420,7 +420,7 @@
 		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
 
-	<!-- 창문 -->
+	<!-- Window -->
 	<ThingDef Name="WallWindow" ParentName="WallWindowBase">
 		<defName>RGK_window</defName>
 		<label>window</label>
@@ -508,7 +508,7 @@
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
-	<!-- 신규 창문 -->
+	<!-- New window -->
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>GL_WindowWall</defName>
 		<label>window wall</label>
@@ -579,7 +579,7 @@
 	</ThingDef>
 
 	<!-- 2018 12 10 -->
-	<!-- 꽃벽 -->
+	<!-- Flower wall -->
 	<ThingDef ParentName="Gloomy_WallRelatedCommandsLayer">
 		<defName>GL_FlowerWall</defName>
 		<label>Flower wall</label>
@@ -642,7 +642,7 @@
 	</ThingDef>
 
 		
-	<!-- 올드스타일 문 -->
+	<!-- Old-style door -->
 	<ThingDef ParentName="DoorBase">
 		<defName>RGK_DoorOld</defName>
 		<label>antique door</label>
@@ -718,7 +718,7 @@
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
-	<!-- 문틀 -->
+	<!-- Door frame -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_DoorFrame</defName>
 		<label>door frame</label>

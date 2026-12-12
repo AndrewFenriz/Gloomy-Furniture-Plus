@@ -237,7 +237,7 @@
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<uiIconScale>0.90</uiIconScale>
 	</ThingDef>
-	<!-- 레이스 더블 침대 -->
+	<!-- Lace double bed -->
 	<ThingDef ParentName="RGKArtableBedBase">
 		<defName>GL_ClassyDoubleBed</defName>
 		<label>classy double bed</label>

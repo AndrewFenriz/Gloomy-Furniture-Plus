@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<!-- 19.03.17 바닥 경계석 -->
+	<!-- 19.03.17 floor boundary stones -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_BoundaryWood</defName>
 		<label>boundary wood</label>

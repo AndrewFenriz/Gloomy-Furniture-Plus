@@ -1,25 +1,25 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 도축대 -->
+  <!-- Butcher table -->
 
   <GL_TableButcher.label>butcher table</GL_TableButcher.label>
   <GL_TableButcher.description>A heavy table for butchering dead creatures into pieces of raw meat.</GL_TableButcher.description>
 
 
-  <!-- 연료 조리대 -->
+  <!-- Fuel-powered stove -->
 
   <RGK_FueledStove.label>fueled stove</RGK_FueledStove.label>
   <RGK_FueledStove.description>A wood-fueled stove with an attached countertop for preparing meals.</RGK_FueledStove.description>
 
 
-  <!-- 전기 조리대 -->
+  <!-- Electric stove -->
 
   <GL_ElectricStove.label>electric stove</GL_ElectricStove.label>
   <GL_ElectricStove.description>A electric stove with an attached countertop for preparing meals.</GL_ElectricStove.description>
 
 
-  <!-- 화톳불 -->
+  <!-- Bonfire -->
 
   <GL_Bonfire.label>bonfire</GL_Bonfire.label>
   <GL_Bonfire.description>Cooks meals and produces heat, and burns out after a few days. As with all heat sources, it must be placed indoors so it has a closed space to heat. Refuelable.</GL_Bonfire.description>

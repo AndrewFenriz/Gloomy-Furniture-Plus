@@ -152,7 +152,7 @@
 		</thingCategories>
 		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
 	</ThingDef>
-	<!-- 곰인형 -->
+	<!-- Teddy bear -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_Teddy</defName>
 		<label>teddy bear</label>

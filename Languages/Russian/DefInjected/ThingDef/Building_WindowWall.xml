@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 벽 -->
+  <!-- Wall -->
 
   <RGK_Wall.label>стена</RGK_Wall.label>
   <RGK_Wall.description>Непроходимая стена. Достаточно прочная, чтобы поддерживать крышу.</RGK_Wall.description>
@@ -10,7 +10,7 @@
   <RGK_Wall_Frame.description>Непроходимая стена. Достаточно прочная, чтобы поддерживать крышу.</RGK_Wall_Frame.description>
 
 
-  <!-- 신규 벽 -->
+  <!-- New wall -->
 
   <GL_Wall.label>стена</GL_Wall.label>
   <GL_Wall.description>Непроходимая стена. Достаточно прочная, чтобы поддерживать крышу.</GL_Wall.description>
@@ -19,7 +19,7 @@
   <GL_Wall_Frame.description>Непроходимая стена. Достаточно прочная, чтобы поддерживать крышу.</GL_Wall_Frame.description>
 
 
-  <!-- 환풍벽 -->
+  <!-- Vent wall -->
 
   <RGK_VentWall.label>вентиляционная стена</RGK_VentWall.label>
   <RGK_VentWall.description>Стена, обеспечивающая циркуляцию воздуха в помещении.</RGK_VentWall.description>
@@ -28,7 +28,7 @@
   <RGK_VentWall_Frame.description>Стена, обеспечивающая циркуляцию воздуха в помещении.</RGK_VentWall_Frame.description>
 
 
-  <!-- 신규 환풍벽 -->
+  <!-- New vent wall -->
 
   <GL_VentWall.label>вентиляционная стена</GL_VentWall.label>
   <GL_VentWall.description>Стена, обеспечивающая циркуляцию воздуха в помещении.</GL_VentWall.description>
@@ -37,7 +37,7 @@
   <GL_VentWall_Frame.description>Стена, обеспечивающая циркуляцию воздуха в помещении.</GL_VentWall_Frame.description>
 
 
-  <!-- 창문 -->
+  <!-- Window -->
 
   <RGK_window.label>окно</RGK_window.label>
   <RGK_window.description>Окно, через которое может проходить свет.</RGK_window.description>
@@ -50,7 +50,7 @@
   <RGK_WindowWall_Frame.description>Окно, через которое может проходить свет.</RGK_WindowWall_Frame.description>
 
 
-  <!-- 신규 창문 -->
+  <!-- New window -->
 
   <GL_WindowWall.label>оконная стена</GL_WindowWall.label>
   <GL_WindowWall.description>Окно, через которое может проходить свет.</GL_WindowWall.description>
@@ -59,7 +59,7 @@
   <GL_WindowWall_Frame.description>Окно, через которое может проходить свет.</GL_WindowWall_Frame.description>
 
 
-  <!-- 울타리 -->
+  <!-- Fence -->
 
   <RGK_WoodFence.label>забор</RGK_WoodFence.label>
   <RGK_WoodFence.description>Забор, чтобы удерживать домашний скот или защищать его от диких зверей.</RGK_WoodFence.description>
@@ -68,7 +68,7 @@
   <RGK_WoodFence_Frame.description>Забор, чтобы удерживать домашний скот или защищать его от диких зверей.</RGK_WoodFence_Frame.description>
 
 
-  <!-- 꽃벽 -->
+  <!-- Flower wall -->
 
   <GL_FlowerWall.label>цветочная стена</GL_FlowerWall.label>
   <GL_FlowerWall.description>Стена, украшенная цветами.</GL_FlowerWall.description>
@@ -77,19 +77,19 @@
   <GL_FlowerWall_Frame.description>Стена, украшенная цветами.</GL_FlowerWall_Frame.description>
 
 
-  <!-- 올드스타일 문 -->
+  <!-- Old-style door -->
 
   <RGK_DoorOld.label>резная дверь</RGK_DoorOld.label>
   <RGK_DoorOld.description>Простая дверь, которую нужно открывать и закрывать вручную. Время открывания и закрывания зависит от материала изготовления.</RGK_DoorOld.description>
 
 
-  <!-- 울타리문 -->
+  <!-- Fence gate -->
 
   <RGK_Door.label>дверь</RGK_Door.label>
   <RGK_Door.description>Простая дверь, которую нужно открывать и закрывать вручную. Время открывания и закрывания зависит от материала изготовления.</RGK_Door.description>
 
 
-  <!-- 문틀 -->
+  <!-- Door frame -->
 
   <GL_DoorFrame.label>дверная арка</GL_DoorFrame.label>
   <GL_DoorFrame.description>Дверная арка, которую можно использовать как дверной проем или для украшения двери.</GL_DoorFrame.description>
@@ -98,7 +98,7 @@
   <Frame_GL_DoorFrame.description>Дверная арка, которую можно использовать как дверной проём или для украшения двери.</Frame_GL_DoorFrame.description>
 
 
-  <!-- 19.03.17 바닥 경계석 -->
+  <!-- 19.03.17 floor boundary stones -->
 
   <GL_BoundaryWood.label>бордюр</GL_BoundaryWood.label>
   <GL_BoundaryWood.description>Бордюр, предназначенный для украшения дорожек.</GL_BoundaryWood.description>

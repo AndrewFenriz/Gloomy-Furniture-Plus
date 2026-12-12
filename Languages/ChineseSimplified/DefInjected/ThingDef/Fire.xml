@@ -41,7 +41,7 @@
   <RGK_Street_Lamp_SevenE_Blueprint.label>电路灯 (蓝图)</RGK_Street_Lamp_SevenE_Blueprint.label>
   <RGK_Street_Lamp_SevenE_Frame.label>电路灯 (建造中)</RGK_Street_Lamp_SevenE_Frame.label>
   <RGK_Street_Lamp_SevenE_Frame.description>这是一盏电力路灯。它照亮了黑暗中的道路。</RGK_Street_Lamp_SevenE_Frame.description>
-  <!-- 랜턴 -->
+  <!-- Lantern -->
   <GL_Wall_Lamp.label>壁灯</GL_Wall_Lamp.label>
   <GL_Wall_Lamp.description>挂在墙上的灯。需要燃料。</GL_Wall_Lamp.description>
   <GL_Wall_Lamp_Blueprint.label>壁灯 (蓝图)</GL_Wall_Lamp_Blueprint.label>

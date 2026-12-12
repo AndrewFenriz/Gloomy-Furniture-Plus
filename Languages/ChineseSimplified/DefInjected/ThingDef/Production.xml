@@ -12,7 +12,7 @@
   <GL_ElectricStove_Blueprint_Install.label>电力炉 (蓝图)</GL_ElectricStove_Blueprint_Install.label>
   <GL_ElectricStove_Frame.label>电力炉 (建造中)</GL_ElectricStove_Frame.label>
   <GL_ElectricStove_Frame.description>一台木制电力炉，有固定的台面用于烹饪。</GL_ElectricStove_Frame.description>
-  <!-- 화톳불 -->
+  <!-- Bonfire -->
   <GL_Bonfire.label>篝火</GL_Bonfire.label>
   <GL_Bonfire.description>篝火上可烹饪食材。</GL_Bonfire.description>
   <GL_Bonfire_Blueprint.label>篝火 (蓝图)</GL_Bonfire_Blueprint.label>

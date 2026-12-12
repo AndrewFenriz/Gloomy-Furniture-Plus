@@ -1,25 +1,25 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 도축대 -->
+  <!-- Butcher table -->
 
   <GL_TableButcher.label>разделочный стол</GL_TableButcher.label>
   <GL_TableButcher.description>Тяжёлый стол для разделки мёртвых существ на куски сырого мяса и кожу</GL_TableButcher.description>
 
 
-  <!-- 연료 조리대 -->
+  <!-- Fuel-powered stove -->
 
   <RGK_FueledStove.label>твердотопливная плита</RGK_FueledStove.label>
   <RGK_FueledStove.description>Стол для приготовления пищи, оборудованный дровяной печью.</RGK_FueledStove.description>
 
 
-  <!-- 전기 조리대 -->
+  <!-- Electric stove -->
 
   <GL_ElectricStove.label>электроплита</GL_ElectricStove.label>
   <GL_ElectricStove.description>Стол для приготовления пищи с плитой, работающей от электричества.</GL_ElectricStove.description>
 
 
-  <!-- 화톳불 -->
+  <!-- Bonfire -->
 
   <GL_Bonfire.label>очаг</GL_Bonfire.label>
   <GL_Bonfire.description>Позволяет готовить еду и обогревать помещение. Горит в течение нескольких дней. Как и любой другой источник тепла, костёр следует размещать внутри закрытого помещения, которое он будет обогревать. Перезаправляемый.</GL_Bonfire.description>

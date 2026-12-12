@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<!--체스-->
+	<!-- Chess -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>GL_ChessTable</defName>
 		<label>chess table</label>
@@ -51,7 +51,7 @@
 		<designationHotKey>Misc2</designationHotKey>
 	</ThingDef>
 
-	<!--포커-->
+	<!-- Poker -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>GL_PokerTable</defName>
 		<label>poker table</label>
@@ -103,7 +103,7 @@
 		<uiIconScale>0.9</uiIconScale>
 	</ThingDef>
 
-	<!--당구-->
+	<!-- Billiards -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>GL_BilliardsTable</defName>
 		<label>billiards table</label>
@@ -213,7 +213,7 @@
 		</comps>
 	</ThingDef>
 
-	<!--티비-->
+	<!-- Television -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_TubeTelevision</defName>
 		<label>tube television</label>

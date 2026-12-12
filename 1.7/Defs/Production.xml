@@ -65,7 +65,7 @@
 	</ThingDef>
 	
 	
-	<!-- 연료 조리대  -->
+	<!-- Fuel-powered stove -->
 	<ThingDef ParentName="BenchBase">
 		<defName>RGK_FueledStove</defName>
 		<label>fueled stove</label>
@@ -166,7 +166,7 @@
 		<designationHotKey>Misc8</designationHotKey>
 	</ThingDef>
 
-	<!-- 전기 조리대  -->
+	<!-- Electric stove -->
 	<ThingDef ParentName="BenchBase">
 		<defName>GL_ElectricStove</defName>
 		<label>electric stove</label>
@@ -270,7 +270,7 @@
 		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
 		<designationHotKey>Misc8</designationHotKey>
 	</ThingDef>
-	<!-- 화톳불  -->
+	<!-- Bonfire -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_Bonfire</defName>
 		<label>bonfire</label>
