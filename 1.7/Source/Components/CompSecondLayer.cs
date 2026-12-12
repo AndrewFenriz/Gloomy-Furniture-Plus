@@ -9,6 +9,8 @@ public class CompProperties_SecondLayer : CompProperties
 
     public bool drawOnlySouth;
 
+    public bool useParentColor;
+
     public AltitudeLayer altitudeLayer = AltitudeLayer.MoteOverhead;
 
     public float Altitude => altitudeLayer.AltitudeFor();
@@ -40,7 +42,7 @@ public class CompSecondLayer : ThingComp
                 return BaseContent.BadGraphic;
             }
 
-            graphicInt = Props.graphicData.Graphic;
+            graphicInt = Props.useParentColor ? Props.graphicData.GraphicColoredFor(parent) : Props.graphicData.Graphic;
 
             return graphicInt;
         }

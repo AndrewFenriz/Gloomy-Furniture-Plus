@@ -77,13 +77,14 @@
 					<xpath>Defs/ThingDef[defName="Drape"]</xpath>
 					<value>
 						<comps>
-							<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayerFollow">
+							<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayer">
 								<graphicData>
 									<texPath>Things/Building/Furniture/Drape_back</texPath>
 									<graphicClass>Graphic_Multi</graphicClass>
 									<shaderType>CutoutComplex</shaderType>
 									<drawSize>(4.2,4.2)</drawSize>
 								</graphicData>
+								<useParentColor>true</useParentColor>
 								<altitudeLayer>PawnState</altitudeLayer>
 							</li>
 						</comps>

@@ -282,13 +282,14 @@
 					<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
 				</linkableFacilities>
 			</li>
-			<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayerFollow">
+			<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayer">
 				<graphicData>
 					<texPath>Things/Building/Furniture/GloomyFurniture/ClassyDoubleBedFrame</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<shaderType>Transparent</shaderType>
 					<drawSize>(4,4)</drawSize>
 				</graphicData>
+				<useParentColor>true</useParentColor>
 				<altitudeLayer>Pawn</altitudeLayer>
 			</li>
 			<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayer">
