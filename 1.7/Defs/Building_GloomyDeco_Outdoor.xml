@@ -63,7 +63,7 @@
 		<defName>GloomyDeco_Windmill</defName>
 		<label>windmill</label>
 		<description>A giant wheel that spins from the force of winds. This potential source of mechanical work is merely built for the colonists' amusement.</description>
-		<thingClass>Gloomylynx.Buildings.Building_GloomyDecoWindmill</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_GloomyDecoWindmill</thingClass>
 		<graphicData>
 			<texPath>Things/Building/GloomyDeco/Outdoor/Windmill_Tower</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -140,7 +140,7 @@
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
 		<drawerType>RealtimeOnly</drawerType>
-		<thingClass>Gloomylynx.Buildings.Building_GloomyDecoScarecrow</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_GloomyDecoScarecrow</thingClass>
 	</ThingDef>
 
 	<ThingDef ParentName="GloomyDecoBuildingBase">
@@ -217,7 +217,7 @@
 		<terrainAffordanceNeeded>Bridgeable</terrainAffordanceNeeded>
 		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
 		<drawerType>RealtimeOnly</drawerType>
-		<thingClass>Gloomylynx.Buildings.Building_GloomyDecoBoat</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_GloomyDecoBoat</thingClass>
 		<tickerType>Normal</tickerType>
 	</ThingDef>
 </Defs>

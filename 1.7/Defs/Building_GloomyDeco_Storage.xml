@@ -41,7 +41,7 @@
 		<resourcesFractionWhenDeconstructed>0.2</resourcesFractionWhenDeconstructed>
 		<comps>
 			<li>
-				<compClass>Gloomylynx.Components.CompGloomyDecoMailbox</compClass>
+				<compClass>GloomyFurniturePlus.Components.CompGloomyDecoMailbox</compClass>
 			</li>
 		</comps>
 	</ThingDef>
@@ -84,7 +84,7 @@
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 		<comps>
 			<li>
-				<compClass>Gloomylynx.Components.CompGloomyDecoTrashCan</compClass>
+				<compClass>GloomyFurniturePlus.Components.CompGloomyDecoTrashCan</compClass>
 			</li>
 		</comps>
 	</ThingDef>
@@ -194,14 +194,14 @@
 
 	<JobDef>
 		<defName>GloomyDeco_JobDriver_CleaningTrashCan</defName>
-		<driverClass>Gloomylynx.Jobs.JobDriver_CleanGloomyDecoTrashCan</driverClass>
+		<driverClass>GloomyFurniturePlus.Jobs.JobDriver_CleanGloomyDecoTrashCan</driverClass>
 		<reportString>cleaning TargetA.</reportString>
 	</JobDef>
 
 	<WorkGiverDef>
 		<defName>GloomyDeco_CleaningTrashCan</defName>
 		<label>cleaning trash can</label>
-		<giverClass>Gloomylynx.Jobs.WorkGiver_CleanGloomyDecoTrashCan</giverClass>
+		<giverClass>GloomyFurniturePlus.Jobs.WorkGiver_CleanGloomyDecoTrashCan</giverClass>
 		<workType>Cleaning</workType>
 		<verb>clean</verb>
 		<gerund>cleaning</gerund>

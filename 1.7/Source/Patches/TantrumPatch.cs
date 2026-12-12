@@ -13,7 +13,7 @@ public static class TantrumPatch
 
     static TantrumPatch()
     {
-        var harmonyInstance = new Harmony("com.Gloomylynx.rimworld.mod");
+        var harmonyInstance = new Harmony("com.GloomyFurniturePlus.rimworld.mod");
         harmonyInstance.Patch(
             AccessTools.Method(typeof(TantrumMentalStateUtility), "CanSmash"),
             null,

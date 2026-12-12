@@ -127,7 +127,7 @@ Increases work speed and lowers foodpoison chance by increasing the room cleanli
 		</comps>
 		<placeWorkers>
 			<li>PlaceWorker_ShowFacilitiesConnections</li>
-			<li>Gloomylynx.Placement.PlaceWorker_WallAttachmentNearby</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_WallAttachmentNearby</li>
 		</placeWorkers>
 		<building>
 			<canPlaceOverWall>true</canPlaceOverWall>
@@ -182,7 +182,7 @@ Increases work speed and lowers foodpoison chance by increasing the room cleanli
 		</comps>
 		<placeWorkers>
 			<li>PlaceWorker_ShowFacilitiesConnections</li>
-			<li>Gloomylynx.Placement.PlaceWorker_WallAttachmentNearby</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_WallAttachmentNearby</li>
 		</placeWorkers>
 		<building>
 			<canPlaceOverWall>true</canPlaceOverWall>

@@ -156,7 +156,7 @@
 		<defName>WardrobeA</defName>
 		<label>wardrobe</label>
 		<description>Stores apparel inside the cabinet like books in a bookcase. Use the storage tab for filters and priorities; open the contents tab to eject items. Not a ground-stack shelf.</description>
-		<thingClass>Gloomylynx.Buildings.Building_GloomyWardrobe</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_GloomyWardrobe</thingClass>
 		<preventDroppingThingsOn>true</preventDroppingThingsOn>
 		<deselectedSelectionBracketFactor>0.3</deselectedSelectionBracketFactor>
 		<graphicData>
@@ -219,7 +219,7 @@
 		</building>
 		<inspectorTabs>
 			<li>ITab_Storage</li>
-			<li>Gloomylynx.UI.ITab_ContentsGloomyWardrobe</li>
+			<li>GloomyFurniturePlus.UI.ITab_ContentsGloomyWardrobe</li>
 		</inspectorTabs>
 		<designationHotKey>Misc5</designationHotKey>
 		<staticSunShadowHeight>0.5</staticSunShadowHeight>
@@ -247,7 +247,7 @@
 		<defName>WardrobeB</defName>
 		<label>wardrobe</label>
 		<description>Stores apparel inside the cabinet like books in a bookcase. Use the storage tab for filters and priorities; open the contents tab to eject items. Not a ground-stack shelf.</description>
-		<thingClass>Gloomylynx.Buildings.Building_GloomyWardrobe</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_GloomyWardrobe</thingClass>
 		<preventDroppingThingsOn>true</preventDroppingThingsOn>
 		<deselectedSelectionBracketFactor>0.3</deselectedSelectionBracketFactor>
 		<graphicData>
@@ -310,7 +310,7 @@
 		</building>
 		<inspectorTabs>
 			<li>ITab_Storage</li>
-			<li>Gloomylynx.UI.ITab_ContentsGloomyWardrobe</li>
+			<li>GloomyFurniturePlus.UI.ITab_ContentsGloomyWardrobe</li>
 		</inspectorTabs>
 		<designationHotKey>Misc5</designationHotKey>
 		<staticSunShadowHeight>0.5</staticSunShadowHeight>
@@ -345,7 +345,7 @@
 			<drawSize>3</drawSize>
 			<shaderType>CutoutComplex</shaderType>
 		</graphicData>
-		<thingClass>Gloomylynx.Buildings.Building_GloomyBookshelf</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_GloomyBookshelf</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<uiIconScale>0.65</uiIconScale>
 		<uiIconOffset>(0, 0.15)</uiIconOffset>
@@ -377,7 +377,7 @@
 			<maxItemsInCell>10</maxItemsInCell>
 		</building>
 		<comps>
-			<li Class="Gloomylynx.Components.CompProperties_GloomyBookshelfVisual">
+			<li Class="GloomyFurniturePlus.Components.CompProperties_GloomyBookshelfVisual">
 				<bookSpineTexPath>Things/Building/Furniture/BookBox_book</bookSpineTexPath>
 				<!-- 기본 false: 1권 = drawLoc + bookOriginOffset, 슬롯마다 +bookAlongStep. true면 바닐라 수식(남향 외는 의미 거의 없음). -->
 				<matchVanillaBookcaseMetrics>false</matchVanillaBookcaseMetrics>
@@ -508,7 +508,7 @@
 		</comps>
 		<placeWorkers>
 			<li>PlaceWorker_ShowFacilitiesConnections</li>
-			<li>Gloomylynx.Placement.PlaceWorker_WallAttachmentNearby</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_WallAttachmentNearby</li>
 		</placeWorkers>
 		<building>
 			<canPlaceOverWall>true</canPlaceOverWall>
@@ -683,7 +683,7 @@
 		<defName>GL_Locker</defName>
 		<label>locker</label>
 		<description>A locker for storing miscellaneous items. Items stored in this will not deteriorate, even if outside. Also it prevents the contents from being damaged by fire.</description>
-		<thingClass>Gloomylynx.Buildings.Building_Locker</thingClass>
+		<thingClass>GloomyFurniturePlus.Buildings.Building_Locker</thingClass>
 		<graphicData>
 			<texPath>Things/Building/Furniture/GloomyFurniture/Locker</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>

@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <AssemblyName>Gloomylynx</AssemblyName>
     <RootNamespace>Gloomylynx</RootNamespace>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
@@ -12,6 +11,7 @@
     <RimWorldDir Condition="'$(RimWorldDir)' == ''">C:\Games\RimWorld</RimWorldDir>
     <RimWorldManagedDir Condition="'$(RimWorldManagedDir)' == ''">$(RimWorldDir)</RimWorldManagedDir>
     <HarmonyAssemblies Condition="'$(HarmonyAssemblies)' == ''">$(RimWorldDir)\Mods\Harmony\Assemblies</HarmonyAssemblies>
+    <PackageId>GloomyFurniturePlus</PackageId>
   </PropertyGroup>
 
   <ItemGroup>
@@ -31,5 +31,10 @@
       <HintPath>$(RimWorldManagedDir)\Waylith.dll</HintPath>
       <Private>false</Private>
     </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EditorConfigFiles Remove="1.7\.editorconfig" />
+    <EditorConfigFiles Include=".editorconfig" />
   </ItemGroup>
 </Project>

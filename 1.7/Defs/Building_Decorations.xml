@@ -85,7 +85,7 @@
 			<isEdifice>false</isEdifice>
 		</building>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<defaultPlacingRot>South</defaultPlacingRot>
@@ -116,7 +116,7 @@
 			</damageData>
 		</graphicData>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<uiIconPath>Things/Building/Furniture/GloomyFurniture/Teaset</uiIconPath>
 		<uiIconScale>1.75</uiIconScale>
@@ -168,7 +168,7 @@
 			</damageData>
 		</graphicData>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Facility">
