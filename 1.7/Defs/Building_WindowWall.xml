@@ -305,7 +305,7 @@
 			<canPlaceOverWall>true</canPlaceOverWall>
 		</building>
 		<comps>
-			<li Class="GloomyFurniturePlus.Components.CompProperties_FlickableVent">
+			<li Class="CompProperties_Flickable">
 				<commandTexture>UI/Commands/Vent</commandTexture>
 				<commandLabelKey>CommandDesignateOpenCloseVentLabel</commandLabelKey>
 				<commandDescKey>CommandDesignateOpenCloseVentDesc</commandDescKey>
@@ -385,7 +385,7 @@
 			<supportsWallAttachments>true</supportsWallAttachments>
 		</building>
 		<comps>
-			<li Class="GloomyFurniturePlus.Components.CompProperties_FlickableVent">
+			<li Class="CompProperties_Flickable">
 				<commandTexture>UI/Commands/Vent</commandTexture>
 				<commandLabelKey>CommandDesignateOpenCloseVentLabel</commandLabelKey>
 				<commandDescKey>CommandDesignateOpenCloseVentDesc</commandDescKey>
