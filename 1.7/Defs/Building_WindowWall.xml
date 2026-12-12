@@ -444,6 +444,12 @@
 		<costStuffCount>5</costStuffCount>
 		<uiIconPath>Things/Building/Furniture/GloomyFurniture/window_south</uiIconPath>
 		<description>It's a window where you can look outside.</description>
+		<placeWorkers Inherit="False">
+			<li>Placeworker_AttachedToWall</li>
+		</placeWorkers>
+		<building>
+			<isAttachment>true</isAttachment>
+		</building>
 	</ThingDef>
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>RGK_WindowWall</defName>

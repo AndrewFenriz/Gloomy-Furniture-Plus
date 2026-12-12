@@ -14,7 +14,7 @@ Feature
 - Small Butcher table - 2x1 replaces vanilla butcher table. Found in Production
 - Electric Stove - A new texture for the electric stove.
 - Sink - Boost production, increases cleanliness of connected worktable and room.
-(Works with Dubs Bad Hygiene if installed and enabled) [untested]
+- Connects to Dubs Bad Hygiene plumbing when that mod is installed.
 - Butcher shelf - Wall mounted. Boost production, increases cleanliness.
 - Cupboard A - Wall mounted. Boost production, increases cleanliness. 
 (Connection gets blocked by the wall in some spots. Working on a solution) [untested]
@@ -36,5 +36,6 @@ Different east/west textures for better connection. It's not perfect but it's so
 		<li>Ludeon.RimWorld</li>
 		<li>Ludeon.RimWorld.Royalty</li>
 		<li>Jaxxa.ED.Embrasures</li>
+		<li>Dubwise.DubsBadHygiene</li>
 	</loadAfter>
 </ModMetaData>
