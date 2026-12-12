@@ -29,16 +29,18 @@ public class CompSecondLayer : ThingComp
     {
         get
         {
-            if (graphicInt == null)
+            if (graphicInt != null)
             {
-                if (Props.graphicData == null)
-                {
-                    Log.ErrorOnce($"[GloomyFurniture] {parent.def} has no SecondLayer graphicData but we are trying to access it.", 764532);
-                    return BaseContent.BadGraphic;
-                }
-
-                graphicInt = Props.graphicData.Graphic;
+                return graphicInt;
             }
+
+            if (Props.graphicData == null)
+            {
+                Log.ErrorOnce($"[GloomyFurniture] {parent.def} has no SecondLayer graphicData but we are trying to access it.", 764532);
+                return BaseContent.BadGraphic;
+            }
+
+            graphicInt = Props.graphicData.Graphic;
 
             return graphicInt;
         }

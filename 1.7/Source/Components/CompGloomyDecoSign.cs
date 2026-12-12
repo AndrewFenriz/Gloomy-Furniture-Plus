@@ -74,7 +74,9 @@ public class CompGloomyDecoSign : ThingComp
     private static Material GetCropMaterial(ThingDef cropDef)
     {
         if (CropMaterials.TryGetValue(cropDef, out var material))
+        {
             return material;
+        }
 
         material = new Material(cropDef.graphic.MatSouth) { shader = ShaderDatabase.Cutout };
         CropMaterials.Add(cropDef, material);

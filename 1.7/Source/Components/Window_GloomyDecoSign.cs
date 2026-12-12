@@ -14,9 +14,9 @@ public class Window_GloomyDecoSign : Window
 
     private const float SearchHeight = 32f;
 
-    public List<CompGloomyDecoSign> comps = new();
+    public List<CompGloomyDecoSign> comps = [];
 
-    public List<ThingDef> thingDefs = new();
+    public List<ThingDef> thingDefs = [];
 
     public ThingDef thingDef;
 
@@ -38,7 +38,7 @@ public class Window_GloomyDecoSign : Window
 
         var filteredDefs = thingDefs
             .Where(def => string.IsNullOrEmpty(search) ||
-                          def.label.IndexOf(search, StringComparison.OrdinalIgnoreCase) >= 0)
+                          def.label.Contains(search, StringComparison.OrdinalIgnoreCase))
             .ToList();
 
         var cellSize = Mathf.Clamp(gridWidth / 5f, 48f, 72f);

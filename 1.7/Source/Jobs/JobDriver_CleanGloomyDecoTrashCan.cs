@@ -14,13 +14,13 @@ public class JobDriver_CleanGloomyDecoTrashCan : JobDriver
 
     protected override IEnumerable<Toil> MakeNewToils()
     {
-        this.FailOnDespawnedNullOrForbidden<JobDriver_CleanGloomyDecoTrashCan>(TargetIndex.A);
-        this.FailOnBurningImmobile<JobDriver_CleanGloomyDecoTrashCan>(TargetIndex.A);
+        this.FailOnDespawnedNullOrForbidden(TargetIndex.A);
+        this.FailOnBurningImmobile(TargetIndex.A);
         yield return Toils_Goto.GotoThing(TargetIndex.A, PathEndMode.Touch);
 
         var wait = Toils_General.Wait(240);
-        wait = wait.FailOnDestroyedNullOrForbidden<Toil>(TargetIndex.A);
-        wait = wait.FailOnCannotTouch<Toil>(TargetIndex.A, PathEndMode.Touch);
+        wait = wait.FailOnDestroyedNullOrForbidden(TargetIndex.A);
+        wait = wait.FailOnCannotTouch(TargetIndex.A, PathEndMode.Touch);
         yield return wait.WithProgressBarToilDelay(TargetIndex.A, false, -0.5f);
 
         var cleanToil = new Toil

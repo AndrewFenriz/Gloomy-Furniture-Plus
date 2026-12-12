@@ -2,13 +2,12 @@ using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
 using Verse;
-using Verse.Sound;
 
 namespace GloomyFurniturePlus.Components;
 
 public class Gizmo_GloomyDecoSign : Command
 {
-    private readonly List<CompGloomyDecoSign> connectedComps = new();
+    private readonly List<CompGloomyDecoSign> connectedComps = [];
 
     public CompGloomyDecoSign comp;
 

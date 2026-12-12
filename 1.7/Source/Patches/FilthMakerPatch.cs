@@ -12,12 +12,10 @@ public static class FilthMakerPatch
     static FilthMakerPatch()
     {
         var harmony = new Harmony(GloomyDecoHarmonyPatches.Id);
-        var filthMethod = AccessTools.Method(typeof(FilthMaker), nameof(FilthMaker.TryMakeFilth),
-            new[]
-            {
-                typeof(IntVec3), typeof(Map), typeof(ThingDef), typeof(IEnumerable<string>), typeof(bool),
+        var filthMethod = AccessTools.Method(typeof(FilthMaker), nameof(FilthMaker.TryMakeFilth), [
+            typeof(IntVec3), typeof(Map), typeof(ThingDef), typeof(IEnumerable<string>), typeof(bool),
                 typeof(Filth).MakeByRefType(), typeof(FilthSourceFlags)
-            });
+        ]);
         harmony.Patch(filthMethod, new HarmonyMethod(typeof(FilthMakerPatch), nameof(MakeFilthPrefix)));
     }
 

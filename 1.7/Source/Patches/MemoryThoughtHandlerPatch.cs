@@ -10,8 +10,7 @@ public static class MemoryThoughtHandlerPatch
     static MemoryThoughtHandlerPatch()
     {
         var harmony = new Harmony(GloomyDecoHarmonyPatches.Id);
-        var memoryMethod = AccessTools.Method(typeof(MemoryThoughtHandler), nameof(MemoryThoughtHandler.TryGainMemoryFast),
-            new[] { typeof(ThoughtDef), typeof(Precept) });
+        var memoryMethod = AccessTools.Method(typeof(MemoryThoughtHandler), nameof(MemoryThoughtHandler.TryGainMemoryFast), [typeof(ThoughtDef), typeof(Precept)]);
         harmony.Patch(memoryMethod,
             new HarmonyMethod(typeof(MemoryThoughtHandlerPatch), nameof(TryGainMemoryFastPrefix)));
     }

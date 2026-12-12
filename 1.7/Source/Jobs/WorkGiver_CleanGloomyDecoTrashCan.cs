@@ -21,12 +21,7 @@ public class WorkGiver_CleanGloomyDecoTrashCan : WorkGiver_Scanner
             return false;
         }
 
-        if (!pawn.CanReserve(thing, 1, -1, null, forced) || thing.Faction != pawn.Faction)
-        {
-            return false;
-        }
-
-        return true;
+        return pawn.CanReserve(thing, 1, -1, null, forced) && thing.Faction == pawn.Faction;
     }
 
     public override Job JobOnThing(Pawn pawn, Thing thing, bool forced = false)
