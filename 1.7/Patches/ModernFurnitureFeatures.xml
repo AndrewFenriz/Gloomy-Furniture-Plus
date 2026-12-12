@@ -20,6 +20,12 @@
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="GL_ChessTable" or defName="GL_PokerTable" or defName="GL_BilliardsTable" or defName="GL_TubeTelevision"]/building[not(paintable)]</xpath>
+		<value>
+			<paintable>true</paintable>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
 		<xpath>/Defs/ThingDef[@ParentName="RGKFurnitureWithQualityBase" or @ParentName="RGKArtableFurnitureBase" or @ParentName="RGKTableBase"]/stuffCategories[li="Woody" and not(li="Stony") and not(li="Metallic")]</xpath>
 		<value>
 			<li>Stony</li>
@@ -27,7 +33,14 @@
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
-		<xpath>/Defs/ThingDef[defName="RKGWineRackB" or defName="WardrobeA" or defName="WardrobeB" or defName="GL_Shelf" or defName="GL_Bookshelf" or defName="GL_Cupboard" or defName="GL_TablewareShelf" or defName="RGK_Manger" or defName="GL_Locker"]/stuffCategories[li="Woody" and not(li="Stony") and not(li="Metallic")]</xpath>
+		<xpath>/Defs/ThingDef[defName="GL_ChessTable" or defName="GL_PokerTable" or defName="GL_BilliardsTable" or defName="GL_TubeTelevision"]/stuffCategories[li="Woody" and not(li="Stony") and not(li="Metallic")]</xpath>
+		<value>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RKGWineRackB" or defName="GL_WineRackMedium" or defName="WardrobeA" or defName="WardrobeB" or defName="GL_Shelf" or defName="GL_Bookshelf" or defName="GL_Cupboard" or defName="GL_TablewareShelf" or defName="RGK_Manger" or defName="GL_Locker"]/stuffCategories[li="Woody" and not(li="Stony") and not(li="Metallic")]</xpath>
 		<value>
 			<li>Stony</li>
 			<li>Metallic</li>
@@ -61,7 +74,7 @@
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
-		<xpath>/Defs/ThingDef[defName="RKGWineRackB" or defName="WardrobeA" or defName="WardrobeB" or defName="GL_Shelf" or defName="GL_Bookshelf" or defName="GL_TablewareShelf" or defName="RGK_Manger" or defName="RGK_DogBowl" or defName="GL_Locker"]/building[not(paintable)]</xpath>
+		<xpath>/Defs/ThingDef[defName="RKGWineRackB" or defName="GL_WineRackMedium" or defName="WardrobeA" or defName="WardrobeB" or defName="GL_Shelf" or defName="GL_Bookshelf" or defName="GL_TablewareShelf" or defName="RGK_Manger" or defName="RGK_DogBowl" or defName="GL_Locker"]/building[not(paintable)]</xpath>
 		<value>
 			<paintable>true</paintable>
 		</value>
