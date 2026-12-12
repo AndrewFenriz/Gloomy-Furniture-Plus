@@ -1,4 +1,4 @@
-namespace Gloomylynx.Patches;
+namespace GloomyFurniturePlus.Patches;
 
 internal static class GloomyDecoHarmonyPatches
 {

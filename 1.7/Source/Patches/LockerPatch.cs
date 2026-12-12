@@ -1,10 +1,10 @@
 using System;
-using Gloomylynx.Buildings;
+using GloomyFurniturePlus.Buildings;
 using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Patches;
+namespace GloomyFurniturePlus.Patches;
 
 [StaticConstructorOnStartup]
 public static class LockerPatch

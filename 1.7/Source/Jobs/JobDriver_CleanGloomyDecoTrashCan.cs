@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using Gloomylynx.Components;
+using GloomyFurniturePlus.Components;
 using Verse;
 using Verse.AI;
 
-namespace Gloomylynx.Jobs;
+namespace GloomyFurniturePlus.Jobs;
 
 public class JobDriver_CleanGloomyDecoTrashCan : JobDriver
 {

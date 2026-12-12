@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Gloomylynx.Components;
+using GloomyFurniturePlus.Components;
 using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Patches;
+namespace GloomyFurniturePlus.Patches;
 
 [StaticConstructorOnStartup]
 public static class FilthMakerPatch

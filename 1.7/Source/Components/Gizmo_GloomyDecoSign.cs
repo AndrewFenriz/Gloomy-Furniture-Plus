@@ -4,7 +4,7 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 public class Gizmo_GloomyDecoSign : Command
 {

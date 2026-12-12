@@ -2,7 +2,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Buildings;
+namespace GloomyFurniturePlus.Buildings;
 
 public class Building_GloomyDecoBoat : Building
 {

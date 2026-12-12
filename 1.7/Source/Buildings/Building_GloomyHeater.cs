@@ -2,7 +2,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Buildings;
+namespace GloomyFurniturePlus.Buildings;
 
 /// <summary>
 /// Vanilla <see cref="Building_Heater"/> only resolves the room at <see cref="Thing.Position"/>.

@@ -1,7 +1,7 @@
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx;
+namespace GloomyFurniturePlus;
 
 [DefOf]
 public static class GloomyDecoDefOf

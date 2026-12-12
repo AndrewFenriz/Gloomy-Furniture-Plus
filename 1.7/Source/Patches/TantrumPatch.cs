@@ -1,10 +1,10 @@
 using System;
-using Gloomylynx.Buildings;
+using GloomyFurniturePlus.Buildings;
 using HarmonyLib;
 using Verse;
 using Verse.AI;
 
-namespace Gloomylynx.Patches;
+namespace GloomyFurniturePlus.Patches;
 
 [StaticConstructorOnStartup]
 public static class TantrumPatch

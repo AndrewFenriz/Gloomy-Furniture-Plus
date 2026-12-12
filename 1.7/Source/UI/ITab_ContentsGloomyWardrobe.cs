@@ -1,11 +1,11 @@
 using System.Collections.Generic;
 using System.Linq;
-using Gloomylynx.Buildings;
+using GloomyFurniturePlus.Buildings;
 using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.UI;
+namespace GloomyFurniturePlus.UI;
 
 public class ITab_ContentsGloomyWardrobe : ITab_ContentsBase
 {

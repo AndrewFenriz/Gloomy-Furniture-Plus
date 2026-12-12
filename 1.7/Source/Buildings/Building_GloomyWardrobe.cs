@@ -4,7 +4,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Buildings;
+namespace GloomyFurniturePlus.Buildings;
 
 public class Building_GloomyWardrobe : Building, IThingHolderEvents<Apparel>, IHaulEnroute,
     IStorageGroupMember, IHaulDestination, IHaulSource, IApparelSource,

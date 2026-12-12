@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Gloomylynx.Components;
+using GloomyFurniturePlus.Components;
 using RimWorld;
 using Verse;
 using Verse.AI;
 
-namespace Gloomylynx.Jobs;
+namespace GloomyFurniturePlus.Jobs;
 
 public class WorkGiver_CleanGloomyDecoTrashCan : WorkGiver_Scanner
 {

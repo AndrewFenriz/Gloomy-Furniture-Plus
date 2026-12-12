@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 [StaticConstructorOnStartup]
 public class CompFireOverlayRotatable : CompFireOverlay

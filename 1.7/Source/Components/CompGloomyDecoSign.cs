@@ -4,7 +4,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 [StaticConstructorOnStartup]
 public class CompGloomyDecoSign : ThingComp

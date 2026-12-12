@@ -1,9 +1,9 @@
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
-internal class CompProperties_SecondLayer : CompProperties
+public class CompProperties_SecondLayer : CompProperties
 {
     public GraphicData graphicData;
 
@@ -19,7 +19,7 @@ internal class CompProperties_SecondLayer : CompProperties
     }
 }
 
-internal class CompSecondLayer : ThingComp
+public class CompSecondLayer : ThingComp
 {
     private Graphic graphicInt;
 

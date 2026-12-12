@@ -1,6 +1,6 @@
 using Verse;
 
-namespace Gloomylynx.Placement;
+namespace GloomyFurniturePlus.Placement;
 
 public class PlaceWorker_PassableObject : PlaceWorker
 {
