@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <SM_Sink.label>kitchen sink</SM_Sink.label>
+  <SM_Sink.description>A kitchen sink. Increases cooking and butchering speed. Improves room and connected worktable cleanliness, reducing the chance of food poisoning.</SM_Sink.description>
+
+  <SM_ButcherShelf.label>butcher table shelf</SM_ButcherShelf.label>
+  <SM_ButcherShelf.description>A shelf with cleaning supplies that helps keep the butcher table clean.
+
+Must be placed above the butcher table.
+Increases work speed and lowers the chance of food poisoning by improving room cleanliness.</SM_ButcherShelf.description>
+
+  <SM_KitchenCupboard_A.label>kitchen cupboard A</SM_KitchenCupboard_A.label>
+  <SM_KitchenCupboard_A.description>Increases cooking and butchering speed. Improves room cleanliness, reducing the chance of food poisoning.</SM_KitchenCupboard_A.description>
+
+  <SM_KitchenCupboard_B.label>kitchen cupboard B</SM_KitchenCupboard_B.label>
+  <SM_KitchenCupboard_B.description>Increases cooking and butchering speed. Improves connected worktable cleanliness, reducing the chance of food poisoning.</SM_KitchenCupboard_B.description>
+
+  <SM_KitchenCupboard_C.label>kitchen cupboard C</SM_KitchenCupboard_C.label>
+  <SM_KitchenCupboard_C.description>Increases cooking and butchering speed. Improves connected worktable cleanliness, reducing the chance of food poisoning.</SM_KitchenCupboard_C.description>
+
+  <SM_CornerIRD.label>kitchen cupboard corner</SM_CornerIRD.label>
+  <SM_CornerIRD.description>A decorative corner piece for a kitchen cupboard set.</SM_CornerIRD.description>
+
+</LanguageData>

@@ -7,6 +7,9 @@
 		<thingCategories>
 			<li>BuildingsFurniture</li>
 		</thingCategories>
+		<building>
+			<paintable>true</paintable>
+		</building>
 	</ThingDef>
 
 	<ThingDef Name="RGKFurnitureWithQualityBase" ParentName="RGKFurnitureBase" Abstract="True">

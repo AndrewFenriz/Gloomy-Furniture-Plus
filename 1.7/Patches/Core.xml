@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationConditional">
+		<xpath>/Defs/ThingDef[defName="Brewery"]/comps</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>/Defs/ThingDef[defName="Brewery"]</xpath>
+			<value>
+				<comps>
+					<li Class="CompProperties_AffectedByFacilities">
+						<linkableFacilities>
+							<li>SM_Sink</li>
+							<li>SM_KitchenCupboard_A</li>
+							<li>SM_KitchenCupboard_B</li>
+							<li>SM_KitchenCupboard_C</li>
+						</linkableFacilities>
+					</li>
+				</comps>
+			</value>
+		</nomatch>
+		<match Class="PatchOperationAdd">
+			<xpath>/Defs/ThingDef[defName="Brewery"]/comps</xpath>
+			<value>
+				<li Class="CompProperties_AffectedByFacilities">
+					<linkableFacilities>
+						<li>SM_Sink</li>
+						<li>SM_KitchenCupboard_A</li>
+						<li>SM_KitchenCupboard_B</li>
+						<li>SM_KitchenCupboard_C</li>
+					</linkableFacilities>
+				</li>
+			</value>
+		</match>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="ButcherSpot"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+		<value>
+			<li>SM_ButcherShelf</li>
+		</value>
+	</Operation>
+</Patch>

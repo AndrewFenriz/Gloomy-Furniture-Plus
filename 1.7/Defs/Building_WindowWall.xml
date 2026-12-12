@@ -15,11 +15,12 @@
 		</statBases>
 	</ThingDef>
 
-	<!-- Core Wall relatedBuildCommands 기준. 수동문만 모드 문(RGK_DoorOld)으로, 자동문·기타는 바닐라 유지. -->
+	<!-- Core Wall relatedBuildCommands 기준. 모드 수동문·자동문을 추가하고 나머지 바닐라 문은 유지. -->
 	<ThingDef Abstract="True" Name="Gloomy_WallRelatedCommandsLayer" ParentName="BuildingBase">
 		<building>
 			<relatedBuildCommands>
 				<li>RGK_DoorOld</li>
+				<li>RGK_AutodoorOld</li>
 				<li>Autodoor</li>
 				<li>OrnateDoor</li>
 				<li MayRequire="Ludeon.RimWorld.Anomaly">SecurityDoor</li>
@@ -33,6 +34,7 @@
 		<building>
 			<relatedBuildCommands>
 				<li>RGK_DoorOld</li>
+				<li>RGK_AutodoorOld</li>
 				<li>Autodoor</li>
 				<li>OrnateDoor</li>
 				<li MayRequire="Ludeon.RimWorld.Anomaly">SecurityDoor</li>
@@ -669,7 +671,53 @@
 		</building>
 		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
-
+	<ThingDef ParentName="DoorBase">
+		<defName>RGK_AutodoorOld</defName>
+		<label>antique autodoor</label>
+		<description>Divides rooms. Powered operation allows people to move through the door without slowing down.</description>
+		<thingClass>Building_Door</thingClass>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Furniture/DoorOld_Mover</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Furniture/DoorOld_MenuIcon</uiIconPath>
+		<stuffCategories Inherit="False">
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<Steel>40</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<costStuffCount>45</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>50</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Breakdownable" />
+			<li Class="CompProperties_Styleable" />
+		</comps>
+		<designationHotKey>Misc12</designationHotKey>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Furniture/DoorOld_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+			<paintable>true</paintable>
+		</building>
+		<researchPrerequisites>
+			<li>Autodoors</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<designationCategory>GloomyConstruction</designationCategory>
+	</ThingDef>
 	<!-- 문틀 -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_DoorFrame</defName>

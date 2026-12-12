@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <SM_Sink.label>кухонная мойка</SM_Sink.label>
+  <SM_Sink.description>Кухонная мойка. Ускоряет приготовление пищи и разделку туш. Повышает чистоту помещения и подключённого рабочего стола, снижая вероятность пищевого отравления.</SM_Sink.description>
+
+  <SM_ButcherShelf.label>полка для разделочного стола</SM_ButcherShelf.label>
+  <SM_ButcherShelf.description>Полка с чистящими средствами, помогающая поддерживать разделочный стол в чистоте.
+
+Должна быть размещена над разделочным столом.
+Ускоряет работу и снижает вероятность пищевого отравления, повышая чистоту помещения.</SM_ButcherShelf.description>
+
+  <SM_KitchenCupboard_A.label>кухонный шкафчик A</SM_KitchenCupboard_A.label>
+  <SM_KitchenCupboard_A.description>Ускоряет приготовление пищи и разделку туш. Повышает чистоту помещения, снижая вероятность пищевого отравления.</SM_KitchenCupboard_A.description>
+
+  <SM_KitchenCupboard_B.label>кухонный шкафчик B</SM_KitchenCupboard_B.label>
+  <SM_KitchenCupboard_B.description>Ускоряет приготовление пищи и разделку туш. Повышает чистоту подключённого рабочего стола, снижая вероятность пищевого отравления.</SM_KitchenCupboard_B.description>
+
+  <SM_KitchenCupboard_C.label>кухонный шкафчик C</SM_KitchenCupboard_C.label>
+  <SM_KitchenCupboard_C.description>Ускоряет приготовление пищи и разделку туш. Повышает чистоту подключённого рабочего стола, снижая вероятность пищевого отравления.</SM_KitchenCupboard_C.description>
+
+  <SM_CornerIRD.label>угловая секция кухонного гарнитура</SM_CornerIRD.label>
+  <SM_CornerIRD.description>Декоративная угловая секция для кухонного гарнитура.</SM_CornerIRD.description>
+
+</LanguageData>
