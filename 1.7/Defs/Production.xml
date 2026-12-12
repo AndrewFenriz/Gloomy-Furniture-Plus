@@ -22,6 +22,8 @@
 		<costStuffCount>80</costStuffCount>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<altitudeLayer>Building</altitudeLayer>
 		<fillPercent>0.5</fillPercent>
@@ -48,11 +50,13 @@
 		</inspectorTabs>
 		<building>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+			<paintable>true</paintable>
 		</building>
 		<comps>
 			<li Class="CompProperties_AffectedByFacilities">
 				<linkableFacilities>
 					<li>ToolCabinet</li>
+					<li>SM_ButcherShelf</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -64,7 +68,7 @@
 	</ThingDef>
 	
 	
-	<!-- 연료 조리대  -->
+	<!-- Fuel-powered stove -->
 	<ThingDef ParentName="BenchBase">
 		<defName>RGK_FueledStove</defName>
 		<label>fueled stove</label>
@@ -86,6 +90,8 @@
 		<staticSunShadowHeight>0.20</staticSunShadowHeight>		
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<altitudeLayer>Building</altitudeLayer>
@@ -148,10 +154,15 @@
 				<linkableFacilities>
 					<li>GL_Cupboard</li>
 					<li>GL_TablewareShelf</li>
+					<li>SM_Sink</li>
+					<li>SM_KitchenCupboard_A</li>
+					<li>SM_KitchenCupboard_B</li>
+					<li>SM_KitchenCupboard_C</li>
 				</linkableFacilities>
 			</li>
 		</comps>
 		<building>
+			<paintable>true</paintable>
 			<isMealSource>true</isMealSource>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
@@ -161,14 +172,14 @@
 		<designationHotKey>Misc8</designationHotKey>
 	</ThingDef>
 
-	<!-- 전기 조리대  -->
+	<!-- Electric stove -->
 	<ThingDef ParentName="BenchBase">
 		<defName>GL_ElectricStove</defName>
 		<label>electric stove</label>
 		<description>A electric stove with an attached countertop for preparing meals.</description>
 		<thingClass>Building_WorkTable_HeatPush</thingClass>
 		<graphicData>
-			<texPath>Things/Building/Production/GloomyFurniture/Countertop</texPath>
+			<texPath>Things/Building/Kitchen/Electric_Countertop</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(4,4)</drawSize>
 			<shaderType>CutoutComplex</shaderType>
@@ -186,6 +197,8 @@
 		</costList>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<altitudeLayer>Building</altitudeLayer>
@@ -245,10 +258,15 @@
 				<linkableFacilities>
 					<li>GL_Cupboard</li>
 					<li>GL_TablewareShelf</li>
+					<li>SM_Sink</li>
+					<li>SM_KitchenCupboard_A</li>
+					<li>SM_KitchenCupboard_B</li>
+					<li>SM_KitchenCupboard_C</li>
 				</linkableFacilities>
 			</li>
 		</comps>
 		<building>
+			<paintable>true</paintable>
 			<isMealSource>true</isMealSource>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
@@ -261,7 +279,7 @@
 		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
 		<designationHotKey>Misc8</designationHotKey>
 	</ThingDef>
-	<!-- 화톳불  -->
+	<!-- Bonfire -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_Bonfire</defName>
 		<label>bonfire</label>

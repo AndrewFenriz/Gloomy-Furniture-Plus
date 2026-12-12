@@ -16,34 +16,14 @@
   <RGK_FireplaceE_Frame.description>這是一個溫暖的壁爐，溫暖了房間。 需要電力。</RGK_FireplaceE_Frame.description>
 
 
-  <!-- Lamp -->
+  <!-- 礦工提燈 -->
 
-  <RGK_lamp.label>檯燈</RGK_lamp.label>
-  <RGK_lamp.description>這是一盞小燈。 通常會放在床頭櫃上。</RGK_lamp.description>
-  <RGK_lamp_Blueprint.label>檯燈（藍圖）</RGK_lamp_Blueprint.label>
-  <RGK_lamp_Blueprint_Install.label>檯燈（藍圖）</RGK_lamp_Blueprint_Install.label>
-  <RGK_lamp_Frame.label>檯燈（建造中）</RGK_lamp_Frame.label>
-  <RGK_lamp_Frame.description>這是一盞小燈。 通常會放在床頭櫃上。</RGK_lamp_Frame.description>
-
-
-  <!-- Lamp M -->
-
-  <RGK_LampM.label>油燈</RGK_LampM.label>
-  <RGK_LampM.description>這是一盞小燈。 我想即使下雨也能安全地使用它。</RGK_LampM.description>
-  <RGK_LampM_Blueprint.label>油燈（藍圖）</RGK_LampM_Blueprint.label>
-  <RGK_LampM_Blueprint_Install.label>油燈（藍圖）</RGK_LampM_Blueprint_Install.label>
-  <RGK_LampM_Frame.label>油燈（建造中）</RGK_LampM_Frame.label>
-  <RGK_LampM_Frame.description>這是一盞小燈。 我想即使下雨也能安全地使用它。</RGK_LampM_Frame.description>
-
-
-  <!-- Lamp E -->
-
-  <RGK_lampE.label>復古電燈</RGK_lampE.label>
-  <RGK_lampE.description>這是一盞小燈。 我想即使下雨也能安全地使用它。 需要電力。</RGK_lampE.description>
-  <RGK_lampE_Blueprint.label>復古電燈（藍圖）</RGK_lampE_Blueprint.label>
-  <RGK_lampE_Blueprint_Install.label>復古電燈（藍圖）</RGK_lampE_Blueprint_Install.label>
-  <RGK_lampE_Frame.label>復古電燈（建造中）</RGK_lampE_Frame.label>
-  <RGK_lampE_Frame.description>這是一盞小燈。 我想即使下雨也能安全地使用它。 需要電力。</RGK_lampE_Frame.description>
+  <RGK_LampM.label>礦工提燈</RGK_LampM.label>
+  <RGK_LampM.description>一盞以燃料驅動、照亮黑暗道路的提燈。</RGK_LampM.description>
+  <RGK_LampM_Blueprint.label>礦工提燈（藍圖）</RGK_LampM_Blueprint.label>
+  <RGK_LampM_Blueprint_Install.label>礦工提燈（藍圖）</RGK_LampM_Blueprint_Install.label>
+  <RGK_LampM_Frame.label>礦工提燈（建造中）</RGK_LampM_Frame.label>
+  <RGK_LampM_Frame.description>一盞以燃料驅動、照亮黑暗道路的提燈。</RGK_LampM_Frame.description>
 
 
   <!-- Street Lamp -->
@@ -76,7 +56,7 @@
   <RGK_Street_Lamp_SevenE_Frame.description>這是一盞街燈。 它在黑暗中點亮了道路。 需要電力。</RGK_Street_Lamp_SevenE_Frame.description>
 
 
-  <!-- 랜턴 -->
+  <!-- Lantern -->
 
   <GL_Wall_Lamp.label>壁燈</GL_Wall_Lamp.label>
   <GL_Wall_Lamp.description>設計用於安裝在牆壁上的燈具。</GL_Wall_Lamp.description>

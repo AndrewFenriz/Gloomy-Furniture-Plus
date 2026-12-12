@@ -16,7 +16,7 @@
   <RGK_bedDoubleB.description>Крепко сбитая двуспальная деревянная кровать с кельтским узором. Мягкий матрас, подушки, одеяло и чистое бельё в комплекте.</RGK_bedDoubleB.description>
 
 
-  <!-- 레이스 더블 침대 -->
+  <!-- Lace double bed -->
 
   <GL_ClassyDoubleBed.label>элегантная двуспальная кровать</GL_ClassyDoubleBed.label>
   <GL_ClassyDoubleBed.description>Элегантная двуспальная кровать, украшенная кружевом. Очень удобная. Мягкий матрас, подушки, одеяло и чистое бельё в комплекте.</GL_ClassyDoubleBed.description>
@@ -55,13 +55,13 @@
   <RGKDiningChair.description>Удобный и красивый стул. Можно ставить рядом со столами, рабочими станками, и в любых других местах.</RGKDiningChair.description>
 
 
-  <!-- 공원벤치 -->
+  <!-- Park bench -->
 
   <GL_Bench.label>скамья</GL_Bench.label>
   <GL_Bench.description>Уличная скамейка. Такие скамейки частенько можно встретить в парке.</GL_Bench.description>
 
 
-  <!-- 테이블들 -->
+  <!-- Tables -->
 
   <RGK_TableA.label>стол (2x2)</RGK_TableA.label>
   <RGK_TableA.description>Люди будут есть за столом, если рядом расположить стулья сиденьем к столу.</RGK_TableA.description>
@@ -88,13 +88,13 @@
   <RGK_TableH.description>Люди будут есть за столом, если рядом расположить стулья сиденьем к столу.</RGK_TableH.description>
 
 
-  <!-- 미니 테이블 -->
+  <!-- Mini table -->
 
   <RGK_MiniTableA.label>столик</RGK_MiniTableA.label>
   <RGK_MiniTableA.description>Люди будут есть за столом, если рядом расположить стулья сиденьем к столу.</RGK_MiniTableA.description>
 
 
-  <!-- 천덮힌 미니 -->
+  <!-- Cloth-covered mini table -->
 
   <RGK_MiniTableB.label>украшенный столик</RGK_MiniTableB.label>
   <RGK_MiniTableB.description>Люди будут есть за столом, если рядом расположить стулья сиденьем к столу.</RGK_MiniTableB.description>
@@ -112,19 +112,19 @@
   <WardrobeB.description>Хранит одежду внутри шкафа, как книги в книжном шкафу. Вкладка склада — фильтры и приоритеты; вкладка содержимого — изъятие. Не полочное хранение на полу.</WardrobeB.description>
 
 
-  <!-- 책장 -->
+  <!-- Bookshelf -->
 
   <GL_Bookshelf.label>книжный шкаф</GL_Bookshelf.label>
   <GL_Bookshelf.description>Книжный шкаф увеличивает скорость исследования при размещении рядом с исследовательским столом. На каждый исследовательский стол можно использовать максимум две книжные полки.</GL_Bookshelf.description>
 
 
-  <!-- 식기장 -->
+  <!-- Tableware cupboard -->
 
   <GL_Cupboard.label>посудный шкаф</GL_Cupboard.label>
   <GL_Cupboard.description>Шкаф для посуды увеличивает скорость готовки при размещении возле стола для приготовления пищи.</GL_Cupboard.description>
 
 
-  <!-- 식기선반 -->
+  <!-- Tableware shelf -->
 
   <GL_TablewareShelf.label>посудная полка</GL_TablewareShelf.label>
   <GL_TablewareShelf.description>Полка для посуды увеличивает скорость готовки при размещении возле стола для приготовления пищи.</GL_TablewareShelf.description>
@@ -133,49 +133,49 @@
   <RGK_Manger.description>Кормушка для животных, в которой можно хранить еду и сено.</RGK_Manger.description>
 
 
-  <!-- 선반 -->
+  <!-- Shelf -->
 
   <GL_Shelf.label>полка</GL_Shelf.label>
   <GL_Shelf.description>Полка для хранения разных вещей. Предметы, лежащие на ней, не испортятся даже на улице.</GL_Shelf.description>
 
 
-  <!-- 개밥그릇 -->
+  <!-- Dog bowl -->
 
   <RGK_DogBowl.label>миска</RGK_DogBowl.label>
   <RGK_DogBowl.description>Миска для животных, в которой можно хранить еду и сено.</RGK_DogBowl.description>
 
 
-  <!-- 보관함 -->
+  <!-- Locker -->
 
   <GL_Locker.label>сундук</GL_Locker.label>
   <GL_Locker.description>Сундук для хранения разных вещей. Предметы, хранящиеся в нем, не испортятся даже на улице. Также сундук предотвращает повреждение содержимого огнем.</GL_Locker.description>
 
 
-  <!-- 모조 화분 -->
+  <!-- Replica flower pot -->
 
   <RGK_Flower.label>искуственный цветок</RGK_Flower.label>
   <RGK_Flower.description>Искуственный цветок будет цвести вечно. Не требует ухода.</RGK_Flower.description>
-  <RGK_Flower_Blueprint.label>искуственный цветок (проект)</RGK_Flower_Blueprint.label>
-  <RGK_Flower_Blueprint_Install.label>искуственный цветок (проект)</RGK_Flower_Blueprint_Install.label>
-  <RGK_Flower_Frame.label>искуственный цветок (сборка)</RGK_Flower_Frame.label>
-  <RGK_Flower_Frame.description>Искуственный цветок будет цвести вечно. Не требует ухода.</RGK_Flower_Frame.description>
+  <Blueprint_RGK_Flower.label>искуственный цветок (проект)</Blueprint_RGK_Flower.label>
+  <Blueprint_Install_RGK_Flower.label>искуственный цветок (проект)</Blueprint_Install_RGK_Flower.label>
+  <Frame_RGK_Flower.label>искуственный цветок (сборка)</Frame_RGK_Flower.label>
+  <Frame_RGK_Flower.description>Искуственный цветок будет цвести вечно. Не требует ухода.</Frame_RGK_Flower.description>
 
   <RGK_Teaset.label>чайный сервиз</RGK_Teaset.label>
   <RGK_Teaset.description>Декоративный чайный сервиз. Красиво выглядит, но никогда не используется - владельцы его очень берегут.</RGK_Teaset.description>
-  <RGK_Teaset_Blueprint.label>чайный сервиз (проект)</RGK_Teaset_Blueprint.label>
-  <RGK_Teaset_Blueprint_Install.label>чайный сервиз (проект)</RGK_Teaset_Blueprint_Install.label>
-  <RGK_Teaset_Frame.label>чайный сервиз (сборка)</RGK_Teaset_Frame.label>
-  <RGK_Teaset_Frame.description>Декоративный чайный сервиз. Красиво выглядит, но никогда не используется - владельцы его очень берегут.</RGK_Teaset_Frame.description>
+  <Blueprint_RGK_Teaset.label>чайный сервиз (проект)</Blueprint_RGK_Teaset.label>
+  <Blueprint_Install_RGK_Teaset.label>чайный сервиз (проект)</Blueprint_Install_RGK_Teaset.label>
+  <Frame_RGK_Teaset.label>чайный сервиз (сборка)</Frame_RGK_Teaset.label>
+  <Frame_RGK_Teaset.description>Декоративный чайный сервиз. Красиво выглядит, но никогда не используется - владельцы его очень берегут.</Frame_RGK_Teaset.description>
 
 
-  <!-- 곰인형 -->
+  <!-- Teddy bear -->
 
   <GL_Teddy.label>мишка тедди</GL_Teddy.label>
   <GL_Teddy.description>Пушистый плюшевый медвежонок.</GL_Teddy.description>
-  <GL_Teddy_Blueprint.label>мишка тедди (проект)</GL_Teddy_Blueprint.label>
-  <GL_Teddy_Blueprint_Install.label>мишка тедди (проект)</GL_Teddy_Blueprint_Install.label>
-  <GL_Teddy_Frame.label>мишка тедди (сборка)</GL_Teddy_Frame.label>
-  <GL_Teddy_Frame.description>Пушистый плюшевый медвежонок.</GL_Teddy_Frame.description>
+  <Blueprint_GL_Teddy.label>мишка тедди (проект)</Blueprint_GL_Teddy.label>
+  <Blueprint_Install_GL_Teddy.label>мишка тедди (проект)</Blueprint_Install_GL_Teddy.label>
+  <Frame_GL_Teddy.label>мишка тедди (сборка)</Frame_GL_Teddy.label>
+  <Frame_GL_Teddy.description>Пушистый плюшевый медвежонок.</Frame_GL_Teddy.description>
 
 
 </LanguageData>

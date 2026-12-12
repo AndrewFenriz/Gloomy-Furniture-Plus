@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<!-- 울타리: ParentName은 ThingDef Name(abstract)만 유효 — Core Fence는 defName만 있어 부모 불가. BuildingBase + Core Fence와 동등 필드, 링크 Fences·연관 설치는 PenMarker+RGK_Door. -->
+	<!-- Fence: ParentName only accepts an abstract ThingDef Name; Core Fence only has a defName and cannot be used as a parent. Inherits from BuildingBase and declares fields matching Core Fence; links via Fences, with PenMarker and RGK_Door as related build commands. -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>RGK_WoodFence</defName>
 		<label>fence</label>
@@ -58,6 +58,8 @@
 		</statBases>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>5</costStuffCount>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -95,7 +97,7 @@
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
-	<!-- 울타리문: ParentName은 defName이 아니라 ThingDef Name(abstract)만 가능해 Core FenceGate는 부모로 지정 불가 → DoorBase + Core FenceGate와 동등 필드 명시. -->
+	<!-- Fence gate: ParentName accepts an abstract ThingDef Name, not a defName, so Core FenceGate cannot be used as a parent; inherits from DoorBase and declares fields matching Core FenceGate. -->
 	<ThingDef ParentName="DoorBase">
 		<defName>RGK_Door</defName>
 		<label>fence door</label>
@@ -121,6 +123,8 @@
 		<uiIconPath>Things/Building/Furniture/WoodFenceGate_icon</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>25</costStuffCount>
 		<costList>

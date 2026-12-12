@@ -26,6 +26,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>50</costStuffCount>
 		<uiIconScale>0.65</uiIconScale>
@@ -40,6 +42,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>3</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -73,7 +76,82 @@
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 		<designationCategory>OldStyleFurniture</designationCategory>
 	</ThingDef>
-	<!-- 옷장: 내부 ThingOwner 보관(책장 패턴). A/B는 텍스처만 다름 -->
+	<ThingDef ParentName="FurnitureWithQualityBase">
+		<defName>GL_WineRackMedium</defName>
+		<label>medium wine rack</label>
+		<description>A shelf that stores wine or alcohol, with a different design from the standard wine rack.</description>
+		<thingClass>Building_Storage</thingClass>
+		<graphicData>
+			<texPath>Things/Building/Furniture/GloomyFurniture/WineRackMedium</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(3,3)</drawSize>
+			<shaderType>CutoutComplex</shaderType>
+			<damageData>
+				<rectN>(0.25,0.234375,0.5,0.28125)</rectN>
+				<rectS>(0.25,0.234375,0.5,0.28125)</rectS>
+				<rectE>(0.28125,0.25,0.453125,0.25)</rectE>
+				<rectW>(0.28125,0.25,0.453125,0.25)</rectW>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Pawn</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>1</fillPercent>
+		<blockWeather>true</blockWeather>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<castEdgeShadows>true</castEdgeShadows>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>50</costStuffCount>
+		<uiIconScale>0.65</uiIconScale>
+		<uiIconOffset>(0, 0.15)</uiIconOffset>
+		<statBases>
+			<Beauty>12</Beauty>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Mass>8</Mass>
+			<WorkToBuild>3000</WorkToBuild>
+			<Flammability>1.0</Flammability>
+		</statBases>
+		<size>(1,1)</size>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<building>
+			<paintable>true</paintable>
+			<maxItemsInCell>3</maxItemsInCell>
+			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+			<fixedStorageSettings>
+				<filter>
+					<categories>
+						<li>Drugs</li>
+					</categories>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<priority>Important</priority>
+				<filter>
+					<categories></categories>
+					<thingDefs>
+						<li>Beer</li>
+					</thingDefs>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+		<inspectorTabs>
+			<li>ITab_Storage</li>
+		</inspectorTabs>
+		<designationHotKey>Misc5</designationHotKey>
+		<staticSunShadowHeight>0.2</staticSunShadowHeight>
+		<surfaceType>Item</surfaceType>
+		<canOverlapZones>false</canOverlapZones>
+		<researchPrerequisites>
+			<li>ComplexFurniture</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<designationCategory>OldStyleFurniture</designationCategory>
+	</ThingDef>
+	<!-- Wardrobe: stores items in an internal ThingOwner (bookcase pattern); A/B differ only in texture. -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>WardrobeA</defName>
 		<label>wardrobe</label>
@@ -102,6 +180,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>120</costStuffCount>
 		<statBases>
@@ -114,6 +194,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<storageGroupTag>GL_Wardrobe</storageGroupTag>
 			<maxItemsInCell>10</maxItemsInCell>
 			<blueprintClass>Blueprint_StorageWithRoomHighlight</blueprintClass>
@@ -190,6 +271,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>120</costStuffCount>
 		<statBases>
@@ -202,6 +285,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<storageGroupTag>GL_Wardrobe</storageGroupTag>
 			<maxItemsInCell>10</maxItemsInCell>
 			<blueprintClass>Blueprint_StorageWithRoomHighlight</blueprintClass>
@@ -250,7 +334,7 @@
 			</li>
 		</comps>
 	</ThingDef>
-	<!-- 책장: BookcaseBase의 바닐라 책 보관·독서 보너스 사용 -->
+	<!-- Bookshelf: uses vanilla book storage and reading bonuses from BookcaseBase. -->
 	<ThingDef ParentName="BookcaseBase">
 		<defName>GL_Bookshelf</defName>
 		<label>bookshelf</label>
@@ -284,9 +368,12 @@
 		</costList>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>150</costStuffCount>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>10</maxItemsInCell>
 		</building>
 		<comps>
@@ -309,7 +396,7 @@
 		</comps>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 	</ThingDef>
-	<!-- 식기장 -->
+	<!-- Tableware cupboard -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_Cupboard</defName>
 		<label>cupboard</label>
@@ -344,8 +431,13 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>120</costStuffCount>
+		<building>
+			<paintable>true</paintable>
+		</building>
 		<comps>
 			<li Class="CompProperties_Facility">
 				<statOffsets>
@@ -360,7 +452,7 @@
 		</placeWorkers>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 	</ThingDef>
-	<!-- 식기선반 -->
+	<!-- Tableware shelf -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_TablewareShelf</defName>
 		<label>tableware shelf</label>
@@ -401,6 +493,8 @@
 		</costList>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<comps>
@@ -419,6 +513,7 @@
 		<building>
 			<canPlaceOverWall>true</canPlaceOverWall>
 			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
 		</building>
 		<clearBuildingArea>false</clearBuildingArea>
 		<constructionSkillPrerequisite>7</constructionSkillPrerequisite>
@@ -439,6 +534,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>75</costStuffCount>
 		<statBases>
@@ -450,6 +547,7 @@
 		<size>(2,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>2</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -484,7 +582,7 @@
 		</researchPrerequisites>
 		<designationCategory>OldStyleFurniture</designationCategory>
 	</ThingDef>
-	<!-- 선반 -->
+	<!-- Shelf -->
 	<ThingDef ParentName="StorageShelfBase">
 		<defName>GL_Shelf</defName>
 		<label>shelf</label>
@@ -496,6 +594,8 @@
 		</graphicData>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<statBases>
@@ -508,6 +608,7 @@
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<defaultStorageSettings>
 				<priority>Important</priority>
 				<filter>
@@ -523,7 +624,7 @@
 			</li>
 		</comps>
 	</ThingDef>
-	<!-- 개밥그릇 -->
+	<!-- Dog bowl -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>RGK_DogBowl</defName>
 		<label>bowl</label>
@@ -538,6 +639,8 @@
 		<passability>Standable</passability>
 		<fillPercent>0.0</fillPercent>
 		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
 			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>30</costStuffCount>
@@ -550,6 +653,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<maxItemsInCell>3</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
@@ -574,7 +678,7 @@
 		<designationCategory>OldStyleFurniture</designationCategory>
 		<rotatable>false</rotatable>
 	</ThingDef>
-	<!-- 보관함 -->
+	<!-- Locker -->
 	<ThingDef ParentName="FurnitureWithQualityBase">
 		<defName>GL_Locker</defName>
 		<label>locker</label>
@@ -592,6 +696,8 @@
 		<castEdgeShadows>true</castEdgeShadows>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>60</costStuffCount>
 		<costList>
@@ -606,6 +712,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<paintable>true</paintable>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
 			<defaultStorageSettings>
@@ -630,5 +737,67 @@
 			<li>ComplexFurniture</li>
 		</researchPrerequisites>
 		<designationCategory>OldStyleFurniture</designationCategory>
+	</ThingDef>
+	<ThingDef ParentName="RGKFurnitureBase">
+		<defName>GL_Small_Shelf</defName>
+		<label>small shelf</label>
+		<description>A shelf for storing miscellaneous items. Items stored in this will not deteriorate, even if outside.</description>
+		<thingClass>Building_Storage</thingClass>
+		<graphicData>
+			<texPath>Things/Building/Furniture/GloomyFurniture/GL_Small_Shelf</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(1.5,2)</drawSize>
+		</graphicData>
+		<uiIconScale>0.7</uiIconScale>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.4</fillPercent>
+		<castEdgeShadows>true</castEdgeShadows>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>10</costStuffCount>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<Mass>4</Mass>
+			<WorkToBuild>250</WorkToBuild>
+			<Flammability>1</Flammability>
+		</statBases>
+		<size>(1,1)</size>
+		<defaultPlacingRot>North</defaultPlacingRot>
+		<building>
+			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+			<maxItemsInCell>3</maxItemsInCell>
+			<defaultStorageSettings>
+				<priority>Important</priority>
+				<filter>
+					<categories>
+						<li>Foods</li>
+						<li>Manufactured</li>
+						<li>ResourcesRaw</li>
+						<li>Items</li>
+						<li>Weapons</li>
+						<li>Apparel</li>
+						<li>BodyParts</li>
+					</categories>
+				</filter>
+			</defaultStorageSettings>
+			<relatedBuildCommands>
+				<li>GL_Shelf</li>
+			</relatedBuildCommands>
+			<paintable>true</paintable>
+		</building>
+		<inspectorTabs>
+			<li>ITab_Storage</li>
+		</inspectorTabs>
+		<staticSunShadowHeight>0.5</staticSunShadowHeight>
+		<surfaceType>Item</surfaceType>
+		<canOverlapZones>false</canOverlapZones>
+		<researchPrerequisites>
+			<li>ComplexFurniture</li>
+		</researchPrerequisites>
 	</ThingDef>
 </Defs>

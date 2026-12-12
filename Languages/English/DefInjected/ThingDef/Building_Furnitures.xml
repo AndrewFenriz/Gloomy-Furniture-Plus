@@ -16,7 +16,7 @@
   <RGK_bedDoubleB.description>A Celtic double-wide bed that fits two people.</RGK_bedDoubleB.description>
 
 
-  <!-- 레이스 더블 침대 -->
+  <!-- Lace double bed -->
 
   <GL_ClassyDoubleBed.label>classy double bed</GL_ClassyDoubleBed.label>
   <GL_ClassyDoubleBed.description>Elegant bed decorated with lace that fits two people. It is very comfortable and doesn't get disturbed during sleep.</GL_ClassyDoubleBed.description>
@@ -55,13 +55,13 @@
   <RGKDiningChair.description>A comfortable and attractive chair. Can be used at tables, work stations, and elsewhere.</RGKDiningChair.description>
 
 
-  <!-- 공원벤치 -->
+  <!-- Park bench -->
 
   <GL_Bench.label>bench</GL_Bench.label>
   <GL_Bench.description>It's a park bench chair. Couples can't sit here.</GL_Bench.description>
 
 
-  <!-- 테이블들 -->
+  <!-- Tables -->
 
   <RGK_TableA.label>table (2x2)</RGK_TableA.label>
   <RGK_TableA.description>People eat off tables when chairs are placed facing them.</RGK_TableA.description>
@@ -88,13 +88,13 @@
   <RGK_TableH.description>People eat off tables when chairs are placed facing them.</RGK_TableH.description>
 
 
-  <!-- 미니 테이블 -->
+  <!-- Mini table -->
 
   <RGK_MiniTableA.label>mini table</RGK_MiniTableA.label>
   <RGK_MiniTableA.description>People eat off tables when chairs are placed facing them.</RGK_MiniTableA.description>
 
 
-  <!-- 천덮힌 미니 -->
+  <!-- Cloth-covered mini table -->
 
   <RGK_MiniTableB.label>Mini table</RGK_MiniTableB.label>
   <RGK_MiniTableB.description>People eat off tables when chairs are placed facing them.</RGK_MiniTableB.description>
@@ -112,19 +112,19 @@
   <WardrobeB.description>Stores apparel inside the cabinet like books in a bookcase. Use the storage tab for filters and priorities; open the contents tab to eject items. Not a ground-stack shelf.</WardrobeB.description>
 
 
-  <!-- 책장 -->
+  <!-- Bookshelf -->
 
   <GL_Bookshelf.label>bookshelf</GL_Bookshelf.label>
   <GL_Bookshelf.description>Increases research speed when placed near research table. Each research bench can  use two bookshelf.</GL_Bookshelf.description>
 
 
-  <!-- 식기장 -->
+  <!-- Tableware cupboard -->
 
   <GL_Cupboard.label>cupboard</GL_Cupboard.label>
   <GL_Cupboard.description>A shelf for Tableware. Increases Cook speed when placed near fueled stove table.</GL_Cupboard.description>
 
 
-  <!-- 식기선반 -->
+  <!-- Tableware shelf -->
 
   <GL_TablewareShelf.label>tableware shelf</GL_TablewareShelf.label>
   <GL_TablewareShelf.description>A shelf for Tableware. Increases Cook speed when placed near fueled stove table.</GL_TablewareShelf.description>
@@ -133,49 +133,49 @@
   <RGK_Manger.description>It's a cask for animals. You can store food and hay.</RGK_Manger.description>
 
 
-  <!-- 선반 -->
+  <!-- Shelf -->
 
   <GL_Shelf.label>shelf</GL_Shelf.label>
   <GL_Shelf.description>A shelf for storing miscellaneous items. Items stored in this will not deteriorate, even if outside.</GL_Shelf.description>
 
 
-  <!-- 개밥그릇 -->
+  <!-- Dog bowl -->
 
   <RGK_DogBowl.label>bowl</RGK_DogBowl.label>
   <RGK_DogBowl.description>It's a cask for animals. You can store food and hay.</RGK_DogBowl.description>
 
 
-  <!-- 보관함 -->
+  <!-- Locker -->
 
   <GL_Locker.label>locker</GL_Locker.label>
   <GL_Locker.description>A locker for storing miscellaneous items. Items stored in this will not deteriorate, even if outside. Also it prevents the contents from being damaged by fire.</GL_Locker.description>
 
 
-  <!-- 모조 화분 -->
+  <!-- Replica flower pot -->
 
   <RGK_Flower.label>replica flower</RGK_Flower.label>
   <RGK_Flower.description>It's a flowerpot replica. It'll be in bloom forever.</RGK_Flower.description>
-  <RGK_Flower_Blueprint.label>replica flower (blueprint)</RGK_Flower_Blueprint.label>
-  <RGK_Flower_Blueprint_Install.label>replica flower (blueprint)</RGK_Flower_Blueprint_Install.label>
-  <RGK_Flower_Frame.label>replica flower (building)</RGK_Flower_Frame.label>
-  <RGK_Flower_Frame.description>It's a flowerpot replica. It'll be in bloom forever.</RGK_Flower_Frame.description>
+  <Blueprint_RGK_Flower.label>replica flower (blueprint)</Blueprint_RGK_Flower.label>
+  <Blueprint_Install_RGK_Flower.label>replica flower (blueprint)</Blueprint_Install_RGK_Flower.label>
+  <Frame_RGK_Flower.label>replica flower (building)</Frame_RGK_Flower.label>
+  <Frame_RGK_Flower.description>It's a flowerpot replica. It'll be in bloom forever.</Frame_RGK_Flower.description>
 
   <RGK_Teaset.label>tea set</RGK_Teaset.label>
   <RGK_Teaset.description>This is a set of decorative teas. It looks like a luxury, and it's a shame to use it.</RGK_Teaset.description>
-  <RGK_Teaset_Blueprint.label>tea set (blueprint)</RGK_Teaset_Blueprint.label>
-  <RGK_Teaset_Blueprint_Install.label>tea set (blueprint)</RGK_Teaset_Blueprint_Install.label>
-  <RGK_Teaset_Frame.label>tea set (building)</RGK_Teaset_Frame.label>
-  <RGK_Teaset_Frame.description>This is a set of decorative teas. It looks like a luxury, and it's a shame to use it.</RGK_Teaset_Frame.description>
+  <Blueprint_RGK_Teaset.label>tea set (blueprint)</Blueprint_RGK_Teaset.label>
+  <Blueprint_Install_RGK_Teaset.label>tea set (blueprint)</Blueprint_Install_RGK_Teaset.label>
+  <Frame_RGK_Teaset.label>tea set (building)</Frame_RGK_Teaset.label>
+  <Frame_RGK_Teaset.description>This is a set of decorative teas. It looks like a luxury, and it's a shame to use it.</Frame_RGK_Teaset.description>
 
 
-  <!-- 곰인형 -->
+  <!-- Teddy bear -->
 
   <GL_Teddy.label>teddy bear</GL_Teddy.label>
   <GL_Teddy.description>It is a fluffy teddy bear.</GL_Teddy.description>
-  <GL_Teddy_Blueprint.label>teddy bear (blueprint)</GL_Teddy_Blueprint.label>
-  <GL_Teddy_Blueprint_Install.label>teddy bear (blueprint)</GL_Teddy_Blueprint_Install.label>
-  <GL_Teddy_Frame.label>teddy bear (building)</GL_Teddy_Frame.label>
-  <GL_Teddy_Frame.description>It is a fluffy teddy bear.</GL_Teddy_Frame.description>
+  <Blueprint_GL_Teddy.label>teddy bear (blueprint)</Blueprint_GL_Teddy.label>
+  <Blueprint_Install_GL_Teddy.label>teddy bear (blueprint)</Blueprint_Install_GL_Teddy.label>
+  <Frame_GL_Teddy.label>teddy bear (building)</Frame_GL_Teddy.label>
+  <Frame_GL_Teddy.description>It is a fluffy teddy bear.</Frame_GL_Teddy.description>
 
 
 </LanguageData>

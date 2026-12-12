@@ -16,34 +16,14 @@
   <RGK_FireplaceE_Frame.description>It's a warm fireplace that warms the room. Works as electricity.</RGK_FireplaceE_Frame.description>
 
 
-  <!-- Lamp -->
+  <!-- Miner's lantern -->
 
-  <RGK_lamp.label>lamp</RGK_lamp.label>
-  <RGK_lamp.description>It's a small lamp. I think I can use it safely even when it rains.</RGK_lamp.description>
-  <RGK_lamp_Blueprint.label>Lamp (blueprint)</RGK_lamp_Blueprint.label>
-  <RGK_lamp_Blueprint_Install.label>Lamp (blueprint)</RGK_lamp_Blueprint_Install.label>
-  <RGK_lamp_Frame.label>Lamp (building)</RGK_lamp_Frame.label>
-  <RGK_lamp_Frame.description>It's a small lamp. I think I can use it safely even when it rains.</RGK_lamp_Frame.description>
-
-
-  <!-- Lamp M -->
-
-  <RGK_LampM.label>lamp M</RGK_LampM.label>
-  <RGK_LampM.description>It's a small lamp. I think I can use it safely even when it rains.</RGK_LampM.description>
-  <RGK_LampM_Blueprint.label>Lamp M (blueprint)</RGK_LampM_Blueprint.label>
-  <RGK_LampM_Blueprint_Install.label>Lamp M (blueprint)</RGK_LampM_Blueprint_Install.label>
-  <RGK_LampM_Frame.label>Lamp M (building)</RGK_LampM_Frame.label>
-  <RGK_LampM_Frame.description>It's a small lamp. I think I can use it safely even when it rains.</RGK_LampM_Frame.description>
-
-
-  <!-- Lamp E -->
-
-  <RGK_lampE.label>lamp E</RGK_lampE.label>
-  <RGK_lampE.description>It's a small lamp. I think I can use it safely even when it rains. Works as electricity.</RGK_lampE.description>
-  <RGK_lampE_Blueprint.label>Lamp E (blueprint)</RGK_lampE_Blueprint.label>
-  <RGK_lampE_Blueprint_Install.label>Lamp E (blueprint)</RGK_lampE_Blueprint_Install.label>
-  <RGK_lampE_Frame.label>Lamp E (building)</RGK_lampE_Frame.label>
-  <RGK_lampE_Frame.description>It's a small lamp. I think I can use it safely even when it rains. Works as electricity.</RGK_lampE_Frame.description>
+  <RGK_LampM.label>Miner's lantern</RGK_LampM.label>
+  <RGK_LampM.description>A fuel-powered lantern that lights the way in the dark.</RGK_LampM.description>
+  <RGK_LampM_Blueprint.label>Miner's lantern (blueprint)</RGK_LampM_Blueprint.label>
+  <RGK_LampM_Blueprint_Install.label>Miner's lantern (blueprint)</RGK_LampM_Blueprint_Install.label>
+  <RGK_LampM_Frame.label>Miner's lantern (building)</RGK_LampM_Frame.label>
+  <RGK_LampM_Frame.description>A fuel-powered lantern that lights the way in the dark.</RGK_LampM_Frame.description>
 
 
   <!-- Street Lamp -->
@@ -76,7 +56,7 @@
   <RGK_Street_Lamp_SevenE_Frame.description>It's a street lamp. It lights the way in the dark. Works as electricity.</RGK_Street_Lamp_SevenE_Frame.description>
 
 
-  <!-- 랜턴 -->
+  <!-- Lantern -->
 
   <GL_Wall_Lamp.label>wall lamp</GL_Wall_Lamp.label>
   <GL_Wall_Lamp.description>A light fixture designed to be mounted on a wall.</GL_Wall_Lamp.description>

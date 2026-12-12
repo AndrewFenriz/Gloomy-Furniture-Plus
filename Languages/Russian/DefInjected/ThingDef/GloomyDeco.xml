@@ -85,8 +85,4 @@
 	<Blueprint_GloomyDeco_Boat.label>Лодка (чертёж)</Blueprint_GloomyDeco_Boat.label>
 	<Frame_GloomyDeco_Boat.label>Лодка (каркас)</Frame_GloomyDeco_Boat.label>
 	<Frame_GloomyDeco_Boat.description>Лодка, которая отлично держится на воде. Почему бы не помедитировать на спокойной воде вдали от этого мира боли и безнадёжности?</Frame_GloomyDeco_Boat.description>
-	<GloomyDeco_JobDriver_CleaningTrashCan.reportString>очищает TargetA.</GloomyDeco_JobDriver_CleaningTrashCan.reportString>
-	<GloomyDeco_CleaningTrashCan.label>Очистка мусорной корзины</GloomyDeco_CleaningTrashCan.label>
-	<GloomyDeco_CleaningTrashCan.verb>очистить</GloomyDeco_CleaningTrashCan.verb>
-	<GloomyDeco_CleaningTrashCan.gerund>очищая</GloomyDeco_CleaningTrashCan.gerund>
 </LanguageData>

@@ -31,7 +31,7 @@ public class Building_GloomyDecoWindmill : Building
         wingMaterial ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/GloomyDeco/Outdoor/Windmill_Wing",
             ShaderDatabase.CutoutComplex, Vector2.zero, DrawColor).MatSingle;
 
-        Graphics.DrawMesh(mesh, drawLoc + FixedOffset, Tilt * GenMath.ToQuat(-rotation), wingMaterial, 0);
+        Graphics.DrawMesh(mesh, drawLoc + FixedOffset, Tilt * Quaternion.Euler(0f, 0f, -rotation), wingMaterial, 0);
     }
 
     public override void ExposeData()

@@ -85,8 +85,4 @@
 	<Blueprint_GloomyDeco_Boat.label>古いボート(設計)</Blueprint_GloomyDeco_Boat.label>
 	<Frame_GloomyDeco_Boat.label>古いボート(施行)</Frame_GloomyDeco_Boat.label>
 	<Frame_GloomyDeco_Boat.description>水に浮くことができる渡し舟です。暴力や苦痛や絶望に満ちたリムワールドでも、少し時間を作って穏やかな水面の上でリラックスするのはどうでしょうか？</Frame_GloomyDeco_Boat.description>
-	<GloomyDeco_JobDriver_CleaningTrashCan.reportString>TargetA を掃除している。</GloomyDeco_JobDriver_CleaningTrashCan.reportString>
-	<GloomyDeco_CleaningTrashCan.label>ゴミ箱を掃除</GloomyDeco_CleaningTrashCan.label>
-	<GloomyDeco_CleaningTrashCan.verb>掃除</GloomyDeco_CleaningTrashCan.verb>
-	<GloomyDeco_CleaningTrashCan.gerund>を掃除する</GloomyDeco_CleaningTrashCan.gerund>
 </LanguageData>

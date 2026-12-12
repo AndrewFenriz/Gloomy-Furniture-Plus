@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<!-- 테이블들 -->
+	<!-- Tables -->
 	<ThingDef ParentName="RGKTableBase">
 		<defName>RGK_TableA</defName>
 		<label>table (2x2)</label>
@@ -306,7 +306,7 @@
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
 		<designationHotKey>Misc4</designationHotKey>
 	</ThingDef>
-	<!-- 미니 테이블 -->
+	<!-- Mini table -->
 	<ThingDef ParentName="RGKTableBase">
 		<defName>RGK_MiniTableA</defName>
 		<label>mini table</label>
@@ -338,7 +338,7 @@
 		<rotatable>false</rotatable>
 		<designationHotKey>Misc4</designationHotKey>
 	</ThingDef>
-	<!-- 천덮힌 미니 -->
+	<!-- Cloth-covered mini table -->
 	<ThingDef ParentName="RGKTableBase">
 		<defName>RGK_MiniTableB</defName>
 		<label>mini table</label>

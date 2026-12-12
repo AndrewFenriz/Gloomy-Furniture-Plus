@@ -15,11 +15,12 @@
 		</statBases>
 	</ThingDef>
 
-	<!-- Core Wall relatedBuildCommands 기준. 수동문만 모드 문(RGK_DoorOld)으로, 자동문·기타는 바닐라 유지. -->
+	<!-- Uses Core Wall relatedBuildCommands as a baseline. Adds the mod's manual and automatic doors while keeping the remaining vanilla doors. -->
 	<ThingDef Abstract="True" Name="Gloomy_WallRelatedCommandsLayer" ParentName="BuildingBase">
 		<building>
 			<relatedBuildCommands>
 				<li>RGK_DoorOld</li>
+				<li>RGK_AutodoorOld</li>
 				<li>Autodoor</li>
 				<li>OrnateDoor</li>
 				<li MayRequire="Ludeon.RimWorld.Anomaly">SecurityDoor</li>
@@ -33,6 +34,7 @@
 		<building>
 			<relatedBuildCommands>
 				<li>RGK_DoorOld</li>
+				<li>RGK_AutodoorOld</li>
 				<li>Autodoor</li>
 				<li>OrnateDoor</li>
 				<li MayRequire="Ludeon.RimWorld.Anomaly">SecurityDoor</li>
@@ -41,10 +43,10 @@
 				<li>Vent</li>
 			</relatedBuildCommands>
 		</building>
-		<!-- 1.6: 벽형 설계 드로우(직선 드래그 등) — placingDraggableDimensions 필드 없음 -->
+		<!-- 1.6: wall-style designator drawing (e.g. straight-line drag); no placingDraggableDimensions field. -->
 		<drawStyleCategory>Walls</drawStyleCategory>
 	</ThingDef>
-	<!--벽-->
+	<!-- Wall -->
 	<ThingDef ParentName="Gloomy_WallRelatedCommandsLayer">
 		<defName>RGK_Wall</defName>
 		<label>wall</label>
@@ -136,7 +138,7 @@
 		</damageMultipliers>
 	</ThingDef>
 
-	<!-- 신규 벽 -->
+	<!-- New wall -->
 	<ThingDef ParentName="Gloomy_WallRelatedCommandsLayer">
 		<defName>GL_Wall</defName>
 		<label>wall</label>
@@ -232,7 +234,7 @@
 		</damageMultipliers>
 	</ThingDef>
 
-	<!-- 환풍벽 -->
+	<!-- Vent wall -->
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>RGK_VentWall</defName>
 		<label>vent wall</label>
@@ -268,6 +270,8 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>5</costStuffCount>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -291,6 +295,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -310,7 +315,7 @@
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
-	<!-- 신규 환풍벽 -->	
+	<!-- New vent wall -->	
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>GL_VentWall</defName>
 		<label>vent wall</label>
@@ -370,6 +375,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/VentWall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -408,6 +414,7 @@
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<building>
 			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
 		</building>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<rotatable>true</rotatable>
@@ -418,7 +425,7 @@
 		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
 
-	<!-- 창문 -->
+	<!-- Window -->
 	<ThingDef Name="WallWindow" ParentName="WallWindowBase">
 		<defName>RGK_window</defName>
 		<label>window</label>
@@ -473,6 +480,8 @@
 		</statBases>
 		<stuffCategories>
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>10</costStuffCount>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -494,6 +503,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -506,7 +516,7 @@
 		<designationHotKey>Misc3</designationHotKey>
 	</ThingDef>
 
-	<!-- 신규 창문 -->
+	<!-- New window -->
 	<ThingDef ParentName="Gloomy_RKGFenceWallRelatedCommands">
 		<defName>GL_WindowWall</defName>
 		<label>window wall</label>
@@ -564,6 +574,7 @@
 		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<building>
+			<paintable>true</paintable>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
@@ -577,7 +588,7 @@
 	</ThingDef>
 
 	<!-- 2018 12 10 -->
-	<!-- 꽃벽 -->
+	<!-- Flower wall -->
 	<ThingDef ParentName="Gloomy_WallRelatedCommandsLayer">
 		<defName>GL_FlowerWall</defName>
 		<label>Flower wall</label>
@@ -630,6 +641,7 @@
 		<blockLight>false</blockLight>
 		<canOverlapZones>false</canOverlapZones>
 		<building>
+			<paintable>true</paintable>
 			<isInert>true</isInert>
 			<blueprintGraphicData>
 				<texPath>Things/Building/Linked/GloomyFurniture/Wall_Blueprint_Atlas</texPath>
@@ -640,7 +652,7 @@
 	</ThingDef>
 
 		
-	<!-- 올드스타일 문 -->
+	<!-- Old-style door -->
 	<ThingDef ParentName="DoorBase">
 		<defName>RGK_DoorOld</defName>
 		<label>antique door</label>
@@ -659,6 +671,8 @@
 		<uiIconPath>Things/Building/Furniture/DoorOld_MenuIcon</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>
 		<designationHotKey>Misc12</designationHotKey>
@@ -666,17 +680,64 @@
 			<blueprintGraphicData>
 				<texPath>Things/Building/Furniture/DoorOld_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
+			<paintable>true</paintable>
 		</building>
 		<designationCategory>GloomyConstruction</designationCategory>
 	</ThingDef>
-
-	<!-- 문틀 -->
+	<ThingDef ParentName="DoorBase">
+		<defName>RGK_AutodoorOld</defName>
+		<label>antique autodoor</label>
+		<description>Divides rooms. Powered operation allows people to move through the door without slowing down.</description>
+		<thingClass>Building_Door</thingClass>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Furniture/DoorOld_Mover</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Furniture/DoorOld_MenuIcon</uiIconPath>
+		<stuffCategories Inherit="False">
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<Steel>40</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<costStuffCount>45</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>50</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Breakdownable" />
+			<li Class="CompProperties_Styleable" />
+		</comps>
+		<designationHotKey>Misc12</designationHotKey>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Furniture/DoorOld_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+			<paintable>true</paintable>
+		</building>
+		<researchPrerequisites>
+			<li>Autodoors</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<designationCategory>GloomyConstruction</designationCategory>
+	</ThingDef>
+	<!-- Door frame -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>GL_DoorFrame</defName>
 		<label>door frame</label>
 		<description>It is a frame to decorate the door.</description>
 		<thingClass>Building</thingClass>
-		<altitudeLayer>PawnUnused</altitudeLayer>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
 		<statBases>
 			<MaxHitPoints>180</MaxHitPoints>
 			<WorkToBuild>2200</WorkToBuild>
@@ -687,6 +748,7 @@
 		<graphicData>
 			<texPath>Things/Building/Furniture/GloomyFurniture/DoorFrame</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
 			<linkFlags>
 				<li>Wall</li>
 				<li>Rock</li>
@@ -698,6 +760,8 @@
 		<uiIconPath>Things/Building/Furniture/GloomyFurniture/DoorFrame_south</uiIconPath>
 		<stuffCategories Inherit="False">
 			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>45</costStuffCount>		
 		<placeWorkers>
@@ -713,6 +777,7 @@
 		<tradeability>None</tradeability>
 		<building>
 			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
 		</building>
 	</ThingDef>
 </Defs>

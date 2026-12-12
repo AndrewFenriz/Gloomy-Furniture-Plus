@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<!-- 글루미 벽랜턴: LampBase 계승. 바닐라 WallLamp와 동일한 벽부착·미니파이·building 블록; GlowRadius는 placeWorkers Inherit=False로 제거. 글루미 전용: 메뉴/드롭다운/재료·스탯·연구·연료형. -->
+	<!-- Gloomy wall lamp: inherits from LampBase. Uses the same wall attachment, minification, and building block as vanilla WallLamp; PlaceWorker_GlowRadius is omitted via placeWorkers Inherit="False". Gloomy-specific settings include the menu, dropdown, materials, stats, research, and fuel type. -->
 	<ThingDef Abstract="True" Name="WallLightBase" ParentName="LampBase">
 		<researchPrerequisites Inherit="False" />
 		<minifiedDef>MinifiedThing</minifiedDef>
@@ -34,7 +34,7 @@
 		<uiIconScale>1.5</uiIconScale>
 	</ThingDef>
 
-	<!-- 랜턴 (연료) -->
+	<!-- Fuel-powered lantern -->
 	<ThingDef ParentName="WallLightBase">
 		<defName>GL_Wall_Lamp</defName>
 		<label>wall lamp</label>
