@@ -56,8 +56,8 @@ public class CompGloomyDecoSign : ThingComp
             comp = this,
             thingDefs = AllowedThingDefs(),
             thingDef = thingDef,
-            defaultLabel = Translator.Translate("GD_SelectCropLabel"),
-            defaultDesc = Translator.Translate("GD_SelectCropDesc"),
+            defaultLabel = "GD_SelectCropLabel".Translate(),
+            defaultDesc = "GD_SelectCropDesc".Translate(),
             icon = SelectCropIcon
         };
     }

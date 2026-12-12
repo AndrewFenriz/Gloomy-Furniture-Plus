@@ -68,7 +68,7 @@ public class Window_GloomyDecoSign : Window
             TooltipHandler.TipRegion(buttonRect, $"{def.LabelCap}\n{def.description}");
             if (Widgets.ButtonImage(buttonRect, def.uiIcon, def.graphic.Color, true))
             {
-                SoundStarter.PlayOneShotOnCamera(SoundDefOf.Mouseover_Command, null);
+                SoundDefOf.Mouseover_Command.PlayOneShotOnCamera(null);
                 thingDef = def;
             }
         }

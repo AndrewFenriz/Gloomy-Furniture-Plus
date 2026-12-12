@@ -16,12 +16,12 @@ public class WorkGiver_CleanGloomyDecoTrashCan : WorkGiver_Scanner
     public override bool HasJobOnThing(Pawn pawn, Thing thing, bool forced = false)
     {
         var comp = thing.TryGetComp<CompGloomyDecoTrashCan>();
-        if (comp == null || (!comp.NeedCleaning && !forced) || ForbidUtility.IsForbidden(thing, pawn))
+        if (comp == null || (!comp.NeedCleaning && !forced) || thing.IsForbidden(pawn))
         {
             return false;
         }
 
-        if (!ReservationUtility.CanReserve(pawn, thing, 1, -1, null, forced) || thing.Faction != pawn.Faction)
+        if (!pawn.CanReserve(thing, 1, -1, null, forced) || thing.Faction != pawn.Faction)
         {
             return false;
         }
