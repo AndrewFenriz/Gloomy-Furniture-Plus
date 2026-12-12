@@ -1,9 +1,9 @@
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
-internal class CompProperties_SecondLayerOnOffable : CompProperties
+public class CompProperties_SecondLayerOnOffable : CompProperties
 {
     public GraphicData graphicDataOn;
 
@@ -19,7 +19,7 @@ internal class CompProperties_SecondLayerOnOffable : CompProperties
     }
 }
 
-internal class CompSecondLayerOnOffable : ThingComp
+public class CompSecondLayerOnOffable : ThingComp
 {
     public CompRefuelable refuelableComp;
 

@@ -1,6 +1,6 @@
 using Verse;
 
-namespace Gloomylynx.Placement;
+namespace GloomyFurniturePlus.Placement;
 
 public class PlaceWorker_WallAttachmentNearby : PlaceWorker
 {
@@ -30,7 +30,9 @@ public class PlaceWorker_WallAttachmentNearby : PlaceWorker
             }
 
             if ((!c.InNoBuildEdgeArea(map) && !addonTarget.InNoBuildEdgeArea(map)) || DebugSettings.godMode)
+            {
                 continue;
+            }
 
             result = "TooCloseToMapEdge".Translate();
             isInBound = false;

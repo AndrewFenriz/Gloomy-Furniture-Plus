@@ -5,7 +5,7 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 public class CompGloomyDecoMailbox : ThingComp
 {
@@ -29,8 +29,8 @@ public class CompGloomyDecoMailbox : ThingComp
     {
         return new Command_Action
         {
-            defaultLabel = Translator.Translate(labelKey),
-            defaultDesc = Translator.Translate(descriptionKey),
+            defaultLabel = labelKey.Translate(),
+            defaultDesc = descriptionKey.Translate(),
             icon = ContentFinder<Texture2D>.Get(iconPath),
             action = () => ClearLetters(letterDef)
         };
@@ -38,7 +38,7 @@ public class CompGloomyDecoMailbox : ThingComp
 
     private static void ClearLetters(LetterDef letterDef)
     {
-        SoundStarter.PlayOneShotOnCamera(SoundDefOf.CommsWindow_Close, null);
+        SoundDefOf.CommsWindow_Close.PlayOneShotOnCamera(null);
         var letters = Find.LetterStack.LettersListForReading
             .Where(letter => letterDef == null || letter.def == letterDef)
             .ToList();

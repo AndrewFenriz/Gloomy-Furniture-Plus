@@ -77,7 +77,7 @@
 					<xpath>Defs/ThingDef[defName="Drape"]</xpath>
 					<value>
 						<comps>
-							<li Class="Gloomylynx.Components.CompProperties_SecondLayerFollow">
+							<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayerFollow">
 								<graphicData>
 									<texPath>Things/Building/Furniture/Drape_back</texPath>
 									<graphicClass>Graphic_Multi</graphicClass>

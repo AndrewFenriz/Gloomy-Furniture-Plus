@@ -4,7 +4,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Buildings;
+namespace GloomyFurniturePlus.Buildings;
 
 public class Building_GloomyWardrobe : Building, IThingHolderEvents<Apparel>, IHaulEnroute,
     IStorageGroupMember, IHaulDestination, IHaulSource, IApparelSource,
@@ -119,15 +119,18 @@ public class Building_GloomyWardrobe : Building, IThingHolderEvents<Apparel>, IH
     {
         get
         {
-            if (!(cachedBeauty < 0f)) return cachedBeauty - 0.001f;
+            if (!(cachedBeauty < 0f))
+            {
+                return cachedBeauty - 0.001f;
+            }
+
             var outdoors = this.GetRoom().PsychologicallyOutdoors;
             cachedBeauty = HeldApparel.Aggregate(0f, (b, a) => b + a.GetBeauty(outdoors));
             return cachedBeauty - 0.001f;
         }
     }
 
-    string IBeautyContainer.BeautyOffsetExplanation =>
-        string.Format("{0}: {1}", "ContainedApparelBeauty".Translate(), BeautyOffset.ToStringWithSign());
+    string IBeautyContainer.BeautyOffsetExplanation => $"{"ContainedApparelBeauty".Translate()}: {BeautyOffset.ToStringWithSign()}";
 
     public void Notify_ItemAdded(Apparel item)
     {
@@ -149,7 +152,9 @@ public class Building_GloomyWardrobe : Building, IThingHolderEvents<Apparel>, IH
     {
         base.SpawnSetup(map, respawningAfterLoad);
         if (storageGroup == null || map == storageGroup.Map)
+        {
             return;
+        }
 
         var storeSettings = storageGroup.GetStoreSettings();
         storageGroup.RemoveMember(this);
@@ -209,7 +214,7 @@ public class Building_GloomyWardrobe : Building, IThingHolderEvents<Apparel>, IH
         }
         if (storageGroup != null)
         {
-            text += string.Format("{0}: {1} ", "StorageGroupLabel".Translate(), storageGroup.RenamableLabel.CapitalizeFirst());
+            text += $"{"StorageGroupLabel".Translate()}: {storageGroup.RenamableLabel.CapitalizeFirst()} ";
             if (storageGroup.MemberCount > 1)
             {
                 text += "(" + "NumBuildings".Translate(storageGroup.MemberCount).CapitalizeFirst() + ")\n";

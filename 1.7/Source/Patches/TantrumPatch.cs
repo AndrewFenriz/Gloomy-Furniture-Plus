@@ -1,10 +1,10 @@
 using System;
-using Gloomylynx.Buildings;
+using GloomyFurniturePlus.Buildings;
 using HarmonyLib;
 using Verse;
 using Verse.AI;
 
-namespace Gloomylynx.Patches;
+namespace GloomyFurniturePlus.Patches;
 
 [StaticConstructorOnStartup]
 public static class TantrumPatch
@@ -13,7 +13,7 @@ public static class TantrumPatch
 
     static TantrumPatch()
     {
-        var harmonyInstance = new Harmony("com.Gloomylynx.rimworld.mod");
+        var harmonyInstance = new Harmony("com.GloomyFurniturePlus.rimworld.mod");
         harmonyInstance.Patch(
             AccessTools.Method(typeof(TantrumMentalStateUtility), "CanSmash"),
             null,

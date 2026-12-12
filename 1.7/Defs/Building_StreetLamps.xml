@@ -208,8 +208,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
+			<li Class="GloomyFurniturePlus.Components.CompProperties_FireOverlayRotatable">
+				<compClass>GloomyFurniturePlus.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.2</fireSize>
 				<offset>(0,0,0.45)</offset>
 			</li>
@@ -290,8 +290,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
+			<li Class="GloomyFurniturePlus.Components.CompProperties_FireOverlayRotatable">
+				<compClass>GloomyFurniturePlus.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.2</fireSize>
 				<offset>(0,0,0.45)</offset>
 			</li>

@@ -1,9 +1,9 @@
-using Gloomylynx.Components;
+using GloomyFurniturePlus.Components;
 using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Buildings;
+namespace GloomyFurniturePlus.Buildings;
 
 public class Building_GloomyBookshelf : Building_Bookcase
 {
@@ -48,7 +48,9 @@ public class Building_GloomyBookshelf : Building_Bookcase
         var rowShift = secondRow ? p.secondFloorOffset : Vector3.zero;
 
         if (!p.matchVanillaBookcaseMetrics)
+        {
             return drawLoc + p.bookOriginOffset + (p.bookAlongStep * slotInRow) + rowShift;
+        }
 
         var rot = Rotation.Rotated(RotationDirection.Counterclockwise);
         var num = p.EffectiveSpacingAlong();

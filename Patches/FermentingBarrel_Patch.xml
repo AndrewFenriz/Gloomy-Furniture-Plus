@@ -11,7 +11,7 @@
 				<xpath>*/ThingDef[defName="FermentingBarrel"]/graphicData</xpath>
 				<value>
 					<graphicData>
-						<texPath>Things/Building/Furniture/RGK_orcB</texPath>
+						<texPath>Things/Building/Furniture/GloomyFurniture/orcB</texPath>
 						<graphicClass>Graphic_Multi</graphicClass>
 						<shaderType>CutoutComplex</shaderType>
 						<damageData>
@@ -54,13 +54,13 @@
 				<match Class="PatchOperationReplace">
 					<xpath>*/ThingDef[defName="FermentingBarrel"]/uiIconPath</xpath>
 					<value>
-						<uiIconPath>Things/Building/Furniture/RGK_orcB_east</uiIconPath>
+						<uiIconPath>Things/Building/Furniture/GloomyFurniture/orcB_east</uiIconPath>
 					</value>
 				</match>
 				<nomatch Class="PatchOperationAdd">
 					<xpath>*/ThingDef[defName="FermentingBarrel"]</xpath>
 					<value>
-						<uiIconPath>Things/Building/Furniture/RGK_orcB_east</uiIconPath>
+						<uiIconPath>Things/Building/Furniture/GloomyFurniture/orcB_east</uiIconPath>
 					</value>
 				</nomatch>
 			</li>
@@ -83,7 +83,7 @@
 					<xpath>*/ThingDef[defName="FermentingBarrel"]/graphicData</xpath>
 					<value>
 						<graphicData>
-							<texPath>Things/Building/Furniture/RGK_orcB</texPath>
+ 						<texPath>Things/Building/Furniture/GloomyFurniture/orcB</texPath>
 							<graphicClass>Graphic_Multi</graphicClass>
 							<shaderType>CutoutComplex</shaderType>
 							<damageData>
@@ -104,7 +104,7 @@
 					<xpath>Defs/ThingDef[defName = "VG_LargeFermentingBarrel"]/graphicData</xpath>
 					<value>
 						<graphicData>
-							<texPath>Things/Building/Furniture/RGK_orcB</texPath>
+ 						<texPath>Things/Building/Furniture/GloomyFurniture/orcB</texPath>
 							<graphicClass>Graphic_Multi</graphicClass>
 							<shaderType>CutoutComplex</shaderType>
 							<damageData>
@@ -140,13 +140,13 @@
 					<match Class="PatchOperationReplace">
 						<xpath>*/ThingDef[defName="VG_LargeFermentingBarrel"]/uiIconPath</xpath>
 						<value>
-							<uiIconPath>Things/Building/Furniture/RGK_orcB_east</uiIconPath>
+							<uiIconPath>Things/Building/Furniture/GloomyFurniture/orcB_east</uiIconPath>
 						</value>
 					</match>
 					<nomatch Class="PatchOperationAdd">
 						<xpath>*/ThingDef[defName="VG_LargeFermentingBarrel"]</xpath>
 						<value>
-							<uiIconPath>Things/Building/Furniture/RGK_orcB_east</uiIconPath>
+							<uiIconPath>Things/Building/Furniture/GloomyFurniture/orcB_east</uiIconPath>
 						</value>
 					</nomatch>
 				</li>

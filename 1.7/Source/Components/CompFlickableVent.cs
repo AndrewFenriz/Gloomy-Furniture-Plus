@@ -1,5 +1,5 @@
 using RimWorld;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 public class CompFlickableVent : CompFlickable;

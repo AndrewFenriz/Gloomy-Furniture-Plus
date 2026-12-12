@@ -187,7 +187,7 @@
 		<rotatable>false</rotatable>
 		<comps>
 			<li>
-				<compClass>Gloomylynx.Components.CompGloomyDecoSign</compClass>
+				<compClass>GloomyFurniturePlus.Components.CompGloomyDecoSign</compClass>
 			</li>
 		</comps>
 	</ThingDef>

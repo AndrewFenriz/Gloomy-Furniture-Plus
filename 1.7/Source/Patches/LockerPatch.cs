@@ -1,10 +1,10 @@
 using System;
-using Gloomylynx.Buildings;
+using GloomyFurniturePlus.Buildings;
 using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Patches;
+namespace GloomyFurniturePlus.Patches;
 
 [StaticConstructorOnStartup]
 public static class LockerPatch
@@ -13,7 +13,7 @@ public static class LockerPatch
 
     static LockerPatch()
     {
-        var harmonyInstance = new Harmony("com.Gloomylynx.rimworld.mod");
+        var harmonyInstance = new Harmony("com.GloomyFurniturePlus.rimworld.mod");
         harmonyInstance.Patch(
             AccessTools.Method(typeof(Fire), "DoFireDamage"),
             new HarmonyMethod(patchType, "DoFireDamagePrefix"));

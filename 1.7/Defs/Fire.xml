@@ -75,15 +75,15 @@
 				<heatPerSecond>25</heatPerSecond>
 				<heatPushMaxTemperature>25</heatPushMaxTemperature>
 			</li>
-			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
+			<li Class="GloomyFurniturePlus.Components.CompProperties_FireOverlayRotatable">
+				<compClass>GloomyFurniturePlus.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.5</fireSize>
 				<offset>(0,1,0.2)</offset>
 				<showRotateList>
 					<li>South</li>
 				</showRotateList>
 			</li>
-			<li Class="Gloomylynx.Components.CompProperties_SecondLayer">
+			<li Class="GloomyFurniturePlus.Components.CompProperties_SecondLayer">
 				<graphicData>
 					<texPath>Things/Building/Furniture/GloomyFurniture/Fireplace2_dual</texPath>
 					<graphicClass>Graphic_Multi</graphicClass>
@@ -143,7 +143,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable">
@@ -166,8 +166,8 @@
 				<colorPickerEnabled>true</colorPickerEnabled>
 				<darklightToggle>true</darklightToggle>
 			</li>
-			<li Class="Gloomylynx.Components.CompProperties_FireOverlayRotatable">
-				<compClass>Gloomylynx.Components.CompFireOverlayRotatable</compClass>
+			<li Class="GloomyFurniturePlus.Components.CompProperties_FireOverlayRotatable">
+				<compClass>GloomyFurniturePlus.Components.CompFireOverlayRotatable</compClass>
 				<fireSize>0.4</fireSize>
 				<offset>(0,0,0.0)</offset>
 			</li>

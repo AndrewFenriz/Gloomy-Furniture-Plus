@@ -4,7 +4,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 [StaticConstructorOnStartup]
 public class CompGloomyDecoSign : ThingComp
@@ -56,8 +56,8 @@ public class CompGloomyDecoSign : ThingComp
             comp = this,
             thingDefs = AllowedThingDefs(),
             thingDef = thingDef,
-            defaultLabel = Translator.Translate("GD_SelectCropLabel"),
-            defaultDesc = Translator.Translate("GD_SelectCropDesc"),
+            defaultLabel = "GD_SelectCropLabel".Translate(),
+            defaultDesc = "GD_SelectCropDesc".Translate(),
             icon = SelectCropIcon
         };
     }
@@ -74,7 +74,9 @@ public class CompGloomyDecoSign : ThingComp
     private static Material GetCropMaterial(ThingDef cropDef)
     {
         if (CropMaterials.TryGetValue(cropDef, out var material))
+        {
             return material;
+        }
 
         material = new Material(cropDef.graphic.MatSouth) { shader = ShaderDatabase.Cutout };
         CropMaterials.Add(cropDef, material);

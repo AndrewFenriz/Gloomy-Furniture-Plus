@@ -170,11 +170,11 @@
 
   <!-- Teddy bear -->
 
-  <GL_Teddy.label>мишка тедди</GL_Teddy.label>
+  <GL_Teddy.label>плюшевый мишка</GL_Teddy.label>
   <GL_Teddy.description>Пушистый плюшевый медвежонок.</GL_Teddy.description>
-  <Blueprint_GL_Teddy.label>мишка тедди (проект)</Blueprint_GL_Teddy.label>
-  <Blueprint_Install_GL_Teddy.label>мишка тедди (проект)</Blueprint_Install_GL_Teddy.label>
-  <Frame_GL_Teddy.label>мишка тедди (сборка)</Frame_GL_Teddy.label>
+  <Blueprint_GL_Teddy.label>плюшевый мишка (проект)</Blueprint_GL_Teddy.label>
+  <Blueprint_Install_GL_Teddy.label>плюшевый мишка (проект)</Blueprint_Install_GL_Teddy.label>
+  <Frame_GL_Teddy.label>плюшевый мишка (сборка)</Frame_GL_Teddy.label>
   <Frame_GL_Teddy.description>Пушистый плюшевый медвежонок.</Frame_GL_Teddy.description>
 
 

@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RimWorld;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 [StaticConstructorOnStartup]
 public class CompFireOverlayRotatable : CompFireOverlay
@@ -63,7 +63,7 @@ public class CompFireOverlayRotatable : CompFireOverlay
 
 public class CompProperties_FireOverlayRotatable : CompProperties_FireOverlay
 {
-    public List<Rot4> showRotateList = new();
+    public List<Rot4> showRotateList = [];
 
     public override void ResolveReferences(ThingDef parentDef)
     {

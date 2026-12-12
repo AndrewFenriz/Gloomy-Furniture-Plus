@@ -1,5 +1,5 @@
 using RimWorld;
 
-namespace Gloomylynx.Buildings;
+namespace GloomyFurniturePlus.Buildings;
 
 public class Building_Locker : Building_Storage;

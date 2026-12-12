@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Gloomylynx.Buildings;
+using GloomyFurniturePlus.Buildings;
 using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace Gloomylynx.Components;
+namespace GloomyFurniturePlus.Components;
 
 public class Comp_GloomyBookshelfVisual : ThingComp
 {

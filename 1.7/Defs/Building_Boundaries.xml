@@ -36,7 +36,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<designationCategory>GloomyConstruction</designationCategory>
@@ -81,7 +81,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<designationCategory>GloomyConstruction</designationCategory>
@@ -126,7 +126,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<designationCategory>GloomyConstruction</designationCategory>
@@ -170,7 +170,7 @@
 		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
 		<placeWorkers>
-			<li>Gloomylynx.Placement.PlaceWorker_PassableObject</li>
+			<li>GloomyFurniturePlus.Placement.PlaceWorker_PassableObject</li>
 		</placeWorkers>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<designationCategory>GloomyConstruction</designationCategory>
