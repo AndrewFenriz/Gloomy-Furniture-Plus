@@ -3,31 +3,31 @@
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="ToolCabinet"]</xpath>
 		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_ToolCabinet</value>
+		<value>ToolCabinet</value>
 	</Operation>
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="Telescope"]</xpath>
 		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_Telescope</value>
+		<value>Telescope</value>
 	</Operation>
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="HoopstoneRing"]</xpath>
 		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_HoopstoneRing</value>
+		<value>HoopstoneRing</value>
 	</Operation>
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="GameOfUrBoard"]</xpath>
 		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_GameOfUrBoard</value>
+		<value>GameOfUrBoard</value>
 	</Operation>
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="HorseshoesPin"]</xpath>
 		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_HorseshoesPin</value>
+		<value>HorseshoesPin</value>
 	</Operation>
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef[defName="ChessTable"]</xpath>
 		<attribute>Name</attribute>
-		<value>Gloomy_Vanilla_ChessTable</value>
+		<value>ChessTable</value>
 	</Operation>
 </Patch>

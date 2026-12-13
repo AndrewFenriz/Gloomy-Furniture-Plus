@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Dubwise.DubsBadHygiene</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="SM_Sink"]/comps</xpath>
+			<value>
+				<li Class="DubsBadHygiene.CompProperties_Pipe">
+					<mode>Sewage</mode>
+				</li>
+				<li Class="DubsBadHygiene.CompProperties_Blockage"/>
+			</value>
+		</match>
+	</Operation>
+</Patch>

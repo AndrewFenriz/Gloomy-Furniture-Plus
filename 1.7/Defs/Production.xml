@@ -417,7 +417,7 @@
 	</ThingDef>
 
 	<!-- Vanilla production facility visual variant -->
-	<ThingDef ParentName="Gloomy_Vanilla_ToolCabinet">
+	<ThingDef ParentName="ToolCabinet">
 		<defName>Gloomy_ToolCabinet</defName>
 		<label>Gloomy tool cabinet</label>
 		<description>A Gloomy visual alternative to the vanilla tool cabinet. Its facility effects and gameplay properties are unchanged.</description>

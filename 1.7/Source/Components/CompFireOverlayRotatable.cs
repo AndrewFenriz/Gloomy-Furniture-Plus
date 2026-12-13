@@ -45,7 +45,7 @@ public class CompFireOverlayRotatable : CompFireOverlay
         }
     }
 
-    public void DrawCall()
+    private void DrawCall()
     {
         var drawPosition = parent.DrawPos;
         drawPosition.y += 0.046875f;

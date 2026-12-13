@@ -11,7 +11,7 @@ public class ITab_ContentsGloomyWardrobe : ITab_ContentsBase
 {
     private static readonly CachedTexture DropTex = new("UI/Buttons/Drop");
 
-    public override IList<Thing> container => Wardrobe.GetDirectlyHeldThings().ToList();
+    public override IList<Thing> container => Wardrobe.GetDirectlyHeldThings();
 
     public override bool IsVisible => SelThing != null && base.IsVisible;
 

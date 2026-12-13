@@ -299,7 +299,7 @@
 	</ThingDef>
 
 	<!-- Vanilla recreation visual variants -->
-	<ThingDef ParentName="Gloomy_Vanilla_Telescope">
+	<ThingDef ParentName="Telescope">
 		<defName>Gloomy_Telescope</defName>
 		<label>Gloomy telescope</label>
 		<description>A Gloomy visual alternative to the vanilla telescope. Its recreation properties are unchanged.</description>
@@ -313,7 +313,7 @@
 			</shadowData>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_HoopstoneRing">
+	<ThingDef ParentName="HoopstoneRing">
 		<defName>Gloomy_HoopstoneRing</defName>
 		<label>Gloomy hoopstone ring</label>
 		<description>A Gloomy visual alternative to the vanilla hoopstone ring. Its recreation properties are unchanged.</description>
@@ -332,7 +332,7 @@
 		</graphicData>
 		<rotatable>true</rotatable>
 	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_GameOfUrBoard">
+	<ThingDef ParentName="GameOfUrBoard">
 		<defName>Gloomy_GameOfUrBoard</defName>
 		<label>Gloomy game of Ur board</label>
 		<description>A Gloomy visual alternative to the vanilla game of Ur board. Its recreation properties are unchanged.</description>
@@ -344,7 +344,7 @@
 			<drawSize>(2,2)</drawSize>
 		</graphicData>
 	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_HorseshoesPin">
+	<ThingDef ParentName="HorseshoesPin">
 		<defName>Gloomy_HorseshoesPin</defName>
 		<label>Gloomy horseshoes pin</label>
 		<description>A Gloomy visual alternative to the vanilla horseshoes pin. Its recreation properties are unchanged.</description>
@@ -363,7 +363,7 @@
 		</graphicData>
 		<rotatable>true</rotatable>
 	</ThingDef>
-	<ThingDef ParentName="Gloomy_Vanilla_ChessTable">
+	<ThingDef ParentName="ChessTable">
 		<defName>Gloomy_ChessTable</defName>
 		<label>Gloomy chess table</label>
 		<description>A Gloomy visual alternative to the vanilla chess table. Its recreation properties are unchanged.</description>
